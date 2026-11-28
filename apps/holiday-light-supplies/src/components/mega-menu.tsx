@@ -22,7 +22,8 @@ const COLUMNS: MenuColumn[] = [
       { label: "5mm mini lights", href: "/product-category/mini-lights" },
       { label: "G20 globe lights", href: "/product-category/super-bright-globe-lights-g20" },
       { label: "Snowfall tubes", href: "/product-category/snowfall-lights" },
-      { label: "Plugs, timers & clips", href: "/product-category/accessories" }
+      { label: "Clips, plugs & stakes", href: "/product-category/accessories" },
+      { label: "Permanent lighting parts", href: "/product-category/permanent-lighting-parts" }
     ]
   },
   {

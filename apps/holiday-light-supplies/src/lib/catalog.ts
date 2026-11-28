@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { getServerSupabase } from "@/lib/supabase/server";
 import { STORE_SLUG, isQuoteOnly } from "@/lib/utils";
+import { previewCategories, previewProduct, previewProducts } from "@/lib/catalog-preview";
 
 export const getStore = cache(async () => {
   const supabase = await getServerSupabase();
@@ -27,7 +28,7 @@ export const getCategories = cache(async (): Promise<CatalogCategory[]> => {
     .eq("store_id", store.id)
     .eq("is_active", true)
     .order("sort_order");
-  return (data as CatalogCategory[]) ?? [];
+  return previewCategories((data as CatalogCategory[]) ?? []);
 });
 
 /** on_hand 0 with allow_backorder is a special order (made after it is ordered); without it, sold out. */
@@ -92,10 +93,11 @@ export const listAllProducts = cache(async (): Promise<CatalogProduct[]> => {
   if (!store) return [];
   const supabase = await getServerSupabase();
   const { data } = await supabase.from("ecom_products").select(LIST_SELECT).eq("store_id", store.id).eq("status", "active").order("name");
-  return ((data as unknown as CatalogProduct[]) ?? []).map((p) => ({
+  const live = ((data as unknown as CatalogProduct[]) ?? []).map((p) => ({
     ...p,
     ecom_product_images: [...(p.ecom_product_images ?? [])].sort((a, b) => a.sort_order - b.sort_order)
   }));
+  return previewProducts(live, await getCategories());
 });
 
 export async function listProducts(opts: { categorySlug?: string; featuredOnly?: boolean; limit?: number; newest?: boolean } = {}) {
@@ -124,9 +126,9 @@ export async function getProduct(slug: string): Promise<CatalogProduct | null> {
     .eq("store_id", store.id)
     .eq("slug", slug)
     .maybeSingle();
-  if (!data) return null;
-  const p = data as unknown as CatalogProduct;
-  return { ...p, ecom_product_images: [...(p.ecom_product_images ?? [])].sort((a, b) => a.sort_order - b.sort_order) };
+  const p = data as unknown as CatalogProduct | null;
+  const live = p ? { ...p, ecom_product_images: [...(p.ecom_product_images ?? [])].sort((a, b) => a.sort_order - b.sort_order) } : null;
+  return previewProduct(slug, live, await getCategories());
 }
 
 export function primaryImage(product: Pick<CatalogProduct, "ecom_product_images">) {
@@ -169,18 +171,20 @@ export function productCategorySlugs(product: CatalogProduct, categories: Catalo
 
 /* ---------- "Often bought together" rules ---------- */
 
-const C9_COMPANIONS = ["c9-empty-socket-spt-1-10-pack", "spt-2-vampire-gilbert-plugs-10-pcs", "spt-1-wire-spool-250ft-green", "lawn-stakes-100-pack", "easy-peasy-hook-10-pack", "christmas-light-timer"];
+const C9_COMPANIONS = ["c9-empty-socket-spt-1-10-pack", "spt-2-vampire-gilbert-plugs-10-pcs", "spt-1-wire-spool-250ft-green", "all-in-one-clips-100-pack", "shingle-clips-100-pack", "lawn-stakes-100-pack"];
 
 const RULES: { match: (p: CatalogProduct, cats: string[]) => boolean; slugs: string[] }[] = [
   { match: (p) => p.slug.startsWith("c9-faceted-bulb"), slugs: C9_COMPANIONS },
-  { match: (p) => p.slug.includes("socket") || p.slug.includes("wire-spool") || p.slug.includes("light-spool"), slugs: ["c9-faceted-bulb-warm-white", "c9-faceted-bulb", "spt-2-vampire-gilbert-plugs-10-pcs", "polarized-spt1-plugs-male-female", "christmas-light-timer"] },
-  { match: (p) => p.slug.includes("vampire") || p.slug.includes("plug"), slugs: ["spt-1-wire-spool-250ft-green", "c9-faceted-bulb-warm-white", "christmas-light-timer", "easy-peasy-hook-10-pack"] },
-  { match: (p) => p.slug.startsWith("mini-lights"), slugs: ["easy-peasy-hook-10-pack", "christmas-light-timer", "lawn-stakes-100-pack", "c9-faceted-bulb-warm-white"] },
-  { match: (p) => p.slug.startsWith("permanent-lighting-kit"), slugs: ["permanent-lighting-kit-100ft", "permanent-lighting-kit-150ft", "permanent-lighting-kit-200ft", "permanent-lighting-kit-50ft"] },
-  { match: (_p, cats) => cats.includes("garlands-and-wreathes"), slugs: ["red-structural-bow", "premium-red-outdura-bow", "scotch-pine-garland-10-ft", "mountain-pine-garland-10-ft", "mini-lights-5mm-warm-and-pure-white"] },
+  { match: (p) => p.slug.includes("socket") || p.slug.includes("wire-spool") || p.slug.includes("light-spool"), slugs: ["c9-faceted-bulb-warm-white", "c9-faceted-bulb", "spt-2-vampire-gilbert-plugs-10-pcs", "polarized-spt1-plugs-20-pack", "all-in-one-clips-100-pack"] },
+  { match: (p) => p.slug.includes("vampire") || p.slug.includes("plug"), slugs: ["spt-1-wire-spool-250ft-green", "c9-faceted-bulb-warm-white", "c9-socket-strand-100ft-12in-spacing", "all-in-one-clips-100-pack"] },
+  { match: (p) => p.slug.startsWith("5mm-mini-lights") || p.slug.startsWith("mini-lights"), slugs: ["5mm-mini-lights-warm-white", "5mm-mini-lights-cool-white", "5mm-mini-lights-red", "5mm-mini-lights-green", "lawn-stakes-100-pack"] },
+  { match: (p) => p.slug.includes("-clips"), slugs: ["all-in-one-clips-100-pack", "shingle-clips-100-pack", "parapet-clips-100-pack", "c9-socket-strand-100ft-12in-spacing", "c9-faceted-bulb-warm-white"] },
+  { match: (p) => p.slug.startsWith("permanent-lighting-kit"), slugs: ["permanent-lighting-kit-100ft", "permanent-lighting-kit-150ft", "permanent-lighting-track-2-pack", "permanent-lighting-puck-strand"] },
+  { match: (_p, cats) => cats.includes("permanent-lighting-parts"), slugs: ["permanent-lighting-track-2-pack", "permanent-lighting-puck-strand", "permanent-lighting-extension-cord", "my-home-lighting-controller", "mean-well-power-supply-150w"] },
+  { match: (_p, cats) => cats.includes("garlands-and-wreathes"), slugs: ["red-structural-bow", "premium-red-outdura-bow", "scotch-pine-garland-10-ft", "mountain-pine-garland-10-ft", "5mm-mini-lights-warm-white"] },
   { match: (_p, cats) => cats.includes("commercial-bows"), slugs: ["olympia-pine-wreath", "classic-decorated-commercial-wreath", "scotch-pine-garland-10-ft", "large-gift-boxes-with-bow"] },
   { match: (_p, cats) => cats.includes("trees"), slugs: ["gold-moravian-led-tree-top-star", "crystal-star-tree-topper", "shiny-round-ornaments-sets", "classic-theme-pre-decorated-christmas-tree"] },
-  { match: (_p, cats) => cats.includes("pole-mount-decor"), slugs: ["mini-lights-5mm-warm-and-pure-white", "christmas-light-timer", "36in-center-mount-lamp-post-wreath-with-bow"] }
+  { match: (_p, cats) => cats.includes("pole-mount-decor"), slugs: ["5mm-mini-lights-warm-white", "5mm-mini-lights-cool-white", "36in-center-mount-lamp-post-wreath-with-bow"] }
 ];
 
 export async function relatedProducts(product: CatalogProduct, limit = 4): Promise<CatalogProduct[]> {

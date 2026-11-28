@@ -1,0 +1,2024 @@
+{
+  "id": "2026-11-catalog",
+  "categories": [
+    {
+      "slug": "permanent-lighting-parts",
+      "name": "Permanent Lighting Parts",
+      "sort_order": 1,
+      "description": "Track, puck light strands, controllers, power supplies and extension cords for 12V permanent roofline lighting."
+    }
+  ],
+  "archive": [
+    {
+      "slug": "artificial-snow-blanket-roll",
+      "redirect": "/product-category/accessories"
+    },
+    {
+      "slug": "christmas-light-timer",
+      "redirect": "/product-category/accessories"
+    },
+    {
+      "slug": "easy-peasy-hook-10-pack",
+      "redirect": "/product/all-in-one-clips-100-pack"
+    },
+    {
+      "slug": "par38-led-flood-light-bulb",
+      "redirect": "/product-category/accessories"
+    },
+    {
+      "slug": "mini-lights-5mm-warm-and-pure-white",
+      "redirect": "/product/5mm-mini-lights-warm-white"
+    },
+    {
+      "slug": "snowfall-light-e12-base-pure-white-5-pack",
+      "redirect": "/product/snowfall-tube-lights-e12-12-inch-5-pack"
+    },
+    {
+      "slug": "snowfall-light-e17-base-pure-white-5-pack",
+      "redirect": "/product/snowfall-tube-lights-e17-24-inch-5-pack"
+    },
+    {
+      "slug": "snowfall-light-w-plugs-pure-white-5-pack-2",
+      "redirect": "/product/snowfall-tube-lights-plug-12-inch-5-pack"
+    }
+  ],
+  "rename": [
+    {
+      "slug": "snowfall-light-e17-base-5-pack-12-inch",
+      "name": "Snowfall Tube Lights, E17 Base, 12 inch (5-Pack)",
+      "short_description": "Five 12 inch LED snowfall tubes with an E17 (C9) base. Ten colours, each its own SKU."
+    }
+  ],
+  "recategorize": [
+    {
+      "slug": "11-ornament-ring",
+      "remove": "mini-lights",
+      "add": [
+        "ornaments"
+      ]
+    },
+    {
+      "slug": "11-3d-led-candy-cane-red-and-warm-white-2",
+      "remove": "mini-lights",
+      "add": []
+    },
+    {
+      "slug": "20-59-led-light-tree",
+      "remove": "mini-lights",
+      "add": [
+        "trees"
+      ]
+    },
+    {
+      "slug": "20-x-47-led-light-tree",
+      "remove": "mini-lights",
+      "add": [
+        "trees"
+      ]
+    }
+  ],
+  "stock": [
+    {
+      "sku": "HLS-WIRE250-BLACK",
+      "on_hand": 0,
+      "allow_backorder": false
+    },
+    {
+      "sku": "HLS-WIRE250-WHITE",
+      "on_hand": 0,
+      "allow_backorder": false
+    },
+    {
+      "sku": "HLS-C7C9SOCKETSPOOL500-03",
+      "on_hand": 0,
+      "allow_backorder": false
+    },
+    {
+      "sku": "HLS-C7C9SOCKETSPOOL500-06",
+      "on_hand": 0,
+      "allow_backorder": false
+    },
+    {
+      "sku": "HLS-C9SOCKETSPOOL1000-BLACK",
+      "on_hand": 0,
+      "allow_backorder": false
+    }
+  ],
+  "prices": [
+    {
+      "sku": "HLS-PERM-KIT-150FT-BLACK",
+      "price_cad": 2321.1,
+      "compare_at_price_cad": 2579
+    },
+    {
+      "sku": "HLS-PERM-KIT-150FT-BROWN",
+      "price_cad": 2321.1,
+      "compare_at_price_cad": 2579
+    },
+    {
+      "sku": "HLS-PERM-KIT-150FT-WHITE",
+      "price_cad": 2321.1,
+      "compare_at_price_cad": 2579
+    },
+    {
+      "sku": "HLS-PERM-KIT-150FT-WICKER",
+      "price_cad": 2321.1,
+      "compare_at_price_cad": 2579
+    }
+  ],
+  "galleries": [
+    {
+      "slug": "permanent-lighting-kit-50ft",
+      "images": [
+        {
+          "url": "/images/pld/home-blue-app-control.webp",
+          "alt": "Home with blue permanent LED roofline lighting set from a phone app: 50 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-kit-75ft",
+      "images": [
+        {
+          "url": "/images/pld/home-warm-white-twilight.webp",
+          "alt": "Home with warm white permanent LED roofline lighting at twilight: 75 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-kit-100ft",
+      "images": [
+        {
+          "url": "/images/pld/hero-blue-porch.webp",
+          "alt": "Home with blue permanent LED lighting along the porch and roofline: 100 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-kit-150ft",
+      "images": [
+        {
+          "url": "/images/pld/home-green-roofline.webp",
+          "alt": "Home with green permanent LED roofline lighting at night: 150 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-kit-200ft",
+      "images": [
+        {
+          "url": "/images/pld/home-blue-night.webp",
+          "alt": "Two-storey home with blue permanent LED roofline lighting at night: 200 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-kit-250ft",
+      "images": [
+        {
+          "url": "/images/pld/home-warm-white-christmas.webp",
+          "alt": "Home with warm white permanent LED roofline lighting at Christmas: 250 ft permanent lighting kit from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/pld/aluminum-track.webp",
+          "alt": "Aluminum track supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/puck-lights.webp",
+          "alt": "RGBW puck light strands supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/controller-2ch.webp",
+          "alt": "WiFi controller supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/power-supply-150w.webp",
+          "alt": "150 W power supply supplied in the permanent lighting kit"
+        },
+        {
+          "url": "/images/pld/connector-20ft.webp",
+          "alt": "Extension connector supplied in the permanent lighting kit"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "slug": "5mm-mini-lights-warm-white",
+      "name": "5mm Mini Lights, Warm White (100 LEDs, 25 ft)",
+      "short_description": "100 warm white 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in warm white on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Warm White LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Warm White, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in warm white: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, warm white, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-warm-white.webp",
+          "alt": "5mm LED mini light strand in warm white on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-WW-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-cool-white",
+      "name": "5mm Mini Lights, Cool White (100 LEDs, 25 ft)",
+      "short_description": "100 cool white 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in cool white on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Cool White LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Cool White, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in cool white: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, cool white, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-cool-white.webp",
+          "alt": "5mm LED mini light strand in cool white on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-CW-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-red",
+      "name": "5mm Mini Lights, Red (100 LEDs, 25 ft)",
+      "short_description": "100 red 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in red on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Red LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Red, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in red: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, red, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-red.webp",
+          "alt": "5mm LED mini light strand in red on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-RED-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-green",
+      "name": "5mm Mini Lights, Green (100 LEDs, 25 ft)",
+      "short_description": "100 green 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in green on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Green LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Green, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in green: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, green, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-green.webp",
+          "alt": "5mm LED mini light strand in green on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-GRN-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-orange",
+      "name": "5mm Mini Lights, Orange (100 LEDs, 25 ft)",
+      "short_description": "100 orange 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in orange on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Orange LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Orange, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in orange: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, orange, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-orange.webp",
+          "alt": "5mm LED mini light strand in orange on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-ORG-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-pink",
+      "name": "5mm Mini Lights, Pink (100 LEDs, 25 ft)",
+      "short_description": "100 pink 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in pink on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Pink LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Pink, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in pink: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, pink, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-pink.webp",
+          "alt": "5mm LED mini light strand in pink on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-PNK-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-purple",
+      "name": "5mm Mini Lights, Purple (100 LEDs, 25 ft)",
+      "short_description": "100 purple 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in purple on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Purple LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Purple, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in purple: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, purple, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-purple.webp",
+          "alt": "5mm LED mini light strand in purple on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-PUR-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-yellow",
+      "name": "5mm Mini Lights, Yellow (100 LEDs, 25 ft)",
+      "short_description": "100 yellow 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in yellow on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Yellow LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Yellow, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in yellow: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, yellow, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-yellow.webp",
+          "alt": "5mm LED mini light strand in yellow on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-YEL-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-blue",
+      "name": "5mm Mini Lights, Blue (100 LEDs, 25 ft)",
+      "short_description": "100 blue 5mm LEDs on a 25 ft green-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in blue on green wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Blue LEDs on green wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Blue, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in blue: 100 LEDs on a 25 ft green-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, blue, green wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-blue.webp",
+          "alt": "5mm LED mini light strand in blue on green wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-BLU-GRN",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "5mm-mini-lights-warm-white-white-wire",
+      "name": "5mm Mini Lights, Warm White on White Wire (100 LEDs, 25 ft)",
+      "short_description": "100 warm white 5mm LEDs on a 25 ft white-wire strand. Commercial grade, for tree wraps, shrubs, railings and garland.",
+      "long_description": "## Description\nA 25 ft strand of 100 wide-angle 5mm LEDs in warm white on white wire. The 5mm lens is the installer's standard for wrapping trunks and branches: the cone-shaped tip throws light in every direction, so a wrapped tree reads evenly from any side. White wire disappears against white trim, birch bark, railings and indoor displays where green wire would show.\n\n## Features\n- 100 LEDs on a 25 ft strand, about 3 inches apart\n- Warm White LEDs on white wire\n- Wide-angle 5mm cone lens\n- Standard US two-prong plug, so it runs from any household outlet or extension cord (not the commercial coaxial connector)\n- Commercial-grade construction for outdoor use\n- Sold by the strand. Ask for case and contract pricing on larger jobs\n\n## Good for\n- Tree and trunk wraps, shrubs and hedges\n- Railings, garland and wreaths\n- Storefronts, patios and streetscapes",
+      "featured": false,
+      "categories": [
+        "mini-lights"
+      ],
+      "meta_title": "5mm Mini Lights Warm White White Wire, 100 LED 25 ft | Holiday Light Supplies",
+      "meta_description": "Commercial 5mm LED mini lights in warm white: 100 LEDs on a 25 ft white-wire strand for tree wraps, shrubs and railings. Shipped across Canada from Ontario.",
+      "search_keywords": "mini lights, 5mm, warm white, white wire, tree wrap, M5",
+      "images": [
+        {
+          "url": "/images/products/mini-5mm-warm-white-white-wire.webp",
+          "alt": "5mm LED mini light strand in warm white on white wire, 100 LEDs over 25 ft, from Holiday Light Supplies"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-MINI5-100-WW-WHT",
+          "name": "100 LEDs, 25 ft",
+          "price_cad": 29.25,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-e12-12-inch-5-pack",
+      "name": "Snowfall Tube Lights, E12 Base, 12 inch (5-Pack)",
+      "short_description": "Five 12 inch LED snowfall tubes with an E12 (C7) base. Ten colours, each its own SKU.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 12 inch tubes with an E12 (C7) base that threads into C7 socket wire.\n\n## Features\n- Pack of 5 tubes, 12 inches long\n- E12 screw base\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "12 in Snowfall Tube Lights E12 Base (5-Pack) | Holiday Light Supplies",
+      "meta_description": "12 inch LED snowfall tube lights on an E12 base, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, E12, 12 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C7-Base-Snow-Fall-Lights-24-Inch-Close-Up-Thumbnail-1080_2.webp",
+          "alt": "LED snowfall tube lights with E12 base, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Light-12-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "12 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-E12-12-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-RED",
+          "name": "Color: Red",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-GREEN",
+          "name": "Color: Green",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-PINK",
+          "name": "Color: Pink",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-12-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-e12-24-inch-5-pack",
+      "name": "Snowfall Tube Lights, E12 Base, 24 inch (5-Pack)",
+      "short_description": "Five 24 inch LED snowfall tubes with an E12 (C7) base. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 24 inch tubes with an E12 (C7) base that threads into C7 socket wire.\n\n## Features\n- Pack of 5 tubes, 24 inches long\n- E12 screw base\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "24 in Snowfall Tube Lights E12 Base (5-Pack) | Holiday Light Supplies",
+      "meta_description": "24 inch LED snowfall tube lights on an E12 base, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, E12, 24 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C7-Base-Snow-Fall-Lights-24-Inch-Close-Up-Thumbnail-1080_2.webp",
+          "alt": "LED snowfall tube lights with E12 base, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Light-24-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "24 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-E12-24-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-RED",
+          "name": "Color: Red",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-GREEN",
+          "name": "Color: Green",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-PINK",
+          "name": "Color: Pink",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-24-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-e12-36-inch-5-pack",
+      "name": "Snowfall Tube Lights, E12 Base, 36 inch (5-Pack)",
+      "short_description": "Five 36 inch LED snowfall tubes with an E12 (C7) base. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 36 inch tubes with an E12 (C7) base that threads into C7 socket wire.\n\n## Features\n- Pack of 5 tubes, 36 inches long\n- E12 screw base\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "36 in Snowfall Tube Lights E12 Base (5-Pack) | Holiday Light Supplies",
+      "meta_description": "36 inch LED snowfall tube lights on an E12 base, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, E12, 36 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C7-Base-Snow-Fall-Lights-24-Inch-Close-Up-Thumbnail-1080_2.webp",
+          "alt": "LED snowfall tube lights with E12 base, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Light-36-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "36 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-E12-36-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-RED",
+          "name": "Color: Red",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-GREEN",
+          "name": "Color: Green",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-PINK",
+          "name": "Color: Pink",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E12-36-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-e17-24-inch-5-pack",
+      "name": "Snowfall Tube Lights, E17 Base, 24 inch (5-Pack)",
+      "short_description": "Five 24 inch LED snowfall tubes with an E17 (C9) base. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 24 inch tubes with an E17 (C9) base that threads into C9 socket wire.\n\n## Features\n- Pack of 5 tubes, 24 inches long\n- E17 screw base\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "24 in Snowfall Tube Lights E17 Base (5-Pack) | Holiday Light Supplies",
+      "meta_description": "24 inch LED snowfall tube lights on an E17 base, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, E17, 24 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Lights-Close-Up-2-1.webp",
+          "alt": "LED snowfall tube lights with E17 base, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Light-24-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "24 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-E17-24-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-RED",
+          "name": "Color: Red",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-GREEN",
+          "name": "Color: Green",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-PINK",
+          "name": "Color: Pink",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-24-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 223,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-e17-36-inch-5-pack",
+      "name": "Snowfall Tube Lights, E17 Base, 36 inch (5-Pack)",
+      "short_description": "Five 36 inch LED snowfall tubes with an E17 (C9) base. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 36 inch tubes with an E17 (C9) base that threads into C9 socket wire.\n\n## Features\n- Pack of 5 tubes, 36 inches long\n- E17 screw base\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "36 in Snowfall Tube Lights E17 Base (5-Pack) | Holiday Light Supplies",
+      "meta_description": "36 inch LED snowfall tube lights on an E17 base, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, E17, 36 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Lights-Close-Up-2-1.webp",
+          "alt": "LED snowfall tube lights with E17 base, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Light-36-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "36 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-E17-36-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-RED",
+          "name": "Color: Red",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-GREEN",
+          "name": "Color: Green",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-PINK",
+          "name": "Color: Pink",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-E17-36-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-plug-12-inch-5-pack",
+      "name": "Snowfall Tube Lights, with Plugs, 12 inch (5-Pack)",
+      "short_description": "Five 12 inch LED snowfall tubes with moulded plugs. Ten colours, each its own SKU.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 12 inch tubes with moulded plugs, so the tubes run without socket wire.\n\n## Features\n- Pack of 5 tubes, 12 inches long\n- Moulded plugs\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "12 in Snowfall Tube Lights with Plugs (5-Pack) | Holiday Light Supplies",
+      "meta_description": "12 inch LED snowfall tube lights with moulded plugs, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, plug, 12 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Lights-12-Inch-Close-Up-Thumbnail-1080.webp",
+          "alt": "LED snowfall tube lights with moulded plugs, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Light-12-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "12 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-PLUG-12-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-RED",
+          "name": "Color: Red",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-GREEN",
+          "name": "Color: Green",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-PINK",
+          "name": "Color: Pink",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-12-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 90,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-plug-24-inch-5-pack",
+      "name": "Snowfall Tube Lights, with Plugs, 24 inch (5-Pack)",
+      "short_description": "Five 24 inch LED snowfall tubes with moulded plugs. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 24 inch tubes with moulded plugs, so the tubes run without socket wire.\n\n## Features\n- Pack of 5 tubes, 24 inches long\n- Moulded plugs\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "24 in Snowfall Tube Lights with Plugs (5-Pack) | Holiday Light Supplies",
+      "meta_description": "24 inch LED snowfall tube lights with moulded plugs, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, plug, 24 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Lights-12-Inch-Close-Up-Thumbnail-1080.webp",
+          "alt": "LED snowfall tube lights with moulded plugs, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Light-24-Inch-Wide-Box-Open-Closed.webp",
+          "alt": "24 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-PLUG-24-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-RED",
+          "name": "Color: Red",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-GREEN",
+          "name": "Color: Green",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-PINK",
+          "name": "Color: Pink",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-24-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 180,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "snowfall-tube-lights-plug-36-inch-5-pack",
+      "name": "Snowfall Tube Lights, with Plugs, 36 inch (5-Pack)",
+      "short_description": "Five 36 inch LED snowfall tubes with moulded plugs. Ten colours, each its own SKU. Sold out this season.",
+      "long_description": "## Description\nSnowfall tubes run a bead of light down the tube again and again, like snow or a slow meteor shower falling through a tree. This is a 5-pack of 36 inch tubes with moulded plugs, so the tubes run without socket wire.\n\n## Features\n- Pack of 5 tubes, 36 inches long\n- Moulded plugs\n- Ten colours: pure white, warm white, cool white, blue, red, green, orange, pink, purple and yellow\n- Suitable for indoor and outdoor use\n\n## Good for\n- Hanging in street trees and canopies\n- Entrances, eaves and patios\n- Mixing with warm white mini lights for depth",
+      "featured": false,
+      "categories": [
+        "snowfall-lights"
+      ],
+      "meta_title": "36 in Snowfall Tube Lights with Plugs (5-Pack) | Holiday Light Supplies",
+      "meta_description": "36 inch LED snowfall tube lights with moulded plugs, sold in 5-packs in ten colours. Commercial-grade meteor lights shipped across Canada.",
+      "search_keywords": "snowfall, meteor, tube lights, plug, 36 inch",
+      "images": [
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Lights-12-Inch-Close-Up-Thumbnail-1080.webp",
+          "alt": "LED snowfall tube lights with moulded plugs, close up, from Holiday Light Supplies"
+        },
+        {
+          "url": "/images/Commercial-Grade-LED-Christmas-Pure-White-Plug-Base-Snow-Fall-Light-36-Inch-Wide-Box-Open-Closed-1080.webp",
+          "alt": "36 inch LED snowfall tube lights, 5-pack shown with its box"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-SNOW-PLUG-36-PUREWHITE",
+          "name": "Color: Pure White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pure White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-WARMWHITE",
+          "name": "Color: Warm White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Warm White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-COOLWHITE",
+          "name": "Color: Cool White",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Cool White",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-BLUE",
+          "name": "Color: Blue",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Blue",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-RED",
+          "name": "Color: Red",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Red",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-GREEN",
+          "name": "Color: Green",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Green",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-ORANGE",
+          "name": "Color: Orange",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Orange",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-PINK",
+          "name": "Color: Pink",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Pink",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-PURPLE",
+          "name": "Color: Purple",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Purple",
+          "on_hand": 0,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-SNOW-PLUG-36-YELLOW",
+          "name": "Color: Yellow",
+          "price_cad": 265,
+          "attribute_type": "color",
+          "attribute_value": "Yellow",
+          "on_hand": 0,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "all-in-one-clips-100-pack",
+      "name": "All-in-One Clips (100-Pack)",
+      "short_description": "The everyday roofline clip: holds C7, C9 and mini lights on gutters or shingles. Bag of 100.",
+      "long_description": "## Description\nThe everyday roofline clip: holds C7, C9 and mini lights on gutters or shingles. Bag of 100.\n\n## Features\n- Bag of 100\n- Works with C7 and C9 sockets and mini lights\n- Clips to a gutter lip or slides under a shingle\n- Holds light line straight in wind and cold",
+      "featured": false,
+      "categories": [
+        "accessories"
+      ],
+      "meta_title": "All-in-One Clips (100-Pack) for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "The everyday roofline clip: holds C7, C9 and mini lights on gutters or shingles. Bag of 100. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/clip-all-in-one.webp",
+          "alt": "All-in-one Christmas light clip for gutters and shingles"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-CLIP-AIO-100",
+          "name": "Standard",
+          "price_cad": 28.55,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "s-clips-100-pack",
+      "name": "S Clips (100-Pack)",
+      "short_description": "S-shaped clips with a centre screw hole that hold light line on fascia, trim and other flat surfaces. Bag of 100.",
+      "long_description": "## Description\nS-shaped clips with a centre screw hole that hold light line on fascia, trim and other flat surfaces. Bag of 100.\n\n## Features\n- Bag of 100\n- S-shaped clip grips the wire on both sides\n- Centre hole for a screw or nail\n- For fascia, trim, fences and other flat surfaces",
+      "featured": false,
+      "categories": [
+        "accessories"
+      ],
+      "meta_title": "S Clips (100-Pack) for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "S-shaped clips with a centre screw hole that hold light line on fascia, trim and other flat surfaces. Bag of 100. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/clip-s.webp",
+          "alt": "S clip with centre screw hole for mounting Christmas light line"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-CLIP-S-100",
+          "name": "Standard",
+          "price_cad": 31,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "shingle-clips-100-pack",
+      "name": "Shingle Clips (100-Pack)",
+      "short_description": "Tabs that slide under the shingle edge to hold C7 and C9 light line along a roofline. Bag of 100.",
+      "long_description": "## Description\nTabs that slide under the shingle edge to hold C7 and C9 light line along a roofline. Bag of 100.\n\n## Features\n- Bag of 100\n- Slides under the shingle tab, no fasteners\n- Use alone on shingles or pair with parapet clips\n- Keeps bulbs pointing the same way along the run",
+      "featured": false,
+      "categories": [
+        "accessories"
+      ],
+      "meta_title": "Shingle Clips (100-Pack) for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Tabs that slide under the shingle edge to hold C7 and C9 light line along a roofline. Bag of 100. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/clip-shingle.webp",
+          "alt": "Shingle tab clips for C7 and C9 Christmas light line"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-CLIP-SHINGLE-100",
+          "name": "Standard",
+          "price_cad": 31,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "parapet-clips-100-pack",
+      "name": "Parapet Clips (100-Pack)",
+      "short_description": "Clear mounting plates for parapet walls and flat-roof edges on commercial buildings. Bag of 100.",
+      "long_description": "## Description\nClear mounting plates for parapet walls and flat-roof edges on commercial buildings. Bag of 100.\n\n## Features\n- Bag of 100\n- For parapet caps and flat-roof edges\n- Designed to stay fixed in place season after season\n- Pairs with shingle clips to hold the light line",
+      "featured": false,
+      "categories": [
+        "accessories"
+      ],
+      "meta_title": "Parapet Clips (100-Pack) for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Clear mounting plates for parapet walls and flat-roof edges on commercial buildings. Bag of 100. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/clip-parapet.webp",
+          "alt": "Clear parapet clip mounting plate for commercial Christmas lighting"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-CLIP-PARAPET-100",
+          "name": "Standard",
+          "price_cad": 26,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "surface-mount-clips",
+      "name": "Surface Mount Clips",
+      "short_description": "Clips that fasten to a flat surface such as fascia, trim or masonry to carry light line. Packs of 25 or 100.",
+      "long_description": "## Description\nClips that fasten to a flat surface such as fascia, trim or masonry to carry light line. Packs of 25 or 100.\n\n## Features\n- Pack of 25 or pack of 100\n- Fastens to a flat surface\n- For fascia, trim and masonry",
+      "featured": false,
+      "categories": [
+        "accessories"
+      ],
+      "meta_title": "Surface Mount Clips for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Clips that fasten to a flat surface such as fascia, trim or masonry to carry light line. Packs of 25 or 100. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [],
+      "variants": [
+        {
+          "sku": "HLS-CLIP-SURFACE-25",
+          "name": "25-Pack",
+          "price_cad": 20,
+          "attribute_type": "Pack",
+          "attribute_value": "25-Pack",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-CLIP-SURFACE-100",
+          "name": "100-Pack",
+          "price_cad": 50,
+          "attribute_type": "Pack",
+          "attribute_value": "100-Pack",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "spt-2-vampire-plug-kit-male-female",
+      "name": "SPT-2 Vampire Plug Kit, Male and Female",
+      "short_description": "Male and female slide-on vampire plugs for SPT-2 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice.",
+      "long_description": "## Description\nMale and female slide-on vampire plugs for SPT-2 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice.\n\n## Features\n- Male and female plugs in one kit\n- For SPT-2 wire\n- Slide-on vampire contacts, no stripping or splicing\n- Green",
+      "featured": false,
+      "categories": [
+        "extension-cords-and-wire",
+        "accessories"
+      ],
+      "meta_title": "SPT-2 Vampire Plug Kit for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Male and female slide-on vampire plugs for SPT-2 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice. Shipped across Canad",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/vampire-plug-kit-male-female.webp",
+          "alt": "Male and female green SPT vampire plugs for Christmas light wire"
+        },
+        {
+          "url": "/images/products/vampire-plug-on-wire.webp",
+          "alt": "Vampire plug fitted to green SPT wire"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-VAMP-SPT2-KIT-MF",
+          "name": "Standard",
+          "price_cad": 35,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "spt-1-vampire-plug-kit-male-female",
+      "name": "SPT-1 Vampire Plug Kit, Male and Female",
+      "short_description": "Male and female slide-on vampire plugs for SPT-1 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice.",
+      "long_description": "## Description\nMale and female slide-on vampire plugs for SPT-1 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice.\n\n## Features\n- Male and female plugs in one kit\n- For SPT-1 wire\n- Slide-on vampire contacts, no stripping or splicing\n- Green",
+      "featured": false,
+      "categories": [
+        "extension-cords-and-wire",
+        "accessories"
+      ],
+      "meta_title": "SPT-1 Vampire Plug Kit for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Male and female slide-on vampire plugs for SPT-1 wire. Cut the wire to length, slide the plug on, and the run is terminated with no splice. Shipped across Canad",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/vampire-plug-kit-male-female.webp",
+          "alt": "Male and female green SPT vampire plugs for Christmas light wire"
+        },
+        {
+          "url": "/images/products/vampire-plug-on-wire.webp",
+          "alt": "Vampire plug fitted to green SPT wire"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-VAMP-SPT1-KIT-MF",
+          "name": "Standard",
+          "price_cad": 35,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "spt-2-vampire-plugs-5-pack",
+      "name": "SPT-2 Vampire Plugs (5-Pack), Male or Female",
+      "short_description": "Five slide-on vampire plugs for SPT-2 wire, all male or all female.",
+      "long_description": "## Description\nFive slide-on vampire plugs for SPT-2 wire, all male or all female.\n\n## Features\n- Pack of 5\n- Choose male or female\n- For SPT-2 wire\n- Slide-on vampire contacts, no stripping or splicing",
+      "featured": false,
+      "categories": [
+        "extension-cords-and-wire",
+        "accessories"
+      ],
+      "meta_title": "SPT-2 Vampire Plugs (5-Pack) for Christmas Lights | Holiday Light Supplies",
+      "meta_description": "Five slide-on vampire plugs for SPT-2 wire, all male or all female. Shipped across Canada from Ontario.",
+      "search_keywords": "clips, plugs, vampire plug, light clips, roofline, installer",
+      "images": [
+        {
+          "url": "/images/products/vampire-plug-5-pack-male.webp",
+          "alt": "Five male SPT-2 vampire plugs with slide-on backs"
+        },
+        {
+          "url": "/images/products/vampire-plug-on-wire.webp",
+          "alt": "Vampire plug fitted to green SPT wire"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-VAMP-SPT2-5-MALE",
+          "name": "Male, 5-Pack",
+          "price_cad": 25,
+          "attribute_type": "Type",
+          "attribute_value": "Male",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-VAMP-SPT2-5-FEMALE",
+          "name": "Female, 5-Pack",
+          "price_cad": 25,
+          "attribute_type": "Type",
+          "attribute_value": "Female",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ]
+    },
+    {
+      "slug": "permanent-lighting-track-2-pack",
+      "name": "Aluminum Track for Permanent Lighting, 2-Pack (42 in, 5-hole)",
+      "short_description": "Two 42 inch lengths of aluminum track, punched for 5 pucks each. Black, white, wicker or brown to match your soffit.",
+      "long_description": "## Description\nExtra track for a 12V permanent lighting system: two 42 inch aluminum lengths, each punched with 5 holes for puck lights. It screws flush to the soffit or fascia, hides the wiring and is the only part of the system you see in daylight, so pick the colour that matches your soffit.\n\n## Features\n- 2 lengths per pack, 42 inches each (7 ft of track)\n- 5 puck holes per length\n- Black, white, wicker or brown\n- The same track supplied in our permanent lighting kits",
+      "images": [
+        {
+          "url": "/images/kits/aluminum-track.webp",
+          "alt": "Aluminum track for 12V permanent LED puck lighting, 42 inch 5-hole length"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-PERM-TRACK2-BLACK",
+          "name": "Color: Black",
+          "price_cad": 34,
+          "attribute_type": "color",
+          "attribute_value": "Black",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-TRACK2-WHITE",
+          "name": "Color: White",
+          "price_cad": 34,
+          "attribute_type": "color",
+          "attribute_value": "White",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-TRACK2-WICKER",
+          "name": "Color: Wicker",
+          "price_cad": 34,
+          "attribute_type": "color",
+          "attribute_value": "Wicker",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-TRACK2-BROWN",
+          "name": "Color: Brown",
+          "price_cad": 34,
+          "attribute_type": "color",
+          "attribute_value": "Brown",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ],
+      "featured": false,
+      "categories": [
+        "permanent-lighting-parts"
+      ],
+      "meta_title": "Aluminum Track for Permanent Lighting, 2-Pack | Holiday Light Supplies",
+      "meta_description": "Two 42 inch lengths of aluminum track, punched for 5 pucks each. Black, white, wicker or brown to match your soffit. Shipped across Canada from Ontario.",
+      "search_keywords": "permanent lighting, parts, track, puck, 12V, roofline"
+    },
+    {
+      "slug": "permanent-lighting-puck-strand",
+      "name": "12V RGBW Puck Light Strand (1 to 5 Pucks)",
+      "short_description": "RGBW puck light strands for a 12V permanent lighting system, in 1, 2, 3, 4 and 5 puck lengths to finish a run exactly.",
+      "long_description": "## Description\nPuck light strands for a 12V permanent lighting system. A full strand has 5 pucks; the shorter strands finish a run at a corner, a peak or the end of a wall without leaving spare pucks hanging. The leads snap together with sealed connectors, so a run is built strand by strand with no cutting.\n\n## Features\n- 1, 2, 3, 4 or 5 pucks per strand\n- 12V RGBW: full colour plus a dedicated white\n- Sealed plug-together connectors\n- The same pucks supplied in our permanent lighting kits",
+      "images": [
+        {
+          "url": "/images/kits/rgbw-light-strand.webp",
+          "alt": "12V RGBW puck light strand for permanent roofline lighting"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-PERM-STRAND-1PUCK",
+          "name": "1 puck",
+          "price_cad": 5.5,
+          "attribute_type": "Strand",
+          "attribute_value": "1 puck",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-STRAND-2PUCK",
+          "name": "2 pucks",
+          "price_cad": 11,
+          "attribute_type": "Strand",
+          "attribute_value": "2 pucks",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-STRAND-3PUCK",
+          "name": "3 pucks",
+          "price_cad": 16.5,
+          "attribute_type": "Strand",
+          "attribute_value": "3 pucks",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-STRAND-4PUCK",
+          "name": "4 pucks",
+          "price_cad": 22,
+          "attribute_type": "Strand",
+          "attribute_value": "4 pucks",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-STRAND-5PUCK",
+          "name": "5 pucks",
+          "price_cad": 27.5,
+          "attribute_type": "Strand",
+          "attribute_value": "5 pucks",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ],
+      "featured": false,
+      "categories": [
+        "permanent-lighting-parts"
+      ],
+      "meta_title": "12V RGBW Puck Light Strand | Holiday Light Supplies",
+      "meta_description": "RGBW puck light strands for a 12V permanent lighting system, in 1, 2, 3, 4 and 5 puck lengths to finish a run exactly. Shipped across Canada from Ontario.",
+      "search_keywords": "permanent lighting, parts, track, puck, 12V, roofline"
+    },
+    {
+      "slug": "my-home-lighting-controller",
+      "name": "My Home Lighting Controller",
+      "short_description": "WiFi controller for a 12V permanent lighting system. Sets colours, scenes and schedules from your phone.",
+      "long_description": "## Description\nThe My Home Lighting controller runs a 12V RGBW permanent lighting system from your phone: pick colours, scenes and schedules, and change them whenever you like.\n\n## Features\n- WiFi control from your phone\n- Colours, scenes and schedules\n- For 12V RGBW puck lighting",
+      "images": [],
+      "variants": [
+        {
+          "sku": "HLS-PERM-CTRL-MYHOME",
+          "name": "Standard",
+          "price_cad": 149,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ],
+      "featured": false,
+      "categories": [
+        "permanent-lighting-parts"
+      ],
+      "meta_title": "My Home Lighting Controller | Holiday Light Supplies",
+      "meta_description": "WiFi controller for a 12V permanent lighting system. Sets colours, scenes and schedules from your phone. Shipped across Canada from Ontario.",
+      "search_keywords": "permanent lighting, parts, track, puck, 12V, roofline"
+    },
+    {
+      "slug": "mean-well-power-supply-150w",
+      "name": "Mean Well 12V 150 W Power Supply",
+      "short_description": "Mean Well 150 W power supply for a 12V permanent lighting system.",
+      "long_description": "## Description\nA Mean Well 150 W supply for a 12V permanent lighting system. Add one when a run grows past what the first supply can feed.\n\n## Features\n- Mean Well, 12V, 150 W\n- For 12V RGBW puck lighting",
+      "images": [],
+      "variants": [
+        {
+          "sku": "HLS-PERM-PSU-MW150",
+          "name": "Standard",
+          "price_cad": 105,
+          "attribute_type": null,
+          "attribute_value": null,
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ],
+      "featured": false,
+      "categories": [
+        "permanent-lighting-parts"
+      ],
+      "meta_title": "Mean Well 12V 150 W Power Supply | Holiday Light Supplies",
+      "meta_description": "Mean Well 150 W power supply for a 12V permanent lighting system. Shipped across Canada from Ontario.",
+      "search_keywords": "permanent lighting, parts, track, puck, 12V, roofline"
+    },
+    {
+      "slug": "permanent-lighting-extension-cord",
+      "name": "Extension Cord for 12V Permanent Lights (5, 10 or 20 ft)",
+      "short_description": "Plug-together extension cords in 5, 10 and 20 ft lengths to jump a gap between sections of track.",
+      "long_description": "## Description\nExtension cords for a 12V permanent lighting system. Use one to carry the run across a gap with no lights: around a downspout, over a garage door, between roof sections or back to the controller.\n\n## Features\n- 5 ft, 10 ft or 20 ft\n- Sealed plug-together connectors, no cutting\n- The same cords supplied in our permanent lighting kits",
+      "images": [
+        {
+          "url": "/images/kits/connector-5ft.webp",
+          "alt": "5 ft extension cord for 12V permanent LED lighting"
+        },
+        {
+          "url": "/images/kits/connector-10ft.webp",
+          "alt": "10 ft extension cord for 12V permanent LED lighting"
+        },
+        {
+          "url": "/images/kits/connector-20ft.webp",
+          "alt": "20 ft extension cord for 12V permanent LED lighting"
+        }
+      ],
+      "variants": [
+        {
+          "sku": "HLS-PERM-EXT-5FT",
+          "name": "5 ft",
+          "price_cad": 11,
+          "attribute_type": "Length",
+          "attribute_value": "5 ft",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-EXT-10FT",
+          "name": "10 ft",
+          "price_cad": 14,
+          "attribute_type": "Length",
+          "attribute_value": "10 ft",
+          "on_hand": 100,
+          "allow_backorder": false
+        },
+        {
+          "sku": "HLS-PERM-EXT-20FT",
+          "name": "20 ft",
+          "price_cad": 26,
+          "attribute_type": "Length",
+          "attribute_value": "20 ft",
+          "on_hand": 100,
+          "allow_backorder": false
+        }
+      ],
+      "featured": false,
+      "categories": [
+        "permanent-lighting-parts"
+      ],
+      "meta_title": "Extension Cord for 12V Permanent Lights | Holiday Light Supplies",
+      "meta_description": "Plug-together extension cords in 5, 10 and 20 ft lengths to jump a gap between sections of track. Shipped across Canada from Ontario.",
+      "search_keywords": "permanent lighting, parts, track, puck, 12V, roofline"
+    }
+  ]
+}

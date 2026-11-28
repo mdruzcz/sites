@@ -15,15 +15,16 @@ export const CATEGORY_META: Record<string, { title: string; image: string; blurb
   "garlands-and-wreathes": { title: "Wreaths & garland", image: "/images/products/ccs-classic-decorated-commercial-wreath-1.webp", blurb: "3 to 12 ft commercial wreaths, 10 ft garland sections." },
   "commercial-bows": { title: "Commercial bows", image: "/images/products/ccs-15-red-structural-bow-no-trim-with-20-tails-1.webp", blurb: "Structural bows 15 to 60 in, outdoor-rated." },
   trees: { title: "Commercial trees", image: "/images/products/ccs-premium-commercial-panel-trees-2.webp", blurb: "Lobby trees to 38 ft panel towers." },
-  "mini-lights": { title: "Mini lights", image: "/images/Commercial-Christmas-Warm-White-Pure-Twinkle-Mini-Light-5mm-Green-Wire-Close-Up.webp", blurb: "5mm strands for tree wraps and shrubs." },
+  "mini-lights": { title: "Mini lights", image: "/images/products/mini-5mm-warm-white.webp", blurb: "5mm strands in seven colours for tree wraps and shrubs." },
   ornaments: { title: "Giant ornaments & props", image: "/images/products/ccs-giant-glitter-ornament-1.webp", blurb: "Fiberglass ornaments, stacks and nutcrackers." },
   animals: { title: "Animals", image: "/images/Picture23.jpg", blurb: "Lit reindeer, bears, penguins and more." },
   "2d": { title: "2D motifs", image: "/images/5.25-2D-LED-Snowman.jpg", blurb: "Flat LED motifs for walls and poles." },
   "snowfall-lights": { title: "Snowfall tubes", image: "/images/Commercial-Grade-LED-Christmas-Pure-White-C9-Base-Snow-Fall-Lights-Close-Up-2-1.webp", blurb: "Cascading meteor tubes." },
   "super-bright-globe-lights-g20": { title: "G20 globe lights", image: "/images/Commercial-Christmas-G20-Multi-Bulb-Unlit-Close-Up-Thumbnail-1080-Alt-1.webp", blurb: "Patio and café globes." },
   "extension-cords-and-wire": { title: "Wire, spools & plugs", image: "/images/products/ccs-500-light-spools-c7-c9-12-bulb-spacing-3.webp", blurb: "SPT-1/2 wire, socket spools, vampire plugs." },
-  accessories: { title: "Accessories", image: "/images/Commercial-Christmas-Lawn-Stake-5-Inch-Black.webp", blurb: "Timers, clips, stakes, floodlights." },
+  accessories: { title: "Accessories", image: "/images/Commercial-Christmas-Lawn-Stake-5-Inch-Black.webp", blurb: "Roofline clips, plugs, sockets and stakes." },
   "permanent-lighting-kits": { title: "Permanent lighting kits", image: "/images/kits/permanent-led-roofline-lights-warm-white-night.webp", blurb: "12V RGBW roofline kits, 50–250 ft." },
+  "permanent-lighting-parts": { title: "Permanent lighting parts", image: "/images/kits/aluminum-track.webp", blurb: "Track, puck strands, cords, controller and power." },
   "new-products": { title: "New this season", image: "/images/products/cd-the-toque-3.webp", blurb: "Fresh arrivals." },
   "last-chance": { title: "Last chance", image: "/images/Commercial-Christmas-5-Inch-Lawn-Stake-Black-Close-Up__02767.1598493399.1280.1280.webp", blurb: "While stock lasts." }
 };

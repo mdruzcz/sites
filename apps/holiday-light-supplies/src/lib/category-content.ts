@@ -114,8 +114,8 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
   "mini-lights": {
     h1: "Commercial 5mm Mini Lights",
     metaTitle: "Commercial 5mm LED Mini Lights Canada",
-    metaDescription: "Commercial-grade 5mm LED mini light strands for tree wraps, shrubs and garland. Warm and pure white, twinkle options, case pricing. Shipped from Ontario across Canada.",
-    intro: "The strand for tree trunks, canopies, shrubs and garland. Sealed 5mm LEDs on green wire, warm or pure white, with twinkle options.",
+    metaDescription: "Commercial 5mm LED mini lights: 100 LEDs on a 25 ft strand in warm white, cool white, red, green, orange, pink and purple. Case pricing, shipped across Canada.",
+    intro: "The strand for tree trunks, canopies, shrubs and garland: 100 5mm LEDs on 25 ft of green wire in warm white, cool white, red, green, orange, pink and purple, plus warm white on white wire.",
     photo: "town-park-trees",
     guide: { href: "/resources/how-to-wrap-trees-with-christmas-lights-commercial", label: "How to wrap trees" }
   },
@@ -130,7 +130,7 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
     h1: "LED Snowfall Tubes",
     metaTitle: "LED Snowfall Tube Lights",
     metaDescription: "Cascading LED snowfall tubes in 12 to 36 inch lengths for trees, canopies and entrances. Commercial-grade meteor lights shipped across Canada.",
-    intro: "Cascading meteor tubes that make a canopy look like falling snow. 12 to 36 inch, pure white, with C9, E12 or plug bases.",
+    intro: "Cascading meteor tubes that make a canopy look like falling snow. 12, 24 and 36 inch 5-packs in ten colours, with an E12 base, an E17 base or moulded plugs.",
     photo: "venue-fountain"
   },
   "extension-cords-and-wire": {
@@ -143,8 +143,8 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
   accessories: {
     h1: "Christmas Lighting Accessories",
     metaTitle: "Christmas Lighting Accessories & Hardware",
-    metaDescription: "Timers, clips, lawn stakes, replacement sockets and PAR38 LED floodlights for commercial Christmas lighting installs. Shipped across Canada from Ontario.",
-    intro: "The small parts that make an install hold: timers, clips, stakes, replacement sockets and floodlights.",
+    metaDescription: "All-in-one, shingle, parapet, S and surface mount clips, lawn stakes, plugs and replacement sockets for commercial Christmas lighting installs. Shipped across Canada.",
+    intro: "The small parts that make an install hold: all-in-one, shingle and parapet clips, lawn stakes, plugs and replacement sockets.",
     photo: "commercial-roofline"
   },
   "permanent-lighting-kits": {
@@ -155,10 +155,19 @@ export const CATEGORY_CONTENT: Record<string, CategoryContent> = {
     photo: "commercial-roofline",
     tips: ["Measure the lit roofline and round up to the next kit size — corners and offcuts eat a few feet.", "Track in white, black, brown or wicker disappears against fascia in daylight.", "Add-on strands, track and connectors are available for odd rooflines."],
     faq: [
-      { q: "Who makes the kits?", a: "Forever Lights, our sister brand in London, Ontario. Same kits and pricing as foreverlights.ca, with DIY or professional installation available." },
+      { q: "Who makes the kits?", a: "Forever Lights, our sister brand in London, Ontario. The same kits sold on foreverlights.ca, with DIY or professional installation available." },
+      { q: "Can I buy extra track, strands or cords on their own?", a: "Yes. Track 2-packs, puck strands from 1 to 5 pucks, extension cords, the controller and the power supply are listed under Permanent Lighting Parts." },
       { q: "Do I need an electrician?", a: "No. The 150 W power supply plugs into a standard GFCI-protected outdoor outlet and the run is 12V low voltage." }
     ],
     guide: { href: "/resources/permanent-led-lighting-for-commercial-buildings", label: "Permanent lighting for commercial buildings" }
+  },
+  "permanent-lighting-parts": {
+    h1: "Permanent Lighting Parts",
+    metaTitle: "Permanent LED Lighting Parts: Track, Strands, Cords",
+    metaDescription: "Parts for 12V permanent roofline lighting: aluminum track 2-packs, puck light strands from 1 to 5 pucks, extension cords, controller and power supply. Shipped across Canada.",
+    intro: "Everything to extend or repair a 12V permanent lighting system: track in four colours, puck strands from 1 to 5 pucks to finish a run exactly, extension cords, the controller and the power supply.",
+    photo: "commercial-roofline",
+    tips: ["Match the track colour to your soffit or fascia. It is the only part you see in daylight.", "Short strands (1 to 4 pucks) finish a run at a corner or peak without spare pucks left over.", "Starting from scratch? A kit costs less than buying the parts one by one."]
   },
   "new-products": {
     h1: "New Commercial Christmas Products",

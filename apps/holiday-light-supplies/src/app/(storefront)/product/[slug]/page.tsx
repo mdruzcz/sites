@@ -1,4 +1,5 @@
-import { notFound } from "next/navigation";
+import { notFound, permanentRedirect } from "next/navigation";
+import { archivedRedirect } from "@/lib/catalog-preview";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { getProduct, getCategories, primaryImage, priceRange, productCategorySlugs, relatedProducts } from "@/lib/catalog";
@@ -64,6 +65,11 @@ export default async function ProductPage({ params }: PageProps) {
   const { slug } = await params;
   const product = await getProduct(slug);
   if (!product) notFound();
+  // A listing that has been retired sends its old link to the page that replaced it.
+  if (product.status !== "active") {
+    const to = archivedRedirect(slug);
+    if (to) permanentRedirect(to);
+  }
 
   const [categories, related] = await Promise.all([getCategories(), relatedProducts(product, 4)]);
   const catSlugs = productCategorySlugs(product, categories);

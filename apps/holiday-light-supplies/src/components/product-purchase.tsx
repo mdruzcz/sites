@@ -54,32 +54,41 @@ function groupVariants(variants: Variant[]) {
 export function ProductPurchase({ productName, productSlug, variants, quoteOnly }: Props) {
   const router = useRouter();
   const { openMiniCart } = useUI();
-  const [variantId, setVariantId] = useState(variants[0]?.id ?? "");
+  // Track colour is never preselected on kits and track: a default colour is how people end up with the wrong track.
+  const trackColourChoice =
+    variants.length > 1 && variants.every((v) => (v.attribute_type ?? "").toLowerCase() === "color" && /^(black|white|wicker|brown|beige)$/i.test(v.attribute_value ?? ""));
+  const [variantId, setVariantId] = useState(trackColourChoice ? "" : variants[0]?.id ?? "");
+  const [needColour, setNeedColour] = useState(false);
   const [qty, setQty] = useState(1);
   const [pending, startTransition] = useTransition();
   const [wishlisted, setWishlisted] = useState(false);
   const { hasAttributes } = groupVariants(variants);
 
   const variant = variants.find((v) => v.id === variantId);
+  const shown = variant ?? variants[0];
   const stockOf = (v: Variant) => (v.on_hand > 0 ? "in" : v.allow_backorder ? "special" : "out");
   const stock = variant ? stockOf(variant) : "in";
   const outOfStock = stock === "out";
   const specialOrder = stock === "special";
   const lowStock = !!variant && variant.on_hand > 0 && variant.on_hand < 10 && !quoteOnly;
+  // A staged listing shown by the local catalogue preview: it is not in the database yet, so it cannot go in a cart.
+  const previewOnly = !!variant && variant.id.startsWith("preview-");
 
   useEffect(() => {
     setWishlisted(readWishlist().includes(productSlug));
   }, [productSlug]);
 
   function add() {
-    if (!variant) return;
+    if (!variant) setNeedColour(trackColourChoice);
+    if (!variant || previewOnly) return;
     startTransition(async () => {
       await addToCartAction(variant.id, qty);
       openMiniCart();
     });
   }
   function inquireNow() {
-    if (!variant) return;
+    if (!variant) setNeedColour(trackColourChoice);
+    if (!variant || previewOnly) return;
     startTransition(async () => {
       await addToCartAction(variant.id, qty);
       router.push("/checkout");
@@ -99,7 +108,7 @@ export function ProductPurchase({ productName, productSlug, variants, quoteOnly 
       {variants.length > 1 && (
         <div className="mb-4">
           <label className="label" htmlFor="variant-picker">
-            {hasAttributes ? "Choose option" : "Option"}
+            {trackColourChoice ? "Track colour" : hasAttributes ? "Choose option" : "Option"}
           </label>
           {variants.length <= 6 ? (
             <div className="flex flex-wrap gap-2">
@@ -107,7 +116,10 @@ export function ProductPurchase({ productName, productSlug, variants, quoteOnly 
                 <button
                   key={v.id}
                   type="button"
-                  onClick={() => setVariantId(v.id)}
+                  onClick={() => {
+                    setVariantId(v.id);
+                    setNeedColour(false);
+                  }}
                   aria-pressed={v.id === variantId}
                   className={`chip min-h-[40px] transition ${v.id === variantId ? "!border-[var(--color-brand)] !bg-[var(--color-brand-soft)] !text-[var(--color-brand)]" : ""} ${
                     stockOf(v) === "out" ? "opacity-50" : ""
@@ -132,11 +144,20 @@ export function ProductPurchase({ productName, productSlug, variants, quoteOnly 
         </div>
       )}
 
-      {variant && !quoteOnly && (
+      {trackColourChoice && (
+        <p className="-mt-2 mb-4 text-xs text-[var(--color-muted)]">Match the track to your soffit or fascia. It is the only part you see in daylight.</p>
+      )}
+      {needColour && (
+        <p role="alert" className="mb-4 rounded-xl bg-[var(--color-gold-soft)] px-4 py-2.5 text-sm font-semibold text-[var(--color-brand-dark)]">
+          Choose a track colour first.
+        </p>
+      )}
+
+      {shown && !quoteOnly && (
         <div className="mb-4 flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <p className="font-display text-3xl text-[var(--color-text)]">{formatCad(variant.price_cad)}</p>
-          {variant.compare_at_price_cad && variant.compare_at_price_cad > variant.price_cad && (
-            <p className="text-sm text-[var(--color-muted)] line-through">{formatCad(variant.compare_at_price_cad)}</p>
+          <p className="font-display text-3xl text-[var(--color-text)]">{formatCad(shown.price_cad)}</p>
+          {shown.compare_at_price_cad && shown.compare_at_price_cad > shown.price_cad && (
+            <p className="text-sm text-[var(--color-muted)] line-through">{formatCad(shown.compare_at_price_cad)}</p>
           )}
           <p className="text-xs text-[var(--color-muted)]">CAD · plus shipping &amp; tax</p>
         </div>
@@ -194,10 +215,10 @@ export function ProductPurchase({ productName, productSlug, variants, quoteOnly 
         <button
           type="button"
           onClick={add}
-          disabled={pending || outOfStock}
+          disabled={pending || outOfStock || previewOnly}
           className="btn-primary h-11 flex-1 disabled:opacity-50"
         >
-          <Icon.cart size={18} /> {pending ? "Adding…" : outOfStock ? "Sold out" : "Add to quote list"}
+          <Icon.cart size={18} /> {pending ? "Adding…" : outOfStock ? "Sold out" : previewOnly ? "Preview only, not live yet" : "Add to quote list"}
         </button>
         <button
           type="button"
