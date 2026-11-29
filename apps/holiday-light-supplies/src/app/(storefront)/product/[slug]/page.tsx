@@ -64,12 +64,13 @@ const PRODUCT_FAQ = (quoteOnly: boolean) => [
 export default async function ProductPage({ params }: PageProps) {
   const { slug } = await params;
   const product = await getProduct(slug);
-  if (!product) notFound();
   // A listing that has been retired sends its old link to the page that replaced it.
-  if (product.status !== "active") {
+  // (Retired listings are not readable by the storefront, so they arrive here as "not found".)
+  if (!product || product.status !== "active") {
     const to = archivedRedirect(slug);
     if (to) permanentRedirect(to);
   }
+  if (!product) notFound();
 
   const [categories, related] = await Promise.all([getCategories(), relatedProducts(product, 4)]);
   const catSlugs = productCategorySlugs(product, categories);
