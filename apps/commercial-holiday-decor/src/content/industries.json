@@ -12,20 +12,59 @@
     "intro": "Atrium trees, Santa photo sets, concourse displays and exterior lighting for enclosed malls and open-air centres. Installed overnight while the mall is closed, checked through the season and gone in January.",
     "heroPhoto": "own-mall-cabin",
     "tilePhoto": "own-mall-sleigh",
-    "gallery": ["own-mall-village", "own-mall-sleigh", "own-mall-reindeer", "own-mall-photo-set", "own-mall-concourse", "own-plaza-tree"],
+    "gallery": [
+      "own-mall-village",
+      "own-mall-sleigh",
+      "own-mall-reindeer",
+      "own-mall-photo-set",
+      "own-mall-concourse",
+      "own-mall-ceiling-garland"
+    ],
     "prioritiesHeading": "What a mall program has to get right",
     "priorities": [
-      { "title": "Overnight install, open on time", "text": "Crews work after close, floors are protected, and the concourse is clear and swept before the first tenant opens their gate." },
-      { "title": "A Santa set that handles a queue", "text": "Entry and exit points, room for a lineup, a position for the photographer and power where the camera and printer sit. We lay it out before we build it." },
-      { "title": "Scaled to the atrium", "text": "A tree that fills a living room disappears under a skylight. We measure ceiling height and sightlines from both levels, then size the tree and the set to suit." },
-      { "title": "Planned around fire code", "text": "Exits, egress widths and sprinkler clearances are marked on the plan first. Tell us what your fire prevention officer asks for and we design to it." }
+      {
+        "title": "Overnight install, open on time",
+        "text": "Crews work after close, floors are protected, and the concourse is clear and swept before the first tenant opens their gate."
+      },
+      {
+        "title": "A Santa set that handles a queue",
+        "text": "Entry and exit points, room for a lineup, a position for the photographer and power where the camera and printer sit. We lay it out before we build it."
+      },
+      {
+        "title": "Scaled to the atrium",
+        "text": "A tree that fills a living room disappears under a skylight. We measure ceiling height and sightlines from both levels, then size the tree and the set to suit."
+      },
+      {
+        "title": "Planned around fire code",
+        "text": "Exits, egress widths and sprinkler clearances are marked on the plan first. Tell us what your fire prevention officer asks for and we design to it."
+      }
     ],
     "scope": [
-      { "name": "Atrium and centre-court trees", "text": "Commercial trees from 12 feet up, pre-lit, with ornament and ribbon schemes matched to the mall's brand colours.", "product": "commercial-christmas-trees" },
-      { "name": "Santa sets and photo-ops", "text": "Cabins, sleighs, lit reindeer and seating built as one walk-through set with a clear way in and a clear way out.", "product": "custom-displays" },
-      { "name": "Concourse and entrance decor", "text": "Wreaths, garland runs and planter trees that carry the theme from the doors to centre court.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Oversized ornaments", "text": "Shatterproof ornament clusters for planters, fountains and suspended features.", "product": "giant-ornaments" },
-      { "name": "Exterior and parking lot", "text": "Pole-mounted motifs and entrance lighting so the season starts in the parking lot.", "product": "snowflakes-pole-motifs" }
+      {
+        "name": "Atrium and centre-court trees",
+        "text": "Commercial trees from 12 feet up, pre-lit, with ornament and ribbon schemes matched to the mall's brand colours.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Santa sets and photo-ops",
+        "text": "Cabins, sleighs, lit reindeer and seating built as one walk-through set with a clear way in and a clear way out.",
+        "product": "custom-displays"
+      },
+      {
+        "name": "Concourse and entrance decor",
+        "text": "Wreaths, garland runs and planter trees that carry the theme from the doors to centre court.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Oversized ornaments",
+        "text": "Shatterproof ornament clusters for planters, fountains and suspended features.",
+        "product": "giant-ornaments"
+      },
+      {
+        "name": "Exterior and parking lot",
+        "text": "Pole-mounted motifs and entrance lighting so the season starts in the parking lot.",
+        "product": "snowflakes-pole-motifs"
+      }
     ],
     "logistics": [
       "Site walk with your operations and marketing leads, with ceiling heights and floor loading confirmed",
@@ -35,15 +74,31 @@
       "January takedown, then labelled storage so next year's install is faster"
     ],
     "faqs": [
-      { "q": "When do you install mall decor?", "a": "Overnight, after the mall closes. Most centres want everything standing in early to mid November so it is ready for the Santa arrival event, so we work back from that date when we schedule." },
-      { "q": "Can you work with decor the mall already owns?", "a": "Yes. Send photos or let us look at it in storage. We can install what you own, replace what is tired and add new pieces so the whole program reads as one design." },
-      { "q": "Do you provide the Santa and the photographer?", "a": "No. We design, build and install the set and the decor. Your photo operator or events team staffs it. We plan the set around their camera position and power needs." },
-      { "q": "Is the decor bought or rented?", "a": "Either. Most centres buy the main pieces and have us store and maintain them, which lowers the cost of every season after the first. Seasonal rental is available on trees and displays." }
+      {
+        "q": "When do you install mall decor?",
+        "a": "Overnight, after the mall closes. Most centres want everything standing in early to mid November so it is ready for the Santa arrival event, so we work back from that date when we schedule."
+      },
+      {
+        "q": "Can you work with decor the mall already owns?",
+        "a": "Yes. Send photos or let us look at it in storage. We can install what you own, replace what is tired and add new pieces so the whole program reads as one design."
+      },
+      {
+        "q": "Do you provide the Santa and the photographer?",
+        "a": "No. We design, build and install the set and the decor. Your photo operator or events team staffs it. We plan the set around their camera position and power needs."
+      },
+      {
+        "q": "Is the decor bought or rented?",
+        "a": "Either. Most centres buy the main pieces and have us store and maintain them, which lowers the cost of every season after the first. Seasonal rental is available on trees and displays."
+      }
     ],
     "lp": {
       "headline": "Mall Christmas Decor, Installed Overnight",
       "sub": "Atrium trees, Santa sets and concourse displays for Ontario shopping centres. Designed to your floor plan, installed after close, serviced all season and taken down in January.",
-      "bullets": ["Overnight install, ready for opening", "Santa sets planned around the queue", "One contractor for decor, service and storage"]
+      "bullets": [
+        "Overnight install, ready for opening",
+        "Santa sets planned around the queue",
+        "One contractor for decor, service and storage"
+      ]
     }
   },
   {
@@ -59,20 +114,59 @@
     "intro": "Rooflines, entrance canopies, building-front wreaths and plaza trees for grocers, franchise locations, strip plazas and power centres. Sized to be seen from the parking lot and installed without getting in the way of customers.",
     "heroPhoto": "own-retail-timber",
     "tilePhoto": "own-retail-entrance",
-    "gallery": ["own-plaza-tree", "own-retail-entrance", "own-retail-gable", "own-retail-facade", "own-retail-columns", "own-plaza-tree-truck"],
+    "gallery": [
+      "own-plaza-tree",
+      "own-retail-entrance",
+      "own-retail-gable",
+      "own-retail-facade",
+      "own-retail-columns",
+      "own-plaza-tree-truck"
+    ],
     "prioritiesHeading": "What matters on a retail frontage",
     "priorities": [
-      { "title": "Visible from the road", "text": "Shoppers decide to pull in from a moving car. We size wreaths, trees and roofline runs for the viewing distance, not for the doorway." },
-      { "title": "Installed outside trading hours", "text": "Early morning or after close. Lift work in the parking lot is coned and supervised, and the entrance is never blocked while you are open." },
-      { "title": "The same look at every location", "text": "For multi-site operators we document the layout once, then repeat it store by store so the brand looks consistent across the region." },
-      { "title": "Nothing dark in December", "text": "A half-lit storefront is worse than none. In-season maintenance is in the contract, with no trip charges for call-backs." }
+      {
+        "title": "Visible from the road",
+        "text": "Shoppers decide to pull in from a moving car. We size wreaths, trees and roofline runs for the viewing distance, not for the doorway."
+      },
+      {
+        "title": "Installed outside trading hours",
+        "text": "Early morning or after close. Lift work in the parking lot is coned and supervised, and the entrance is never blocked while you are open."
+      },
+      {
+        "title": "The same look at every location",
+        "text": "For multi-site operators we document the layout once, then repeat it store by store so the brand looks consistent across the region."
+      },
+      {
+        "title": "Nothing dark in December",
+        "text": "A half-lit storefront is worse than none. In-season maintenance is in the contract, with no trip charges for call-backs."
+      }
     ],
     "scope": [
-      { "name": "Roofline and canopy lighting", "text": "Commercial LED along fascia, gables and entrance canopies, on timers set to your hours.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Building-front wreaths and garland", "text": "Four-foot and larger wreaths with bows, plus lit garland on columns and beams.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Plaza and pad-site trees", "text": "Freestanding decorated trees for the plaza entrance, the roundabout or the pad out front.", "product": "commercial-christmas-trees" },
-      { "name": "Parking lot poles", "text": "Snowflakes and motifs on light standards to carry the look across the whole lot.", "product": "snowflakes-pole-motifs" },
-      { "name": "Tree and shrub wraps", "text": "Existing landscape trees wrapped trunk and branch, which is often the best value on a plaza.", "product": "holiday-displays" }
+      {
+        "name": "Roofline and canopy lighting",
+        "text": "Commercial LED along fascia, gables and entrance canopies, on timers set to your hours.",
+        "product": "commercial-lighting"
+      },
+      {
+        "name": "Building-front wreaths and garland",
+        "text": "Four-foot and larger wreaths with bows, plus lit garland on columns and beams.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Plaza and pad-site trees",
+        "text": "Freestanding decorated trees for the plaza entrance, the roundabout or the pad out front.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Parking lot poles",
+        "text": "Snowflakes and motifs on light standards to carry the look across the whole lot.",
+        "product": "snowflakes-pole-motifs"
+      },
+      {
+        "name": "Tree and shrub wraps",
+        "text": "Existing landscape trees wrapped trunk and branch, which is often the best value on a plaza.",
+        "product": "commercial-lighting"
+      }
     ],
     "logistics": [
       "Site walk and measurements, including power at the roofline and in the lot",
@@ -82,15 +176,31 @@
       "January takedown, with everything stored and labelled by location"
     ],
     "faqs": [
-      { "q": "Can you decorate several locations for one brand?", "a": "Yes. We survey each store, standardise the design, and install them on one schedule with one invoice or one invoice per location, whichever your accounting prefers." },
-      { "q": "Who pays in a plaza, the landlord or the tenant?", "a": "We work with both. Landlords usually cover common areas, poles and the plaza tree. Tenants cover their own frontage. We can quote them separately on the same visit." },
-      { "q": "Will the install block our entrance?", "a": "No. Retail sites are done early morning or overnight. Where a lift has to sit in a traffic area during the day, it is coned and supervised and the doors stay clear." },
-      { "q": "How early do we need to book?", "a": "Booking opens in June for a same-season install. Roofline and wreath packages can sometimes be fitted in later, but the install calendar is usually full by September." }
+      {
+        "q": "Can you decorate several locations for one brand?",
+        "a": "Yes. We survey each store, standardise the design, and install them on one schedule with one invoice or one invoice per location, whichever your accounting prefers."
+      },
+      {
+        "q": "Who pays in a plaza, the landlord or the tenant?",
+        "a": "We work with both. Landlords usually cover common areas, poles and the plaza tree. Tenants cover their own frontage. We can quote them separately on the same visit."
+      },
+      {
+        "q": "Will the install block our entrance?",
+        "a": "No. Retail sites are done early morning or overnight. Where a lift has to sit in a traffic area during the day, it is coned and supervised and the doors stay clear."
+      },
+      {
+        "q": "How early do we need to book?",
+        "a": "Booking opens in June for a same-season install. Roofline and wreath packages can sometimes be fitted in later, but the install calendar is usually full by September."
+      }
     ],
     "lp": {
       "headline": "Storefront Christmas Decor, Installed for You",
       "sub": "Roofline lighting, building-front wreaths and plaza trees for Ontario retailers and plaza owners. Sized to be seen from the road and installed outside your trading hours.",
-      "bullets": ["Installed before open or after close", "Multi-location programs on one schedule", "Outages fixed in season, no trip charges"]
+      "bullets": [
+        "Installed before open or after close",
+        "Multi-location programs on one schedule",
+        "Outages fixed in season, no trip charges"
+      ]
     }
   },
   {
@@ -106,19 +216,54 @@
     "intro": "Decorated lobby trees, elevator-hall trees, garland and exterior entrance lighting for office towers, head offices and multi-tenant buildings. Your team does not lift a box, and nothing is left in the electrical room in February.",
     "heroPhoto": "own-lobby-marble-wide",
     "tilePhoto": "own-lobby-gold",
-    "gallery": ["own-lobby-gold", "own-lobby-atrium", "own-lobby-flanking", "own-lobby-reception", "own-lobby-three-trees", "own-tower-entrance"],
+    "gallery": [
+      "own-lobby-gold",
+      "own-lobby-atrium",
+      "own-lobby-flanking",
+      "own-wreath-chandelier",
+      "own-wreath-elevator-hall",
+      "own-lobby-trio-burgundy"
+    ],
     "prioritiesHeading": "What a building manager needs from us",
     "priorities": [
-      { "title": "Installed after hours", "text": "Evening or weekend installs through the loading dock and service elevator, booked with your security desk ahead of time." },
-      { "title": "A tree that suits the lobby", "text": "Height, footprint and ribbon scheme are chosen for the ceiling, the stone and the building's brand, not pulled from a standard package." },
-      { "title": "Paperwork your building requires", "text": "Certificates of insurance naming the owner and manager, WSIB clearance and any contractor sign-in forms, sent before we arrive." },
-      { "title": "Nothing for your staff to store", "text": "We take everything away in January, repair it and store it. The same tree comes back next year looking new." }
+      {
+        "title": "Installed after hours",
+        "text": "Evening or weekend installs through the loading dock and service elevator, booked with your security desk ahead of time."
+      },
+      {
+        "title": "A tree that suits the lobby",
+        "text": "Height, footprint and ribbon scheme are chosen for the ceiling, the stone and the building's brand, not pulled from a standard package."
+      },
+      {
+        "title": "Paperwork your building requires",
+        "text": "Certificates of insurance naming the owner and manager, WSIB clearance and any contractor sign-in forms, sent before we arrive."
+      },
+      {
+        "title": "Nothing for your staff to store",
+        "text": "We take everything away in January, repair it and store it. The same tree comes back next year looking new."
+      }
     ],
     "scope": [
-      { "name": "Main lobby trees", "text": "Pre-lit commercial trees from 7.5 to 16 feet, professionally decorated with ribbon and shatterproof ornaments.", "product": "commercial-christmas-trees" },
-      { "name": "Elevator halls and reception", "text": "Smaller accent trees, lit gift boxes and potted trees for upper floors and tenant suites.", "product": "commercial-christmas-trees" },
-      { "name": "Garland and wreaths", "text": "Lit garland on railings, mezzanines and reception desks, and wreaths sized for tall walls and glazing.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Entrance and plaza lighting", "text": "Wrapped entrance trees, planter lighting and a lit exterior tree for the forecourt.", "product": "holiday-displays" }
+      {
+        "name": "Main lobby trees",
+        "text": "Pre-lit commercial trees from 7.5 to 16 feet, professionally decorated with ribbon and shatterproof ornaments.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Elevator halls and reception",
+        "text": "Smaller accent trees, lit gift boxes and potted trees for upper floors and tenant suites.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Garland and wreaths",
+        "text": "Lit garland on railings, mezzanines and reception desks, and wreaths sized for tall walls and glazing.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Entrance and plaza lighting",
+        "text": "Wrapped entrance trees, planter lighting and a lit exterior tree for the forecourt.",
+        "product": "commercial-lighting"
+      }
     ],
     "logistics": [
       "Walk-through with the property or facilities manager, including dock and elevator access",
@@ -128,15 +273,31 @@
       "January removal, inspection, repair and off-site storage"
     ],
     "faqs": [
-      { "q": "Can you match our corporate colours?", "a": "Yes. Ribbon, ornaments and picks are chosen per building. Gold and champagne, navy and silver, and red and gold are the most requested, and we can work from a brand guide." },
-      { "q": "Do you decorate individual tenant suites?", "a": "Yes. We often do the landlord's lobby and several tenant receptions in the same building on the same night, quoted separately." },
-      { "q": "We manage a portfolio. Can you do all the buildings?", "a": "Yes. We survey each building, put the whole portfolio on one schedule and invoice per property so costs land in the right budget." },
-      { "q": "What do you need from building security?", "a": "Dock and service elevator bookings and after-hours access for a named crew. We send the crew list and insurance certificates in advance." }
+      {
+        "q": "Can you match our corporate colours?",
+        "a": "Yes. Ribbon, ornaments and picks are chosen per building. Gold and champagne, navy and silver, and red and gold are the most requested, and we can work from a brand guide."
+      },
+      {
+        "q": "Do you decorate individual tenant suites?",
+        "a": "Yes. We often do the landlord's lobby and several tenant receptions in the same building on the same night, quoted separately."
+      },
+      {
+        "q": "We manage a portfolio. Can you do all the buildings?",
+        "a": "Yes. We survey each building, put the whole portfolio on one schedule and invoice per property so costs land in the right budget."
+      },
+      {
+        "q": "What do you need from building security?",
+        "a": "Dock and service elevator bookings and after-hours access for a named crew. We send the crew list and insurance certificates in advance."
+      }
     ],
     "lp": {
       "headline": "Lobby Christmas Trees, Decorated and Installed",
       "sub": "Professionally decorated lobby trees, garland and entrance lighting for Ontario office buildings. Installed after hours, checked through the season, removed and stored in January.",
-      "bullets": ["After-hours install through the dock", "Colour schemes matched to your building", "Insurance and WSIB certificates up front"]
+      "bullets": [
+        "After-hours install through the dock",
+        "Colour schemes matched to your building",
+        "Insurance and WSIB certificates up front"
+      ]
     }
   },
   {
@@ -152,19 +313,54 @@
     "intro": "Lobby trees, entrance decor and exterior lighting for administrative buildings, service counters, courthouses, libraries and civic centres. Quoted in the format your procurement process asks for and installed around public hours.",
     "heroPhoto": "own-lobby-elevators",
     "tilePhoto": "own-lobby-glass",
-    "gallery": ["own-lobby-glass", "own-lobby-three-trees", "own-condo-courtyard", "own-blue-spruce-office", "own-lobby-gift-boxes", "own-park-trees"],
+    "gallery": [
+      "own-lobby-glass",
+      "own-tree-vestibule",
+      "own-condo-courtyard",
+      "own-blue-spruce-office",
+      "own-lobby-trio-burgundy",
+      "own-park-trees"
+    ],
     "prioritiesHeading": "What public-sector buyers ask us for",
     "priorities": [
-      { "title": "A quote that fits your process", "text": "Purchase orders, written quotations, vendor registration forms and tender documents. Tell us the format and the deadline and we quote to it." },
-      { "title": "Inclusive, seasonal designs", "text": "Winter and seasonal schemes in neutral palettes for buildings that serve everyone, or a traditional look where that is the brief. You approve the design before anything is ordered." },
-      { "title": "Public access stays open", "text": "Work is scheduled before or after public hours. Accessible routes, counters and exits stay clear during and after the install." },
-      { "title": "Documents on file", "text": "Commercial liability insurance and WSIB certificates are supplied before work starts, with the building owner named as required." }
+      {
+        "title": "A quote that fits your process",
+        "text": "Purchase orders, written quotations, vendor registration forms and tender documents. Tell us the format and the deadline and we quote to it."
+      },
+      {
+        "title": "Inclusive, seasonal designs",
+        "text": "Winter and seasonal schemes in neutral palettes for buildings that serve everyone, or a traditional look where that is the brief. You approve the design before anything is ordered."
+      },
+      {
+        "title": "Public access stays open",
+        "text": "Work is scheduled before or after public hours. Accessible routes, counters and exits stay clear during and after the install."
+      },
+      {
+        "title": "Documents on file",
+        "text": "Commercial liability insurance and WSIB certificates are supplied before work starts, with the building owner named as required."
+      }
     ],
     "scope": [
-      { "name": "Lobby and atrium trees", "text": "Decorated commercial trees sized to the space, in a scheme approved by your communications or facilities lead.", "product": "commercial-christmas-trees" },
-      { "name": "Wreaths, garland and entrance decor", "text": "Building-scale wreaths and garland for entrances, counters and public halls.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Exterior and grounds lighting", "text": "Roofline outlines, wrapped trees and a lit outdoor tree for the forecourt or square.", "product": "holiday-displays" },
-      { "name": "Street and parking lot poles", "text": "Pole-mounted snowflakes and motifs for the site's own light standards.", "product": "snowflakes-pole-motifs" }
+      {
+        "name": "Lobby and atrium trees",
+        "text": "Decorated commercial trees sized to the space, in a scheme approved by your communications or facilities lead.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Wreaths, garland and entrance decor",
+        "text": "Building-scale wreaths and garland for entrances, counters and public halls.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Exterior and grounds lighting",
+        "text": "Roofline outlines, wrapped trees and a lit outdoor tree for the forecourt or square.",
+        "product": "architectural-lighting"
+      },
+      {
+        "name": "Street and parking lot poles",
+        "text": "Pole-mounted snowflakes and motifs for the site's own light standards.",
+        "product": "snowflakes-pole-motifs"
+      }
     ],
     "logistics": [
       "Site visit with facilities, with access rules and security requirements noted",
@@ -174,15 +370,31 @@
       "January takedown and storage, or handover to your own storage if you prefer"
     ],
     "faqs": [
-      { "q": "Can you respond to an RFQ or tender?", "a": "Yes. We are used to purchase orders, tender documentation and net terms. Send the documents and the closing date and we will respond in the required format." },
-      { "q": "Do you offer non-denominational designs?", "a": "Yes. Many public buildings ask for a winter or seasonal theme: greenery, warm-white light, snowflakes and neutral colours. We present options and you choose." },
-      { "q": "Can the decor be owned by the department?", "a": "Yes. Most public clients purchase the decor so it becomes an asset, and we store and maintain it between seasons. Seasonal rental is also available on trees and displays." },
-      { "q": "Do you work outside Southwestern Ontario?", "a": "Our shop is in Thamesford and most of our work is within Southwestern Ontario. Larger public-sector contracts elsewhere in the province are quoted with travel included." }
+      {
+        "q": "Can you respond to an RFQ or tender?",
+        "a": "Yes. We are used to purchase orders, tender documentation and net terms. Send the documents and the closing date and we will respond in the required format."
+      },
+      {
+        "q": "Do you offer non-denominational designs?",
+        "a": "Yes. Many public buildings ask for a winter or seasonal theme: greenery, warm-white light, snowflakes and neutral colours. We present options and you choose."
+      },
+      {
+        "q": "Can the decor be owned by the department?",
+        "a": "Yes. Most public clients purchase the decor so it becomes an asset, and we store and maintain it between seasons. Seasonal rental is also available on trees and displays."
+      },
+      {
+        "q": "Do you work outside Southwestern Ontario?",
+        "a": "Our shop is in Thamesford and most of our work is within Southwestern Ontario. Larger public-sector contracts elsewhere in the province are quoted with travel included."
+      }
     ],
     "lp": {
       "headline": "Holiday Decor for Government Buildings",
       "sub": "Lobby trees, entrance decor and exterior lighting for Ontario government offices and public buildings. Quoted to your procurement process and installed outside public hours.",
-      "bullets": ["POs, tenders and net terms welcome", "Inclusive seasonal designs you approve", "Insured, WSIB covered, certificates supplied"]
+      "bullets": [
+        "POs, tenders and net terms welcome",
+        "Inclusive seasonal designs you approve",
+        "Insured, WSIB covered, certificates supplied"
+      ]
     }
   },
   {
@@ -198,20 +410,59 @@
     "intro": "Reception-hall trees, staircase garland, entrance decor and exterior lighting for diplomatic missions and official residences. Designed with your protocol staff, installed by a small named crew and ready before the reception season starts.",
     "heroPhoto": "own-venue-fountain",
     "tilePhoto": "own-venue-roofline",
-    "gallery": ["own-venue-roofline", "own-lobby-flanking", "own-lobby-marble-wide", "own-lobby-blue-silver", "own-brewery-trees", "own-lobby-planters"],
+    "gallery": [
+      "own-venue-roofline",
+      "own-lobby-flanking",
+      "own-lobby-marble-wide",
+      "own-lobby-blue-silver",
+      "own-brewery-trees",
+      "own-wreath-blue-closeup"
+    ],
     "prioritiesHeading": "What a diplomatic property needs from a contractor",
     "priorities": [
-      { "title": "Your security protocol, followed", "text": "Crew names and vehicle details are sent in advance, identification is carried, and we work escorted or within the areas you set." },
-      { "title": "Discretion", "text": "We do not photograph or publish diplomatic properties without written permission, and we do not name our clients." },
-      { "title": "Designed with protocol in mind", "text": "National colours, flags and existing artwork are respected. Schemes range from classic Christmas to a neutral winter look, approved by your staff before we order." },
-      { "title": "Ready for the first reception", "text": "We work back from your event calendar so the residence and the chancery are finished before the first guests arrive." }
+      {
+        "title": "Your security protocol, followed",
+        "text": "Crew names and vehicle details are sent in advance, identification is carried, and we work escorted or within the areas you set."
+      },
+      {
+        "title": "Discretion",
+        "text": "We do not photograph or publish diplomatic properties without written permission, and we do not name our clients."
+      },
+      {
+        "title": "Designed with protocol in mind",
+        "text": "National colours, flags and existing artwork are respected. Schemes range from classic Christmas to a neutral winter look, approved by your staff before we order."
+      },
+      {
+        "title": "Ready for the first reception",
+        "text": "We work back from your event calendar so the residence and the chancery are finished before the first guests arrive."
+      }
     ],
     "scope": [
-      { "name": "Reception and hall trees", "text": "Tall decorated trees for reception rooms and entrance halls, with ribbon and ornament schemes chosen for the room.", "product": "commercial-christmas-trees" },
-      { "name": "Staircase and mantel garland", "text": "Lit garland for banisters, mantels and doorways, fitted without fixings that mark heritage woodwork.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Entrance and gate decor", "text": "Wreaths, lit planters and entrance trees for the front door, portico and gates.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Exterior and grounds lighting", "text": "Warm-white roofline outlines and wrapped trees along the drive and around the forecourt.", "product": "holiday-displays" },
-      { "name": "Custom pieces", "text": "Bespoke displays in national colours or built around an emblem, made to order.", "product": "custom-displays" }
+      {
+        "name": "Reception and hall trees",
+        "text": "Tall decorated trees for reception rooms and entrance halls, with ribbon and ornament schemes chosen for the room.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Staircase and mantel garland",
+        "text": "Lit garland for banisters, mantels and doorways, fitted without fixings that mark heritage woodwork.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Entrance and gate decor",
+        "text": "Wreaths, lit planters and entrance trees for the front door, portico and gates.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Exterior and grounds lighting",
+        "text": "Warm-white roofline outlines and wrapped trees along the drive and around the forecourt.",
+        "product": "architectural-lighting"
+      },
+      {
+        "name": "Custom pieces",
+        "text": "Bespoke displays in national colours or built around an emblem, made to order.",
+        "product": "custom-displays"
+      }
     ],
     "logistics": [
       "A consultation with your administrative or residence manager, on site or by video",
@@ -221,15 +472,31 @@
       "In-season checks before major receptions, then January removal and storage"
     ],
     "faqs": [
-      { "q": "Do you work in Ottawa and Toronto?", "a": "Our shop is in Thamesford in Southwestern Ontario. Diplomatic and official contracts in Toronto, Ottawa and elsewhere in Ontario are taken by arrangement and quoted with travel included in the one price." },
-      { "q": "Can your crew be cleared in advance?", "a": "Yes. We send full names, identification details and vehicle information as early as you need them, and the same people who are cleared are the people who arrive." },
-      { "q": "Can we see the design before committing?", "a": "Yes. You receive a written proposal with the colour scheme, the pieces and where each one goes. Nothing is ordered until it is approved." },
-      { "q": "Will you remove everything after the season?", "a": "Yes. Removal is booked for January, or earlier if your calendar requires it. The decor is inspected, repaired and stored for next year, or returned to you." }
+      {
+        "q": "Do you work in Ottawa and Toronto?",
+        "a": "Our shop is in Thamesford in Southwestern Ontario. Diplomatic and official contracts in Toronto, Ottawa and elsewhere in Ontario are taken by arrangement and quoted with travel included in the one price."
+      },
+      {
+        "q": "Can your crew be cleared in advance?",
+        "a": "Yes. We send full names, identification details and vehicle information as early as you need them, and the same people who are cleared are the people who arrive."
+      },
+      {
+        "q": "Can we see the design before committing?",
+        "a": "Yes. You receive a written proposal with the colour scheme, the pieces and where each one goes. Nothing is ordered until it is approved."
+      },
+      {
+        "q": "Will you remove everything after the season?",
+        "a": "Yes. Removal is booked for January, or earlier if your calendar requires it. The decor is inspected, repaired and stored for next year, or returned to you."
+      }
     ],
     "lp": {
       "headline": "Holiday Decorating for Embassies & Consulates",
       "sub": "Reception trees, staircase garland, entrance decor and exterior lighting for diplomatic missions and official residences in Ontario. Discreet, insured and finished before your first reception.",
-      "bullets": ["Named crew submitted for clearance", "Designs approved by your protocol staff", "Installed, maintained and removed for you"]
+      "bullets": [
+        "Named crew submitted for clearance",
+        "Designs approved by your protocol staff",
+        "Installed, maintained and removed for you"
+      ]
     }
   },
   {
@@ -245,20 +512,59 @@
     "intro": "Civic trees, pole-mounted snowflakes, park and tree lighting and photo-op displays for main streets, town squares and municipal facilities. One contractor from the council report to the January takedown.",
     "heroPhoto": "own-downtown-trees",
     "tilePhoto": "own-park-arch",
-    "gallery": ["own-town-square", "own-park-arch", "own-park-trees", "own-snowy-park", "own-cone-plaza", "own-cone-walkway"],
+    "gallery": [
+      "own-town-square",
+      "own-park-arch",
+      "own-park-trees",
+      "own-snowy-park",
+      "own-cone-plaza",
+      "own-cone-walkway"
+    ],
     "prioritiesHeading": "What a downtown program has to deliver",
     "priorities": [
-      { "title": "The whole street, not one building", "text": "Pole motifs, wrapped street trees and a centrepiece tree tie a main street together so visitors read it as one place." },
-      { "title": "Ready for the tree lighting", "text": "We schedule back from your light-up night or Santa Claus parade and test everything beforehand, so the switch works when the mayor throws it." },
-      { "title": "Budgets that span years", "text": "Buy the pieces once and add to them each year. We can phase a program over several budgets and show the cost per season." },
-      { "title": "Procurement-ready", "text": "Purchase orders, tender responses, net terms and the insurance and WSIB certificates a municipal vendor file needs." }
+      {
+        "title": "The whole street, not one building",
+        "text": "Pole motifs, wrapped street trees and a centrepiece tree tie a main street together so visitors read it as one place."
+      },
+      {
+        "title": "Ready for the tree lighting",
+        "text": "We schedule back from your light-up night or Santa Claus parade and test everything beforehand, so the switch works when the mayor throws it."
+      },
+      {
+        "title": "Budgets that span years",
+        "text": "Buy the pieces once and add to them each year. We can phase a program over several budgets and show the cost per season."
+      },
+      {
+        "title": "Procurement-ready",
+        "text": "Purchase orders, tender responses, net terms and the insurance and WSIB certificates a municipal vendor file needs."
+      }
     ],
     "scope": [
-      { "name": "Civic and town-square trees", "text": "Landmark trees from 14 feet to giant cone trees for the square, plus lighting for a living tree if you have one.", "product": "giant-trees" },
-      { "name": "Pole-mounted snowflakes and motifs", "text": "LED snowflakes, stars and custom motifs on street-light poles, with brackets sized to your poles.", "product": "snowflakes-pole-motifs" },
-      { "name": "Street tree and park lighting", "text": "Trunk and branch wraps, lit archways and pathway lighting for parks and boulevards.", "product": "holiday-displays" },
-      { "name": "Garland and pole wraps", "text": "Lit garland, wreaths and banners for poles, bridges and civic buildings.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Photo-op displays", "text": "Walk-through ornaments, frames and custom pieces that give people a reason to come downtown.", "product": "giant-ornaments" }
+      {
+        "name": "Civic and town-square trees",
+        "text": "Landmark trees from 14 feet to giant cone trees for the square, plus lighting for a living tree if you have one.",
+        "product": "giant-trees"
+      },
+      {
+        "name": "Pole-mounted snowflakes and motifs",
+        "text": "LED snowflakes, stars and custom motifs on street-light poles, with brackets sized to your poles.",
+        "product": "snowflakes-pole-motifs"
+      },
+      {
+        "name": "Street tree and park lighting",
+        "text": "Trunk and branch wraps, lit archways and pathway lighting for parks and boulevards.",
+        "product": "commercial-lighting"
+      },
+      {
+        "name": "Garland and pole wraps",
+        "text": "Lit garland, wreaths and banners for poles, bridges and civic buildings.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Photo-op displays",
+        "text": "Walk-through ornaments, frames and custom pieces that give people a reason to come downtown.",
+        "product": "giant-ornaments"
+      }
     ],
     "logistics": [
       "Street walk with staff to count poles, check brackets and find power",
@@ -268,15 +574,31 @@
       "January takedown, repair and labelled off-season storage"
     ],
     "faqs": [
-      { "q": "Do you work with municipalities and BIAs?", "a": "Yes. We handle downtown BIA programs, civic squares and municipal facilities, and we are used to purchase orders, tender documentation and net terms." },
-      { "q": "Can we phase a program over several years?", "a": "Yes. Many towns start with the square and a block of pole motifs, then extend the street each year. We plan the whole program first so every phase matches." },
-      { "q": "Can you install decor we already own?", "a": "Yes. We can install, repair and store existing motifs and trees, replace failed lighting and add new pieces alongside them." },
-      { "q": "Who deals with hydro poles and road occupancy?", "a": "Tell us who owns the poles and what permits your municipality requires. We supply the insurance certificates and equipment details the approvals ask for and work to the traffic control your road authority sets." }
+      {
+        "q": "Do you work with municipalities and BIAs?",
+        "a": "Yes. We handle downtown BIA programs, civic squares and municipal facilities, and we are used to purchase orders, tender documentation and net terms."
+      },
+      {
+        "q": "Can we phase a program over several years?",
+        "a": "Yes. Many towns start with the square and a block of pole motifs, then extend the street each year. We plan the whole program first so every phase matches."
+      },
+      {
+        "q": "Can you install decor we already own?",
+        "a": "Yes. We can install, repair and store existing motifs and trees, replace failed lighting and add new pieces alongside them."
+      },
+      {
+        "q": "Who deals with hydro poles and road occupancy?",
+        "a": "Tell us who owns the poles and what permits your municipality requires. We supply the insurance certificates and equipment details the approvals ask for and work to the traffic control your road authority sets."
+      }
     ],
     "lp": {
       "headline": "Downtown Christmas Decor for Towns & BIAs",
       "sub": "Civic trees, pole-mounted snowflakes, street tree lighting and photo-op displays for Ontario municipalities and BIAs. Installed before your tree lighting and stored for next year.",
-      "bullets": ["Plans and budgets ready for council", "POs, tenders and net terms welcome", "Installed, maintained, removed and stored"]
+      "bullets": [
+        "Plans and budgets ready for council",
+        "POs, tenders and net terms welcome",
+        "Installed, maintained, removed and stored"
+      ]
     }
   },
   {
@@ -292,19 +614,54 @@
     "intro": "Lobby trees, entrance garland, patio lighting and grounds lighting for hotels, restaurants, breweries, golf clubs and banquet venues. Finished before party season and installed while your guests are somewhere else.",
     "heroPhoto": "own-brewery-trees",
     "tilePhoto": "own-venue-fountain",
-    "gallery": ["own-venue-fountain", "own-venue-roofline", "own-patio-bistro", "own-cone-trees", "own-lobby-reception", "own-lobby-planters"],
+    "gallery": [
+      "own-venue-fountain",
+      "own-venue-roofline",
+      "own-patio-bistro",
+      "own-cone-trees",
+      "own-lobby-reception",
+      "own-lobby-planters"
+    ],
     "prioritiesHeading": "What hospitality properties ask for",
     "priorities": [
-      { "title": "Finished before party season", "text": "Corporate parties start in mid November. We schedule so the property is fully dressed before the first booking, not halfway through." },
-      { "title": "Installed around guests", "text": "Lobby work happens overnight or between check-out and check-in. Exterior work is planned around arrivals and events." },
-      { "title": "A backdrop people photograph", "text": "The tree in the lobby and the lights on the drive end up in every guest photo. We design them to look good on a phone at night." },
-      { "title": "Warm, not flashing", "text": "Warm-white light, real ribbon work and consistent colour temperature across the property. It should feel like your brand, not a strip mall." }
+      {
+        "title": "Finished before party season",
+        "text": "Corporate parties start in mid November. We schedule so the property is fully dressed before the first booking, not halfway through."
+      },
+      {
+        "title": "Installed around guests",
+        "text": "Lobby work happens overnight or between check-out and check-in. Exterior work is planned around arrivals and events."
+      },
+      {
+        "title": "A backdrop people photograph",
+        "text": "The tree in the lobby and the lights on the drive end up in every guest photo. We design them to look good on a phone at night."
+      },
+      {
+        "title": "Warm, not flashing",
+        "text": "Warm-white light, real ribbon work and consistent colour temperature across the property. It should feel like your brand, not a strip mall."
+      }
     ],
     "scope": [
-      { "name": "Lobby and dining-room trees", "text": "Decorated commercial trees and matching accent trees for reception, lounges and banquet rooms.", "product": "commercial-christmas-trees" },
-      { "name": "Entrance garland and wreaths", "text": "Lit garland on porticos, columns and doors, with building-scale wreaths above the entrance.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Roofline and grounds lighting", "text": "Warm-white roofline outlines and wrapped trees along the drive, the patio and the forecourt.", "product": "holiday-displays" },
-      { "name": "Photo-op pieces", "text": "A statement tree, oversized ornaments or a custom piece guests will stop at.", "product": "giant-ornaments" }
+      {
+        "name": "Lobby and dining-room trees",
+        "text": "Decorated commercial trees and matching accent trees for reception, lounges and banquet rooms.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Entrance garland and wreaths",
+        "text": "Lit garland on porticos, columns and doors, with building-scale wreaths above the entrance.",
+        "product": "wreaths-garlands-pole-decor"
+      },
+      {
+        "name": "Roofline and grounds lighting",
+        "text": "Warm-white roofline outlines and wrapped trees along the drive, the patio and the forecourt.",
+        "product": "commercial-lighting"
+      },
+      {
+        "name": "Photo-op pieces",
+        "text": "A statement tree, oversized ornaments or a custom piece guests will stop at.",
+        "product": "giant-ornaments"
+      }
     ],
     "logistics": [
       "Site walk with the general manager or events lead and a look at the event calendar",
@@ -314,15 +671,31 @@
       "January takedown and storage, timed around your winter bookings"
     ],
     "faqs": [
-      { "q": "When should a venue book?", "a": "Booking opens in June. Venues that host November parties should book early, because we install hospitality properties first so they are ready for the first events." },
-      { "q": "Can you decorate banquet rooms for a single event?", "a": "Our contracts are for the season rather than one evening. If you want the banquet rooms dressed for the whole season, yes, and we plan around room turnovers." },
-      { "q": "Can you light the trees along our driveway?", "a": "Yes. Trunk and branch wraps on mature trees are one of the most effective things a venue can do, and they are quoted per tree after we see them." },
-      { "q": "What if something goes out before a big event?", "a": "Call us. In-season maintenance is part of the contract and there are no trip charges. Tell us the event date and we will get there before it." }
+      {
+        "q": "When should a venue book?",
+        "a": "Booking opens in June. Venues that host November parties should book early, because we install hospitality properties first so they are ready for the first events."
+      },
+      {
+        "q": "Can you decorate banquet rooms for a single event?",
+        "a": "Our contracts are for the season rather than one evening. If you want the banquet rooms dressed for the whole season, yes, and we plan around room turnovers."
+      },
+      {
+        "q": "Can you light the trees along our driveway?",
+        "a": "Yes. Trunk and branch wraps on mature trees are one of the most effective things a venue can do, and they are quoted per tree after we see them."
+      },
+      {
+        "q": "What if something goes out before a big event?",
+        "a": "Call us. In-season maintenance is part of the contract and there are no trip charges. Tell us the event date and we will get there before it."
+      }
     ],
     "lp": {
       "headline": "Christmas Decor for Hotels & Event Venues",
       "sub": "Lobby trees, entrance garland and warm-white exterior lighting for Ontario hotels, restaurants and venues. Finished before party season and installed around your guests.",
-      "bullets": ["Ready before November bookings", "Installed in guest-quiet windows", "Serviced before your big events"]
+      "bullets": [
+        "Ready before November bookings",
+        "Installed in guest-quiet windows",
+        "Serviced before your big events"
+      ]
     }
   },
   {
@@ -338,19 +711,54 @@
     "intro": "Roofline lighting, courtyard displays, entrance wreaths and lobby trees for condominium corporations, apartment communities and retirement residences. One call covers every building you manage.",
     "heroPhoto": "own-courtyard",
     "tilePhoto": "own-condo-blue",
-    "gallery": ["own-condo-blue", "own-condo-courtyard", "own-lobby-planters", "own-lobby-three-trees", "own-tower-entrance", "own-cone-walkway"],
+    "gallery": [
+      "own-condo-blue",
+      "own-condo-courtyard",
+      "own-lobby-planters",
+      "own-tree-burgundy-gold",
+      "own-tower-entrance",
+      "own-cone-walkway"
+    ],
     "prioritiesHeading": "What a property manager needs from a decor contractor",
     "priorities": [
-      { "title": "One call for the whole portfolio", "text": "We survey every building, put them on one schedule and invoice per property, so each board or owner sees only its own cost." },
-      { "title": "A quote a board can approve", "text": "A clear drawing, a fixed price and options at two or three budget levels, ready to attach to the board package." },
-      { "title": "Residents are not disturbed", "text": "Lift work is done in daylight with notices posted in advance. No ladders against balconies and no access needed to units." },
-      { "title": "It comes down on time", "text": "January takedown is in the contract. Nothing is still on the building in March for residents to complain about." }
+      {
+        "title": "One call for the whole portfolio",
+        "text": "We survey every building, put them on one schedule and invoice per property, so each board or owner sees only its own cost."
+      },
+      {
+        "title": "A quote a board can approve",
+        "text": "A clear drawing, a fixed price and options at two or three budget levels, ready to attach to the board package."
+      },
+      {
+        "title": "Residents are not disturbed",
+        "text": "Lift work is done in daylight with notices posted in advance. No ladders against balconies and no access needed to units."
+      },
+      {
+        "title": "It comes down on time",
+        "text": "January takedown is in the contract. Nothing is still on the building in March for residents to complain about."
+      }
     ],
     "scope": [
-      { "name": "Roofline and balcony lighting", "text": "Commercial LED outlines on rooflines, parapets and entrance canopies, on timers.", "product": "wreaths-garlands-pole-decor" },
-      { "name": "Courtyard and entrance displays", "text": "Wrapped trees, lit planters and a courtyard tree for the shared outdoor space.", "product": "holiday-displays" },
-      { "name": "Lobby trees", "text": "A decorated lobby tree and accent trees, installed and removed without staff involvement.", "product": "commercial-christmas-trees" },
-      { "name": "Wreaths and garland", "text": "Building-scale wreaths for entrances and gables, and lit garland for columns and railings.", "product": "wreaths-garlands-pole-decor" }
+      {
+        "name": "Roofline and balcony lighting",
+        "text": "Commercial LED outlines on rooflines, parapets and entrance canopies, on timers.",
+        "product": "commercial-lighting"
+      },
+      {
+        "name": "Courtyard and entrance displays",
+        "text": "Wrapped trees, lit planters and a courtyard tree for the shared outdoor space.",
+        "product": "commercial-lighting"
+      },
+      {
+        "name": "Lobby trees",
+        "text": "A decorated lobby tree and accent trees, installed and removed without staff involvement.",
+        "product": "commercial-christmas-trees"
+      },
+      {
+        "name": "Wreaths and garland",
+        "text": "Building-scale wreaths for entrances and gables, and lit garland for columns and railings.",
+        "product": "wreaths-garlands-pole-decor"
+      }
     ],
     "logistics": [
       "Site walk at each property, with roof access and power confirmed",
@@ -360,15 +768,31 @@
       "January takedown and storage, labelled by building"
     ],
     "faqs": [
-      { "q": "Can you invoice each condo corporation separately?", "a": "Yes. Each building gets its own quote and its own invoice, even when we survey and install the whole portfolio together." },
-      { "q": "Do you need access to residents' units or balconies?", "a": "No. Roofline and facade work is done from lifts or from the roof. Balcony decor is only added where the corporation asks for it and arranges access." },
-      { "q": "Can you supply insurance for our vendor file?", "a": "Yes. Commercial liability and WSIB certificates are sent before work starts, naming the corporation and the management company as needed." },
-      { "q": "Is the decor bought or rented?", "a": "Either. Most corporations buy the lighting and trees so the cost drops after the first year, and we store and maintain them. Rental is available on trees and displays." }
+      {
+        "q": "Can you invoice each condo corporation separately?",
+        "a": "Yes. Each building gets its own quote and its own invoice, even when we survey and install the whole portfolio together."
+      },
+      {
+        "q": "Do you need access to residents' units or balconies?",
+        "a": "No. Roofline and facade work is done from lifts or from the roof. Balcony decor is only added where the corporation asks for it and arranges access."
+      },
+      {
+        "q": "Can you supply insurance for our vendor file?",
+        "a": "Yes. Commercial liability and WSIB certificates are sent before work starts, naming the corporation and the management company as needed."
+      },
+      {
+        "q": "Is the decor bought or rented?",
+        "a": "Either. Most corporations buy the lighting and trees so the cost drops after the first year, and we store and maintain them. Rental is available on trees and displays."
+      }
     ],
     "lp": {
       "headline": "Christmas Decor for Condos & Managed Properties",
       "sub": "Roofline lighting, courtyard displays and lobby trees for Ontario condos, apartment communities and managed portfolios. One contractor, one invoice per building, down in January.",
-      "bullets": ["Board-ready quotes with options", "One schedule for the whole portfolio", "Insurance and WSIB certificates supplied"]
+      "bullets": [
+        "Board-ready quotes with options",
+        "One schedule for the whole portfolio",
+        "Insurance and WSIB certificates supplied"
+      ]
     }
   }
 ]

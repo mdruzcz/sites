@@ -68,7 +68,12 @@ const OWN: { heading: string; href: string; photos: PhotoKey[] }[] = [
   {
     heading: "Offices & lobbies",
     href: "/industries/office-buildings",
-    photos: ["own-lobby-marble-wide", "own-lobby-gold", "own-lobby-reception", "own-lobby-three-trees"]
+    photos: ["own-lobby-marble-wide", "own-lobby-gold", "own-lobby-trio-burgundy", "own-tree-burgundy-gold"]
+  },
+  {
+    heading: "Wreaths & garland",
+    href: "/products/wreaths-garlands-pole-decor",
+    photos: ["own-wreath-elevator-hall", "own-mall-ceiling-garland", "own-wreath-chandelier", "own-wreath-blue-closeup"]
   },
   {
     heading: "Retail & plazas",
@@ -134,7 +139,7 @@ export default function GalleryPage() {
               <div className="flex flex-wrap items-center justify-between gap-4">
                 <h3 className="font-display h3-fluid">{group.heading}</h3>
                 <Link href={group.href} className="inline-flex min-h-11 items-center text-sm font-semibold text-[var(--color-ember-text)] hover:underline">
-                  How we work with {group.heading.toLowerCase()} →
+                  More on {group.heading.toLowerCase()} →
                 </Link>
               </div>
               <ul className="mt-5 grid grid-cols-2 gap-3 md:grid-cols-4 md:gap-4">

@@ -12,7 +12,10 @@ const nextConfig = {
       // The catalogue went from 4 lines to 10; keep the original URLs alive.
       { source: "/products/commercial-wreaths", destination: "/products/wreaths-garlands-pole-decor", permanent: true },
       { source: "/products/mega-trees", destination: "/products/commercial-christmas-trees", permanent: true },
-      { source: "/products/large-displays", destination: "/products/holiday-displays", permanent: true }
+      { source: "/products/large-displays", destination: "/products/holiday-displays", permanent: true },
+      // Florals and botanical gardens were dropped for the two lighting lines.
+      { source: "/products/seasonal-florals", destination: "/products", permanent: true },
+      { source: "/products/botanical-gardens", destination: "/products/architectural-lighting", permanent: true }
     ];
   },
   async headers() {

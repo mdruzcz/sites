@@ -20,7 +20,7 @@ function Wordmark() {
         Commercial <span className="text-[var(--color-gold-bright)]">Holiday Decor</span>
       </span>
       <span className="mt-1 text-[0.55rem] font-semibold uppercase tracking-[0.14em] text-white/65 sm:text-[0.6rem] sm:tracking-[0.18em]">
-        Thamesford · Southwestern Ontario
+        Southwestern Ontario
       </span>
     </span>
   );

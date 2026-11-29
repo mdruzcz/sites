@@ -430,5 +430,65 @@
     "alt": "Artificial topiary animal figure for commercial landscaping",
     "width": 1200,
     "height": 794
+  },
+  "own-cone-trees": {
+    "src": "/images/own/commercial-tree-wrapping-warm-white-lights-parking-lot.webp",
+    "alt": "Row of evergreen trees wrapped in warm-white Christmas lights outside a commercial property at night",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-retail-timber": {
+    "src": "/images/own/commercial-grocery-storefront-warm-white-christmas-lights.webp",
+    "alt": "Commercial storefront facade lined with warm-white Christmas lights and a lit wreath at night",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-brewery-trees": {
+    "src": "/images/own/commercial-christmas-tree-wrapping-brewery-exterior.webp",
+    "alt": "Warm-white wrapped trees lighting the entrance of a commercial brewery building at night",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-patio-bistro": {
+    "src": "/images/own/commercial-patio-bistro-lights-christmas-cone-trees.webp",
+    "alt": "Modern commercial building with patio bistro string lights beside lit cone trees and a tall evergreen",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-venue-fountain": {
+    "src": "/images/own/commercial-venue-warm-white-christmas-lights-and-fountain.webp",
+    "alt": "Grand event venue with warm-white roofline Christmas lights and tree wrapping around a stone fountain",
+    "width": 2000,
+    "height": 1500
+  },
+  "own-condo-blue": {
+    "src": "/images/own/commercial-building-blue-christmas-roofline-lights.webp",
+    "alt": "Corner of a commercial building lit with blue roofline lights and warm-white column garland at night",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-tower-entrance": {
+    "src": "/images/own/commercial-building-facade-christmas-tree-lighting.webp",
+    "alt": "Commercial office building facade with entrance trees wrapped in warm-white lights and blue accent uplighting.",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-blue-spruce-office": {
+    "src": "/images/own/commercial-building-roofline-lights-multicolor-evergreens.webp",
+    "alt": "Commercial building with warm-white roofline lights and two large multicolour-lit evergreens in the parking lot",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-downtown-trees": {
+    "src": "/images/own/downtown-warm-white-tree-lights-blue-planter-display.webp",
+    "alt": "City sidewalk lined with warm-white tree wraps and blue-lit planters outside a downtown office building.",
+    "width": 2000,
+    "height": 1506
+  },
+  "own-courtyard": {
+    "src": "/images/own/symmetrical-courtyard-christmas-tree-lighting-display.webp",
+    "alt": "Symmetrical courtyard walkway lined with trees wrapped in green and red Christmas lights leading to a decorated building entrance",
+    "width": 2000,
+    "height": 1506
   }
 }

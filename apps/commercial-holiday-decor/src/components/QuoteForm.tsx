@@ -8,7 +8,8 @@ import { rememberAttribution, trackLead, type Attribution } from "@/lib/gtm";
 const INTERESTS = [
   "Commercial Christmas trees",
   "Wreaths & garland",
-  "Roofline & building lighting",
+  "Commercial lighting (roofline & trees)",
+  "Architectural lighting",
   "Pole-mounted motifs",
   "Santa set / photo-op",
   "Lobby & interior decor",

@@ -9,20 +9,62 @@
     "summary": "Freestanding commercial Christmas trees from 8 to 30 feet — sectional steel frames, pre-strung commercial LED and anchoring engineered for exposed sites.",
     "intro": "A commercial tree has to do two jobs a retail tree never does: survive a season of open weather, and read from the far side of a parking lot. Ours are built on bolt-together steel frames, pre-strung with commercial-grade LED, and anchored with ballast plates or guy-wire rated for the wind exposure of the actual site. The 14-foot is the size most courtyards and entrances land on; past about 20 feet you are into civic-square territory.",
     "specs": [
-      ["Sizes", "8 ft · 10 ft · 12 ft · 14 ft · 16 ft · 20 ft · 25 ft · 30 ft"],
-      ["Frame", "Sectional steel, bolt-together, powder-coated"],
-      ["Lighting", "Pre-strung commercial LED — warm white, multi or RGB"],
-      ["Anchoring", "Ballast plate or guy-wire, specified to site exposure"],
-      ["Finish", "Choice of tip style, ornament package and topper"],
-      ["Storage", "Breaks down flat; off-season storage included"]
+      [
+        "Sizes",
+        "8 ft · 10 ft · 12 ft · 14 ft · 16 ft · 20 ft · 25 ft · 30 ft"
+      ],
+      [
+        "Frame",
+        "Sectional steel, bolt-together, powder-coated"
+      ],
+      [
+        "Lighting",
+        "Pre-strung commercial LED — warm white, multi or RGB"
+      ],
+      [
+        "Anchoring",
+        "Ballast plate or guy-wire, specified to site exposure"
+      ],
+      [
+        "Finish",
+        "Choice of tip style, ornament package and topper"
+      ],
+      [
+        "Storage",
+        "Breaks down flat; off-season storage included"
+      ]
     ],
     "items": [
-      { "name": "14′ Mega Tree", "detail": "The most-specified size. Courtyards, entrances and small squares.", "photo": "tree-2" },
-      { "name": "8′ – 12′ Trees", "detail": "Lobbies, covered entrances and tighter frontages.", "photo": "tree-3" },
-      { "name": "16′ – 20′ Trees", "detail": "Main plazas and multi-storey building fronts.", "photo": "tree-4" },
-      { "name": "Ornament Packages", "detail": "Oversized shatterproof ornament sets scaled to the tree.", "photo": "tree-5" },
-      { "name": "RGB Show Trees", "detail": "Pixel-mapped trees running scheduled colour shows.", "photo": "tree-6" },
-      { "name": "Tree Skirts & Bases", "detail": "Finished bases that hide ballast and power.", "photo": "tree-7" }
+      {
+        "name": "14′ Mega Tree",
+        "detail": "The most-specified size. Courtyards, entrances and small squares.",
+        "photo": "tree-2"
+      },
+      {
+        "name": "8′ – 12′ Trees",
+        "detail": "Lobbies, covered entrances and tighter frontages.",
+        "photo": "tree-3"
+      },
+      {
+        "name": "16′ – 20′ Trees",
+        "detail": "Main plazas and multi-storey building fronts.",
+        "photo": "tree-4"
+      },
+      {
+        "name": "Ornament Packages",
+        "detail": "Oversized shatterproof ornament sets scaled to the tree.",
+        "photo": "tree-5"
+      },
+      {
+        "name": "RGB Show Trees",
+        "detail": "Pixel-mapped trees running scheduled colour shows.",
+        "photo": "tree-6"
+      },
+      {
+        "name": "Tree Skirts & Bases",
+        "detail": "Finished bases that hide ballast and power.",
+        "photo": "tree-7"
+      }
     ]
   },
   {
@@ -35,19 +77,57 @@
     "summary": "Landmark-scale trees from 30 to 100 feet — engineered structures with lift-assisted installation, for downtown cores, malls and municipal squares.",
     "intro": "Past 30 feet a Christmas tree stops being décor and becomes a structure. These are engineered installations: a steel armature, a documented anchoring plan, lift-assisted assembly and a power distribution design. They are what a downtown BIA puts at the centre of a tree-lighting event, and they are specified around sightlines, crowd flow and how the square is used the rest of the year.",
     "specs": [
-      ["Sizes", "30 ft · 40 ft · 50 ft · 65 ft · 80 ft · 100 ft"],
-      ["Structure", "Engineered steel armature with documented load plan"],
-      ["Install", "Lift-assisted, multi-day, coned and supervised"],
-      ["Lighting", "Commercial LED with programmable controller options"],
-      ["Power", "Distribution design and load calculation included"],
-      ["Lead time", "Book by June; engineered sizes book earliest"]
+      [
+        "Sizes",
+        "30 ft · 40 ft · 50 ft · 65 ft · 80 ft · 100 ft"
+      ],
+      [
+        "Structure",
+        "Engineered steel armature with documented load plan"
+      ],
+      [
+        "Install",
+        "Lift-assisted, multi-day, coned and supervised"
+      ],
+      [
+        "Lighting",
+        "Commercial LED with programmable controller options"
+      ],
+      [
+        "Power",
+        "Distribution design and load calculation included"
+      ],
+      [
+        "Lead time",
+        "Book by June; engineered sizes book earliest"
+      ]
     ],
     "items": [
-      { "name": "30′ – 40′ Landmark Trees", "detail": "Downtown squares and mall centre courts.", "photo": "gtree-2" },
-      { "name": "50′ – 65′ Trees", "detail": "Civic centrepieces built around a lighting event.", "photo": "gtree-3" },
-      { "name": "80′ – 100′ Trees", "detail": "Regional landmark installations.", "photo": "gtree-4" },
-      { "name": "Programmable Light Shows", "detail": "Music-synced or scheduled colour sequences.", "photo": "gtree-5" },
-      { "name": "Event Packages", "detail": "Tree-lighting night staging, timing and on-site support.", "photo": "gtree-6" }
+      {
+        "name": "30′ – 40′ Landmark Trees",
+        "detail": "Downtown squares and mall centre courts.",
+        "photo": "gtree-2"
+      },
+      {
+        "name": "50′ – 65′ Trees",
+        "detail": "Civic centrepieces built around a lighting event.",
+        "photo": "gtree-3"
+      },
+      {
+        "name": "80′ – 100′ Trees",
+        "detail": "Regional landmark installations.",
+        "photo": "gtree-4"
+      },
+      {
+        "name": "Programmable Light Shows",
+        "detail": "Music-synced or scheduled colour sequences.",
+        "photo": "gtree-5"
+      },
+      {
+        "name": "Event Packages",
+        "detail": "Tree-lighting night staging, timing and on-site support.",
+        "photo": "gtree-6"
+      }
     ]
   },
   {
@@ -60,20 +140,195 @@
     "summary": "Commercial wreaths from 3 to 8 feet, matching garland runs, and pole wraps that turn a whole street into one continuous display.",
     "intro": "A residential wreath disappears on a commercial facade — from the parking lot it reads as a smudge. Four feet is the smallest size that holds a standard commercial entrance, which is why it is the one we specify most. Garland and pole wraps are what tie it together: once the light standards down a street are wrapped, the individual decorations stop reading as separate objects and the street reads as decorated.",
     "specs": [
-      ["Wreath sizes", "3 ft · 4 ft · 5 ft · 6 ft · 8 ft"],
-      ["Frame", "Welded steel, powder-coated, UV-stable PVC tips"],
-      ["Lighting", "Pre-lit commercial LED, warm white or multi"],
-      ["Bows", "Weatherproof velvet, colour to spec"],
-      ["Garland", "Continuous runs for railings, columns and canopies"],
-      ["Pole wraps", "Sized to the light standard; brackets included"]
+      [
+        "Wreath sizes",
+        "3 ft · 4 ft · 5 ft · 6 ft · 8 ft"
+      ],
+      [
+        "Frame",
+        "Welded steel, powder-coated, UV-stable PVC tips"
+      ],
+      [
+        "Lighting",
+        "Pre-lit commercial LED, warm white or multi"
+      ],
+      [
+        "Bows",
+        "Weatherproof velvet, colour to spec"
+      ],
+      [
+        "Garland",
+        "Continuous runs for railings, columns and canopies"
+      ],
+      [
+        "Pole wraps",
+        "Sized to the light standard; brackets included"
+      ]
     ],
     "items": [
-      { "name": "4′ Commercial Wreath", "detail": "The standard for entrances and building fronts.", "photo": "wreath-ornamented" },
-      { "name": "5′ – 8′ Wreaths", "detail": "Two-storey entrances, atriums and civic facades.", "photo": "pole-1" },
-      { "name": "Pole Wraps", "detail": "Lit garland spirals up street-light standards.", "photo": "pole-2" },
-      { "name": "Garland Runs", "detail": "Continuous pre-lit garland for railings and canopies.", "photo": "pole-3" },
-      { "name": "Street-Light Mounts", "detail": "Bracket-mounted wreaths and motifs at pole height.", "photo": "pole-4" },
-      { "name": "Fabric Bows", "detail": "Oversized weatherproof bows in colour to match.", "photo": "pole-5" }
+      {
+        "name": "4′ Commercial Wreath",
+        "detail": "The standard for entrances and building fronts.",
+        "photo": "wreath-ornamented"
+      },
+      {
+        "name": "5′ – 8′ Wreaths",
+        "detail": "Two-storey entrances, atriums and civic facades.",
+        "photo": "pole-1"
+      },
+      {
+        "name": "Pole Wraps",
+        "detail": "Lit garland spirals up street-light standards.",
+        "photo": "pole-2"
+      },
+      {
+        "name": "Garland Runs",
+        "detail": "Continuous pre-lit garland for railings and canopies.",
+        "photo": "pole-3"
+      },
+      {
+        "name": "Street-Light Mounts",
+        "detail": "Bracket-mounted wreaths and motifs at pole height.",
+        "photo": "pole-4"
+      },
+      {
+        "name": "Fabric Bows",
+        "detail": "Oversized weatherproof bows in colour to match.",
+        "photo": "pole-5"
+      }
+    ]
+  },
+  {
+    "slug": "commercial-lighting",
+    "name": "Commercial Lighting",
+    "headline": "Rooflines, entrances and trees, lit to be seen from the road.",
+    "eyebrow": "Roofline, building & tree lighting",
+    "scenePhoto": "own-cone-trees",
+    "photo": "own-retail-timber",
+    "summary": "Commercial-grade LED on rooflines, canopies, columns and landscape trees. Measured, installed on timers, serviced through the season and taken down in January.",
+    "intro": "Most commercial properties start here. A clean roofline, a lit entrance and the trees out front wrapped trunk and branch do more for a frontage than any single display. We use commercial-grade LED with sealed connections, cut every run to the building, clip rather than staple, and put the whole property on timers set to your hours. If a section goes dark in December, we come back and fix it.",
+    "specs": [
+      [
+        "Where it goes",
+        "Rooflines · gables · canopies · columns · railings · trees"
+      ],
+      [
+        "Lamp styles",
+        "C9 and C7 bulbs · mini lights · rope and strip outlines"
+      ],
+      [
+        "Colours",
+        "Warm white · cool white · single colour · multicolour"
+      ],
+      [
+        "Tree wraps",
+        "Trunk-only or full trunk and branch, by tree height"
+      ],
+      [
+        "Control",
+        "Timers and photocells set to your operating hours"
+      ],
+      [
+        "Access",
+        "Lift equipment where height requires it"
+      ]
+    ],
+    "items": [
+      {
+        "name": "Roofline & Gable Outlines",
+        "detail": "Straight, evenly spaced runs along fascia, parapets and gables.",
+        "photo": "own-retail-timber"
+      },
+      {
+        "name": "Tree & Trunk Wraps",
+        "detail": "Landscape trees wrapped trunk and branch, the best value on most sites.",
+        "photo": "own-brewery-trees"
+      },
+      {
+        "name": "Entrance & Canopy Lighting",
+        "detail": "Columns, beams and canopies lit so the front door reads first.",
+        "photo": "own-venue-fountain"
+      },
+      {
+        "name": "Patio & Bistro Lighting",
+        "detail": "Overhead string lighting for patios, courtyards and walkways.",
+        "photo": "own-patio-bistro"
+      },
+      {
+        "name": "Courtyards & Grounds",
+        "detail": "Shrubs, hedges and feature trees lit across shared outdoor space.",
+        "photo": "own-courtyard"
+      },
+      {
+        "name": "Street Trees & Boulevards",
+        "detail": "Consistent wraps down a street, plaza frontage or boulevard.",
+        "photo": "own-downtown-trees"
+      }
+    ]
+  },
+  {
+    "slug": "architectural-lighting",
+    "name": "Architectural Lighting",
+    "headline": "Light the building itself, not just the decorations on it.",
+    "eyebrow": "Facade, accent & colour lighting",
+    "scenePhoto": "own-condo-blue",
+    "photo": "own-condo-blue",
+    "summary": "Facade washes, column and soffit accents, colour uplighting and permanent programmable LED that make the architecture part of the display, in season and after it.",
+    "intro": "Architectural lighting works with the building: a colour wash up a facade, accents on columns and soffits, uplighting on the trees at the entrance, a crisp outline along a parapet. It can be seasonal, in holiday colours for November and December, or permanent, with programmable LED that changes for holidays, awareness campaigns and brand colours through the year. We look at the building in the dark before we design anything, because that is when you find out what is worth lighting.",
+    "specs": [
+      [
+        "Techniques",
+        "Facade wash · uplighting · grazing · outline · accent"
+      ],
+      [
+        "Where it goes",
+        "Facades · columns · soffits · parapets · entrances · trees"
+      ],
+      [
+        "Colour",
+        "Warm white, single colour or colour-changing RGB"
+      ],
+      [
+        "Seasonal or permanent",
+        "Installed for the season, or fixed and programmable year-round"
+      ],
+      [
+        "Control",
+        "Timers and photocells, or app scheduling on permanent systems"
+      ],
+      [
+        "Design",
+        "Night site visit and a marked-up plan before quoting"
+      ]
+    ],
+    "items": [
+      {
+        "name": "Facade & Colour Washes",
+        "detail": "Even colour up a wall or across a frontage, in holiday or brand colours.",
+        "photo": "own-condo-blue"
+      },
+      {
+        "name": "Entrance & Tree Uplighting",
+        "detail": "Accent uplights on entrance trees, planters and signage walls.",
+        "photo": "own-tower-entrance"
+      },
+      {
+        "name": "Roofline & Parapet Outlines",
+        "detail": "A clean line of light that defines the building's shape after dark.",
+        "photo": "own-blue-spruce-office"
+      },
+      {
+        "name": "Column & Soffit Accents",
+        "detail": "Light on columns, canopies and soffits to give an entrance depth."
+      },
+      {
+        "name": "Permanent Programmable LED",
+        "detail": "Fixed, discreet track lighting that changes colour for each season and event."
+      },
+      {
+        "name": "Seasonal Colour Schemes",
+        "detail": "Temporary schemes for the holidays, removed with the rest of the decor."
+      }
     ]
   },
   {
@@ -86,20 +341,62 @@
     "summary": "Pole-mounted LED snowflakes, stars, bells and bespoke motifs — the fastest way to make a downtown core read as decorated end to end.",
     "intro": "Pole motifs are the highest-impact spend in commercial holiday décor. One decoration on one building is an ornament; the same budget spread across twenty light standards is a destination. Ours are aluminum-framed, commercially lit, and built with the bracket hardware to mount on standard municipal poles. Designs run from classic snowflakes through to bespoke shapes cut to a BIA's own brand.",
     "specs": [
-      ["Sizes", "3 ft · 4 ft · 5 ft · 6 ft · 8 ft"],
-      ["Frame", "Aluminum, powder-coated white or bronze"],
-      ["Lighting", "LED rope or bulb, warm white / cool white / colour"],
-      ["Mounting", "Banner-arm or pole-band brackets included"],
-      ["Power", "Photocell or timer, tapped from the pole where permitted"],
-      ["Custom", "Bespoke shapes cut to your own design"]
+      [
+        "Sizes",
+        "3 ft · 4 ft · 5 ft · 6 ft · 8 ft"
+      ],
+      [
+        "Frame",
+        "Aluminum, powder-coated white or bronze"
+      ],
+      [
+        "Lighting",
+        "LED rope or bulb, warm white / cool white / colour"
+      ],
+      [
+        "Mounting",
+        "Banner-arm or pole-band brackets included"
+      ],
+      [
+        "Power",
+        "Photocell or timer, tapped from the pole where permitted"
+      ],
+      [
+        "Custom",
+        "Bespoke shapes cut to your own design"
+      ]
     ],
     "items": [
-      { "name": "Classic Snowflakes", "detail": "The workhorse motif, in warm or cool white.", "photo": "snow-2" },
-      { "name": "Deluxe Snowflakes", "detail": "Layered designs with jewelled or bauble detailing.", "photo": "snow-3" },
-      { "name": "Stars & Starbursts", "detail": "Multi-point starbursts for a sharper, modern look.", "photo": "snow-4" },
-      { "name": "Ornament & Bauble Motifs", "detail": "Suspended ornament shapes with bow detail.", "photo": "snow-5" },
-      { "name": "Character Motifs", "detail": "Reindeer, bells and seasonal silhouettes.", "photo": "snow-6" },
-      { "name": "Bespoke Motifs", "detail": "Your own shape or wordmark, fabricated to order.", "photo": "snow-7" }
+      {
+        "name": "Classic Snowflakes",
+        "detail": "The workhorse motif, in warm or cool white.",
+        "photo": "snow-2"
+      },
+      {
+        "name": "Deluxe Snowflakes",
+        "detail": "Layered designs with jewelled or bauble detailing.",
+        "photo": "snow-3"
+      },
+      {
+        "name": "Stars & Starbursts",
+        "detail": "Multi-point starbursts for a sharper, modern look.",
+        "photo": "snow-4"
+      },
+      {
+        "name": "Ornament & Bauble Motifs",
+        "detail": "Suspended ornament shapes with bow detail.",
+        "photo": "snow-5"
+      },
+      {
+        "name": "Character Motifs",
+        "detail": "Reindeer, bells and seasonal silhouettes.",
+        "photo": "snow-6"
+      },
+      {
+        "name": "Bespoke Motifs",
+        "detail": "Your own shape or wordmark, fabricated to order.",
+        "photo": "snow-7"
+      }
     ]
   },
   {
@@ -112,18 +409,52 @@
     "summary": "Oversized shatterproof ornaments from 2 to 10 feet — ground-set clusters, suspended installations and stacked centrepieces.",
     "intro": "Giant ornaments do something a tree cannot: they work at ground level, where people walk. Set a cluster at an entrance and it becomes the photo people take. They ship as shatterproof shells with a weighted or staked base, in stock colours or matched to a property's palette, and they scale from a 2-foot accent up to a 10-foot centrepiece.",
     "specs": [
-      ["Sizes", "2 ft · 3 ft · 4 ft · 6 ft · 8 ft · 10 ft"],
-      ["Construction", "Shatterproof shell, UV-stable finish"],
-      ["Colours", "Stock range or matched to your brand palette"],
-      ["Mounting", "Weighted base, ground stake or suspended rigging"],
-      ["Lighting", "Internally lit or externally washed"],
-      ["Use", "Ground clusters, stacks, suspended atrium installs"]
+      [
+        "Sizes",
+        "2 ft · 3 ft · 4 ft · 6 ft · 8 ft · 10 ft"
+      ],
+      [
+        "Construction",
+        "Shatterproof shell, UV-stable finish"
+      ],
+      [
+        "Colours",
+        "Stock range or matched to your brand palette"
+      ],
+      [
+        "Mounting",
+        "Weighted base, ground stake or suspended rigging"
+      ],
+      [
+        "Lighting",
+        "Internally lit or externally washed"
+      ],
+      [
+        "Use",
+        "Ground clusters, stacks, suspended atrium installs"
+      ]
     ],
     "items": [
-      { "name": "Ground Clusters", "detail": "Grouped ornaments set at entrances and along walkways.", "photo": "orn-2" },
-      { "name": "Stacked Centrepieces", "detail": "Tiered stacks that read as a sculptural feature.", "photo": "orn-3" },
-      { "name": "Suspended Ornaments", "detail": "Rigged installations for atriums and canopies.", "photo": "orn-4" },
-      { "name": "Branded Ornaments", "detail": "Your logo or colours applied to the shell.", "photo": "orn-5" }
+      {
+        "name": "Ground Clusters",
+        "detail": "Grouped ornaments set at entrances and along walkways.",
+        "photo": "orn-2"
+      },
+      {
+        "name": "Stacked Centrepieces",
+        "detail": "Tiered stacks that read as a sculptural feature.",
+        "photo": "orn-3"
+      },
+      {
+        "name": "Suspended Ornaments",
+        "detail": "Rigged installations for atriums and canopies.",
+        "photo": "orn-4"
+      },
+      {
+        "name": "Branded Ornaments",
+        "detail": "Your logo or colours applied to the shell.",
+        "photo": "orn-5"
+      }
     ]
   },
   {
@@ -136,20 +467,62 @@
     "summary": "Illuminated stars, orb clusters, ice-shard forms and walk-through pieces — sculptural lighting that turns a property into somewhere people go.",
     "intro": "Rooflines make a property look decorated. Displays make people drive to it. This range is the sculptural end of the catalogue: dimensional stars that hang over a street, orb clusters scattered across a lawn, faceted ice-shard forms, and walk-through pieces built to be photographed. They are commercial-grade steel and LED, designed to stand outside all season and to be re-installed year after year.",
     "specs": [
-      ["Formats", "Stars · orbs · ice shards · walk-through pieces"],
-      ["Sizes", "4.5 ft · 6.5 ft · 9.5 ft · 12 ft · 16 ft · 20 ft"],
-      ["Construction", "Powder-coated steel frame, commercial LED"],
-      ["Mounting", "Ground stake, ballast, or overhead rigging"],
-      ["Power", "Low-voltage distribution with timers and photocells"],
-      ["Custom", "Scaled or re-shaped to the site"]
+      [
+        "Formats",
+        "Stars · orbs · ice shards · walk-through pieces"
+      ],
+      [
+        "Sizes",
+        "4.5 ft · 6.5 ft · 9.5 ft · 12 ft · 16 ft · 20 ft"
+      ],
+      [
+        "Construction",
+        "Powder-coated steel frame, commercial LED"
+      ],
+      [
+        "Mounting",
+        "Ground stake, ballast, or overhead rigging"
+      ],
+      [
+        "Power",
+        "Low-voltage distribution with timers and photocells"
+      ],
+      [
+        "Custom",
+        "Scaled or re-shaped to the site"
+      ]
     ],
     "items": [
-      { "name": "Dimensional Stars", "detail": "Multi-point stars, ground-set or suspended over a street.", "photo": "disp-2" },
-      { "name": "Orb Clusters", "detail": "Lit spheres scattered across lawns and water features.", "photo": "disp-3" },
-      { "name": "Ice Shards", "detail": "Faceted vertical forms for a cool, modern scheme.", "photo": "disp-4" },
-      { "name": "Walk-Through Pieces", "detail": "Arches and framed scenes built for photographs.", "photo": "disp-5" },
-      { "name": "Tree Wraps & Uplighting", "detail": "Trunk wraps and colour wash across existing planting.", "photo": "disp-6" },
-      { "name": "Photo-Op Displays", "detail": "Destination pieces that pull foot traffic and posts.", "photo": "display-snow-globe" }
+      {
+        "name": "Dimensional Stars",
+        "detail": "Multi-point stars, ground-set or suspended over a street.",
+        "photo": "disp-2"
+      },
+      {
+        "name": "Orb Clusters",
+        "detail": "Lit spheres scattered across lawns and water features.",
+        "photo": "disp-3"
+      },
+      {
+        "name": "Ice Shards",
+        "detail": "Faceted vertical forms for a cool, modern scheme.",
+        "photo": "disp-4"
+      },
+      {
+        "name": "Walk-Through Pieces",
+        "detail": "Arches and framed scenes built for photographs.",
+        "photo": "disp-5"
+      },
+      {
+        "name": "Tree Wraps & Uplighting",
+        "detail": "Trunk wraps and colour wash across existing planting.",
+        "photo": "disp-6"
+      },
+      {
+        "name": "Photo-Op Displays",
+        "detail": "Destination pieces that pull foot traffic and posts.",
+        "photo": "display-snow-globe"
+      }
     ]
   },
   {
@@ -162,64 +535,47 @@
     "summary": "Artificial topiary animals and forms — a year-round installation that carries a property through the seasons, not just December.",
     "intro": "Topiaries are the piece of the catalogue that is not really about Christmas. They are artificial, UV-stable sculpted forms — animals, spirals, cones and columns — that stay on a property through the year and can be dressed seasonally. For clients who want the decorating budget to work more than six weeks a year, this is usually where that conversation starts.",
     "specs": [
-      ["Forms", "Animals · spirals · cones · columns · custom"],
-      ["Construction", "Steel armature with UV-stable artificial foliage"],
-      ["Sizes", "3 ft to 12 ft"],
-      ["Lighting", "Optional integrated LED for night presence"],
-      ["Mounting", "Weighted base, planter-set or ground-anchored"],
-      ["Season", "Year-round installation, seasonally dressed"]
+      [
+        "Forms",
+        "Animals · spirals · cones · columns · custom"
+      ],
+      [
+        "Construction",
+        "Steel armature with UV-stable artificial foliage"
+      ],
+      [
+        "Sizes",
+        "3 ft to 12 ft"
+      ],
+      [
+        "Lighting",
+        "Optional integrated LED for night presence"
+      ],
+      [
+        "Mounting",
+        "Weighted base, planter-set or ground-anchored"
+      ],
+      [
+        "Season",
+        "Year-round installation, seasonally dressed"
+      ]
     ],
     "items": [
-      { "name": "Animal Figures", "detail": "Sculpted animal topiaries at entrances and courtyards.", "photo": "top-1" },
-      { "name": "Classic Forms", "detail": "Spirals, cones and columns for formal frontages.", "photo": "top-scene-2" },
-      { "name": "Seasonal Dressing", "detail": "Swapped trim so one form carries every season.", "photo": "top-scene-3" }
-    ]
-  },
-  {
-    "slug": "seasonal-florals",
-    "name": "Spring & Summer Florals",
-    "headline": "Keep the street dressed after January.",
-    "eyebrow": "Florals",
-    "scenePhoto": "flr-scene-1",
-    "photo": "flr-1",
-    "summary": "Artificial floral pole planters, hanging baskets and street displays for the nine months when the holiday décor is in storage.",
-    "intro": "The brackets are already on the poles and the crew already knows the street. Spring and summer florals use both. These are UV-stable artificial arrangements — pole planters, hanging baskets and bracket displays — that keep a downtown or a plaza looking maintained through the warm months without a watering schedule or a seasonal gardener.",
-    "specs": [
-      ["Formats", "Pole planters · hanging baskets · bracket displays"],
-      ["Construction", "UV-stable artificial foliage and blooms"],
-      ["Palettes", "Spring, summer and civic colour schemes"],
-      ["Mounting", "Uses existing seasonal bracket hardware"],
-      ["Maintenance", "No watering; refreshed on a seasonal rotation"],
-      ["Season", "Installed after January takedown, removed in autumn"]
-    ],
-    "items": [
-      { "name": "Pole Planters", "detail": "Floral columns mounted on existing pole brackets.", "photo": "flr-2" },
-      { "name": "Hanging Baskets", "detail": "Bracket-hung baskets down a retail street.", "photo": "flr-3" },
-      { "name": "Bracket Displays", "detail": "Larger arrangements for gateway and civic locations.", "photo": "flr-4" }
-    ]
-  },
-  {
-    "slug": "botanical-gardens",
-    "name": "Botanical Gardens",
-    "headline": "Ticketed light experiences.",
-    "eyebrow": "Botanical",
-    "scenePhoto": "bg-scene-1",
-    "photo": "bg-1",
-    "summary": "Sculptural lighting and immersive installations designed for botanical gardens, conservatories and ticketed winter light walks.",
-    "intro": "A garden light walk is a different brief again: the visitor is moving through the installation rather than driving past it, the route has to build, and everything has to work around living collections. We design these as a sequence — arrival, set pieces, quieter stretches, a finale — with lighting that respects the planting and hardware that installs without damaging root zones or beds.",
-    "specs": [
-      ["Scope", "Route design, set pieces, lighting and power"],
-      ["Formats", "Tunnels · arches · orb fields · canopy washes"],
-      ["Planting", "Non-invasive mounting; no root-zone damage"],
-      ["Power", "Low-voltage distribution designed for wet sites"],
-      ["Programme", "Static, scheduled or music-synced sequences"],
-      ["Engagement", "Project-based; fully customisable"]
-    ],
-    "items": [
-      { "name": "Light Tunnels & Arches", "detail": "Walk-through structures that pace the route.", "photo": "bg-2" },
-      { "name": "Orb & Sphere Fields", "detail": "Lit forms scattered across lawns and water.", "photo": "bg-3" },
-      { "name": "Canopy & Tree Lighting", "detail": "Colour wash and trunk wraps across existing planting.", "photo": "bg-4" },
-      { "name": "Finale Set Pieces", "detail": "The centrepiece the whole route builds toward.", "photo": "bg-scene-2" }
+      {
+        "name": "Animal Figures",
+        "detail": "Sculpted animal topiaries at entrances and courtyards.",
+        "photo": "top-1"
+      },
+      {
+        "name": "Classic Forms",
+        "detail": "Spirals, cones and columns for formal frontages.",
+        "photo": "top-scene-2"
+      },
+      {
+        "name": "Seasonal Dressing",
+        "detail": "Swapped trim so one form carries every season.",
+        "photo": "top-scene-3"
+      }
     ]
   },
   {
@@ -232,18 +588,52 @@
     "summary": "Custom-fabricated displays — illuminated logos and wordmarks, entrance archways, themed photo-ops and one-off centrepieces designed for a specific property.",
     "intro": "When the catalogue does not have it, we build it. Custom work starts with the property and the brand: we scale a concept to the sightlines, draw it, quote it, fabricate it and install it. The usual briefs are illuminated logos and wordmarks, entrance archways, themed photo-ops for a downtown BIA, and centrepieces sized to a specific atrium or square.",
     "specs": [
-      ["Process", "Concept → drawing → quote → fabrication → install"],
-      ["Lead time", "Book by June for the same season"],
-      ["Typical briefs", "Logos, wordmarks, archways, themed photo-ops"],
-      ["Construction", "Steel frame, commercial LED, weather-rated finish"],
-      ["Ownership", "You own the piece; we store and maintain it"],
-      ["Reuse", "Designed to re-install season after season"]
+      [
+        "Process",
+        "Concept → drawing → quote → fabrication → install"
+      ],
+      [
+        "Lead time",
+        "Book by June for the same season"
+      ],
+      [
+        "Typical briefs",
+        "Logos, wordmarks, archways, themed photo-ops"
+      ],
+      [
+        "Construction",
+        "Steel frame, commercial LED, weather-rated finish"
+      ],
+      [
+        "Ownership",
+        "You own the piece; we store and maintain it"
+      ],
+      [
+        "Reuse",
+        "Designed to re-install season after season"
+      ]
     ],
     "items": [
-      { "name": "Illuminated Logos & Wordmarks", "detail": "Your brand fabricated in LED at architectural scale.", "photo": "disp-7" },
-      { "name": "Entrance Archways", "detail": "Walk-through and drive-through arches.", "photo": "disp-8" },
-      { "name": "Themed Photo-Ops", "detail": "Destination pieces designed to pull foot traffic.", "photo": "display-gingerbread" },
-      { "name": "One-Off Centrepieces", "detail": "Scaled to a specific atrium, courtyard or square.", "photo": "disp-9" }
+      {
+        "name": "Illuminated Logos & Wordmarks",
+        "detail": "Your brand fabricated in LED at architectural scale.",
+        "photo": "disp-7"
+      },
+      {
+        "name": "Entrance Archways",
+        "detail": "Walk-through and drive-through arches.",
+        "photo": "disp-8"
+      },
+      {
+        "name": "Themed Photo-Ops",
+        "detail": "Destination pieces designed to pull foot traffic.",
+        "photo": "display-gingerbread"
+      },
+      {
+        "name": "One-Off Centrepieces",
+        "detail": "Scaled to a specific atrium, courtyard or square.",
+        "photo": "disp-9"
+      }
     ]
   }
 ]

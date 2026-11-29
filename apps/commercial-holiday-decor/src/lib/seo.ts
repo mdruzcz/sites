@@ -132,6 +132,8 @@ export function businessGraph() {
           "Holiday decor for embassies and consulates",
           "Municipal and BIA holiday lighting",
           "Commercial wreaths and garland",
+          "Commercial roofline and tree lighting",
+          "Architectural and facade lighting",
           "Pole-mounted LED motifs",
           "Custom holiday display fabrication"
         ],

@@ -544,5 +544,61 @@
     "width": 1506,
     "height": 2000,
     "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMABAAA4BaJZACdAEO5VlXCZsd4AD3Sl8yNj2mdrjvTrs9u8O0wVIvW+HI5TDnrAi03T+oQ80hDUi3vNxtCOZLISFXb5wsZqUbHTAA"
+  },
+  "own-mall-ceiling-garland": {
+    "src": "/images/own/mall-food-court-lit-christmas-garland-blue-ornaments-ceiling.webp",
+    "alt": "Lit Christmas garland with blue ornaments swagged along a slatted ceiling above a shopping mall food court",
+    "width": 1163,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAwAA4BaJZQC7ADg0odDwAD+97GCwE8lVsNfuVjmG/vwNKcIZmYYVAyXhQDjlR3Bxc1xm0Uw6bFG3YUG0gXxuhaz1olmdZg2oCRk0ojaYfAAAAA="
+  },
+  "own-wreath-blue-closeup": {
+    "src": "/images/own/commercial-christmas-wreath-navy-ribbon-blue-ornaments-office-lobby.webp",
+    "alt": "Large commercial Christmas wreath with navy ribbon, blue ornaments and gold picks mounted above an office lobby entrance",
+    "width": 659,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoMABAAA4BaJZwAAtzzpXu1dTKFAADhnWGQaLMVzaJ8GpYhB2kM673Mjw4jRebbsysi1u/aGFTmcPOZdWZ+hhAPBnhigFAhLNuVM4aYrAAAAA=="
+  },
+  "own-wreath-chandelier": {
+    "src": "/images/own/hanging-wreath-chandelier-blue-ornaments-commercial-atrium.webp",
+    "alt": "Tiered hanging wreath chandelier with blue ornaments and navy ribbon suspended from a commercial atrium ceiling",
+    "width": 659,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAACQAQCdASoMABAAA4BaJZQCdACOpIAA93QS23AFK9B6VaRmAuS1lE7nNBG4BLRbkx982/snbsKirwdat+oj34MSft8Y8w5FBKphvQqAAAA="
+  },
+  "own-wreath-elevator-hall": {
+    "src": "/images/own/oversized-christmas-wreath-above-elevator-hall-granite-office-lobby.webp",
+    "alt": "Oversized Christmas wreath with blue ornaments mounted above the elevator hall of a granite office lobby",
+    "width": 659,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADQAQCdASoMABAAA4BaJZQAAtymSV1gAADyX87RPbnoO+Wq8tC3weatJh06CaeajRKDKTsI9GaTl4iNGgad1kZ3I+/MEfbgTbK3up6kB4AAAA=="
+  },
+  "own-tree-bow-topper": {
+    "src": "/images/own/burgundy-gold-ribbon-bow-topper-lobby-christmas-tree.webp",
+    "alt": "Burgundy and gold ribbon bow topper with gold picks on a commercial lobby Christmas tree",
+    "width": 1163,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoQAAwAA4BaJZgCdAEOAWr8VxKYAP7RCU6F/aLp4UddGt0MJfQ/U830Y18SVZt3uF9R6vVL0IYnIKGUdtuwHsX3EACxtrK666vXuf4QUbfIy0x4AAA="
+  },
+  "own-tree-burgundy-gold": {
+    "src": "/images/own/slim-lobby-christmas-tree-burgundy-gold-ribbon-building-entrance.webp",
+    "alt": "Slim pre-lit lobby Christmas tree dressed in burgundy and gold ribbon beside a building entrance",
+    "width": 659,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAQAgCdASoMABAAA4BaJYwCdADdKYgJ+kgAAP5DjcOzG8fRKlN3S7h2XXI2Lz/SaIZToCai1cfHfLjwPM62i+k5xuC0ZQAA"
+  },
+  "own-tree-vestibule": {
+    "src": "/images/own/pre-lit-christmas-tree-burgundy-gold-ribbon-office-vestibule.webp",
+    "alt": "Pre-lit Christmas tree with burgundy and gold ribbon in an office building vestibule",
+    "width": 659,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoMABAAA4BaJQBOgCE+hPVjBTuUAP7p96D5hy7pX0aUCbOrosas4trT25FkrE2Ld25vz7bR9x/gdez7Him4gkwxgZ1noW5/iaYEBkoeRAAAAA=="
+  },
+  "own-lobby-trio-burgundy": {
+    "src": "/images/own/office-lobby-christmas-tree-burgundy-gold-two-accent-trees.webp",
+    "alt": "Office lobby Christmas tree with burgundy and gold ribbon flanked by two lit accent trees",
+    "width": 1163,
+    "height": 875,
+    "blurDataURL": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAQAgCdASoQAAwAA4BaJYwCdAD0j9LLpAsAAP7m5XAKcLTZeHd8daXrtWJJ0TgqlAPNS3jMO/8ej6/SKkdKUheLCWoU0M71dIJql++uXmevUgzYY8qoIAAA"
   }
 }
