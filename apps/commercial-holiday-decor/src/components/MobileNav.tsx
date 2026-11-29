@@ -5,9 +5,10 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { BrandMark } from "@/components/BrandMark";
 import { site } from "@/lib/site";
-import { products } from "@/lib/content";
+import { industries, products } from "@/lib/content";
 
 const PAGES: { label: string; href: string; note?: string }[] = [
+  { label: "All industries", href: "/industries" },
   { label: "All products", href: "/products" },
   { label: "Installation & service", href: "/installation" },
   { label: "Service areas", href: "/service-areas" },
@@ -26,9 +27,7 @@ const PAGES: { label: string; href: string; note?: string }[] = [
  */
 export function MobileNav() {
   const [open, setOpen] = useState(false);
-  const [mounted, setMounted] = useState(false);
 
-  useEffect(() => setMounted(true), []);
 
   useEffect(() => {
     document.body.style.overflow = open ? "hidden" : "";
@@ -48,17 +47,17 @@ export function MobileNav() {
         onClick={() => setOpen(true)}
         aria-label="Open menu"
         aria-expanded={open}
-        className="grid size-11 place-items-center rounded-full border border-[var(--color-border)] bg-white text-[var(--color-text)] transition hover:border-[var(--color-gold)] lg:hidden"
+        className="grid size-11 place-items-center rounded-full border border-white/30 bg-[rgba(13,21,17,0.55)] text-white transition hover:border-white lg:hidden"
       >
         <svg width="18" height="14" viewBox="0 0 18 14" fill="none" aria-hidden>
           <path d="M0 1h18M0 7h18M0 13h18" stroke="currentColor" strokeWidth="1.75" strokeLinecap="round" />
         </svg>
       </button>
 
-      {open && mounted && createPortal(
+      {open && createPortal(
         <div className="lg:hidden">
-          <div className="drawer-overlay" onClick={() => setOpen(false)} aria-hidden />
-          <div className="drawer-panel left-0 right-auto" role="dialog" aria-modal="true" aria-label="Site menu">
+          <div className="drawer-overlay" onClick={() => setOpen(false)}>
+          <div className="drawer-panel left-0 right-auto" role="dialog" aria-modal="true" aria-label="Site menu" onClick={(e) => e.stopPropagation()}>
             <div className="flex items-center justify-between border-b border-[var(--color-border)] px-5 py-4">
               <span className="flex items-center gap-2">
                 <BrandMark className="size-7" />
@@ -78,6 +77,22 @@ export function MobileNav() {
 
             <nav className="flex-1 overflow-y-auto px-3 py-3" aria-label="Mobile">
               <p className="px-4 pb-2 pt-1 text-[0.65rem] font-bold uppercase tracking-[0.16em] text-[var(--color-muted)]">
+                Industries
+              </p>
+              <ul className="space-y-0.5">
+                {industries.map((i) => (
+                  <li key={i.slug}>
+                    <Link
+                      href={`/industries/${i.slug}`}
+                      onClick={() => setOpen(false)}
+                      className="block rounded-xl px-4 py-3 text-[15px] font-semibold transition hover:bg-[var(--color-green-soft)]"
+                    >
+                      {i.short}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <p className="px-4 pb-2 pt-5 text-[0.65rem] font-bold uppercase tracking-[0.16em] text-[var(--color-muted)]">
                 Products
               </p>
               <ul className="space-y-0.5">
@@ -86,10 +101,9 @@ export function MobileNav() {
                     <Link
                       href={`/products/${p.slug}`}
                       onClick={() => setOpen(false)}
-                      className="block rounded-xl px-4 py-3.5 transition hover:bg-[var(--color-green-soft)]"
+                      className="block rounded-xl px-4 py-3 transition hover:bg-[var(--color-green-soft)]"
                     >
                       <span className="text-[15px] font-semibold">{p.name}</span>
-                      <span className="mt-0.5 block text-xs text-[var(--color-muted)]">{p.eyebrow}</span>
                     </Link>
                   </li>
                 ))}
@@ -121,6 +135,7 @@ export function MobileNav() {
                 Call {site.phone}
               </a>
             </div>
+          </div>
           </div>
         </div>,
         document.body

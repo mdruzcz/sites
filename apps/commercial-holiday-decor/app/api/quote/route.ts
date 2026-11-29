@@ -25,6 +25,27 @@ interface Body {
   message?: string;
   website?: string;
   turnstileToken?: string;
+  /** Which form sent this, e.g. "lp/shopping-malls". */
+  source?: string;
+  /** Ad click parameters captured on the landing page. */
+  attribution?: Record<string, string>;
+}
+
+/** One readable line of where the lead came from: page, campaign, keyword, click id. */
+function describeSource(body: Body): string {
+  const a = body.attribution ?? {};
+  const clean = (v: unknown) => String(v ?? "").replace(/[\r\n]+/g, " ").slice(0, 200);
+  const parts = [
+    body.source ? `form ${clean(body.source)}` : null,
+    a.landing_page ? `landed on ${clean(a.landing_page)}` : null,
+    a.utm_source ? `source ${clean(a.utm_source)}${a.utm_medium ? `/${clean(a.utm_medium)}` : ""}` : null,
+    a.utm_campaign ? `campaign ${clean(a.utm_campaign)}` : null,
+    a.utm_term ? `keyword ${clean(a.utm_term)}` : null,
+    a.gclid || a.gbraid || a.wbraid ? "Google Ads click" : null,
+    a.msclkid ? "Microsoft Ads click" : null,
+    a.referrer ? `referrer ${clean(a.referrer)}` : null
+  ].filter((p): p is string => p !== null);
+  return parts.join(" · ");
 }
 
 function esc(s: string) {
@@ -84,6 +105,7 @@ export async function POST(req: Request) {
   }
 
   const interests = (body.interests ?? []).join(", ");
+  const leadSource = describeSource(body);
   const subject = `Commercial quote — ${body.company}`;
   const messageBody = [
     `Company: ${body.company}`,
@@ -91,6 +113,7 @@ export async function POST(req: Request) {
     body.propertyType ? `Property type: ${body.propertyType}` : null,
     body.timeline ? `Timeline: ${body.timeline}` : null,
     interests ? `Interested in: ${interests}` : null,
+    leadSource ? `Lead source: ${leadSource}` : null,
     body.message ? `\n${body.message}` : null
   ]
     .filter((l): l is string => l !== null)
@@ -106,7 +129,8 @@ export async function POST(req: Request) {
     ["Property type", body.propertyType || "—"],
     ["Timeline", body.timeline || "—"],
     ["Interested in", interests || "—"],
-    ["Message", body.message || "—"]
+    ["Message", body.message || "—"],
+    ["Lead source", leadSource || "—"]
   ];
 
   let emailed = false;

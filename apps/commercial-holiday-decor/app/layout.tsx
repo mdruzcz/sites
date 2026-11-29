@@ -1,21 +1,19 @@
 import type { Metadata, Viewport } from "next";
-import { Inter, Sora } from "next/font/google";
+import { Inter, Manrope } from "next/font/google";
 import "./globals.css";
-import { Header } from "@/components/Header";
-import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { JsonLd } from "@/components/JsonLd";
+import { Analytics } from "@/components/Analytics";
 import { businessGraph } from "@/lib/seo";
 import { site } from "@/lib/site";
 
 // Both wired through CSS variables — naming a font literally in globals.css
 // never matches next/font's generated family.
 const inter = Inter({ subsets: ["latin"], variable: "--font-sans-loaded", display: "swap" });
-const sora = Sora({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display-loaded", display: "swap" });
+const manrope = Manrope({ subsets: ["latin"], weight: ["600", "700", "800"], variable: "--font-display-loaded", display: "swap" });
 
-const TITLE = "Commercial Christmas Decor & Installation | Southwestern Ontario";
+const TITLE = "Commercial Christmas Decor & Installation | SW Ontario";
 const DESCRIPTION =
-  "Commercial-grade Christmas decor for Southwestern Ontario: 4′ wreaths, mega trees, large LED displays and custom fabrication — designed, installed, serviced and taken down by one insured contractor.";
+  "Commercial Christmas decor for malls, retailers, offices, government buildings and towns in Southwestern Ontario. Designed, installed, serviced and stored.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(site.url),
@@ -44,7 +42,7 @@ export const metadata: Metadata = {
         url: "/og.jpg",
         width: 1200,
         height: 630,
-        alt: "Commercial Holiday Decor — illuminated commercial Christmas displays across Southwestern Ontario"
+        alt: "Large decorated commercial Christmas tree lit at night in a shopping plaza, by Commercial Holiday Decor"
       }
     ]
   },
@@ -62,16 +60,13 @@ export const metadata: Metadata = {
 };
 
 export const viewport: Viewport = {
-  themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#f7f5f0" },
-    { media: "(prefers-color-scheme: dark)", color: "#0d1511" }
-  ],
+  themeColor: "#0d1511",
   colorScheme: "light"
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-CA" className={`${inter.variable} ${sora.variable}`}>
+    <html lang="en-CA" className={`${inter.variable} ${manrope.variable}`}>
       <body>
         <JsonLd data={businessGraph()} />
         <a
@@ -80,10 +75,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         >
           Skip to content
         </a>
-        <Header />
-        <main id="main" className="min-h-[60vh]">{children}</main>
-        <Footer />
-        <CallNowFab />
+        {children}
+        <Analytics />
       </body>
     </html>
   );

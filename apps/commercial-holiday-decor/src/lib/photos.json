@@ -236,5 +236,313 @@
     "width": 1870,
     "height": 1242,
     "blurDataURL": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoMAAgAA4BaJZQCdAEWzCtzpaAAzgJE2H9axf09gL7XwgrIumIBQToFsukDiHk+PhUwsF4EJMpoYgDegAA="
+  },
+  "own-plaza-tree": {
+    "src": "/images/own/large-commercial-christmas-tree-shopping-plaza-night.webp",
+    "alt": "Large decorated commercial Christmas tree with warm-white lights in a shopping plaza at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAwAA4BaJZQC7AEPh77Cvd32wAD++RcsVTpFNQnKMxnqwxyVt66+OUPWAooSYE02QQeyeCg8mUpxDxQY9D0EuyQ+AEmX4ePF4AAA"
+  },
+  "own-plaza-tree-truck": {
+    "src": "/images/own/shopping-plaza-christmas-tree-vintage-truck-night.webp",
+    "alt": "Two lit commercial Christmas trees and a vintage truck in a shopping plaza at night",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoMABAAA4BaJZQC7ADdIcYq6AD+94Jar4hgSvn9IixAEq0nlgdptoNxOY+MIBrdPDlHD/CQ3S01OQ3938eoAAAA"
+  },
+  "own-venue-fountain": {
+    "src": "/images/own/commercial-venue-warm-white-christmas-lights-and-fountain.webp",
+    "alt": "Grand event venue with warm-white roofline Christmas lights and tree wrapping around a stone fountain",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAwAA4BaJQBOgCHYfFe6gAD+8tZke7745y0S7kce3wSI4QSSGmO61YewaGsKI8cXK3X5LZJldf++hZwAAA=="
+  },
+  "own-venue-roofline": {
+    "src": "/images/own/luxury-venue-warm-white-roofline-and-tree-christmas-lights.webp",
+    "alt": "Luxury venue with warm-white roofline Christmas lights and mature trees wrapped in lights along the driveway",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAwAA4BaJQBOgCF5IgUBhJAAAP73nidlqqBz8KJsRySUYTcucF9rJTDdXjB8ub+AA0nmGS/DCu/1fh5xoroHarargAAA"
+  },
+  "own-brewery-trees": {
+    "src": "/images/own/commercial-christmas-tree-wrapping-brewery-exterior.webp",
+    "alt": "Warm-white wrapped trees lighting the entrance of a commercial brewery building at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJbACdAEO0ougqikAAP71lxkdqVYsVvidG0rmtFzA2T5rX7H+ngA2QzHL7XC7gA3JDG/r1zt/DXFYCM/Cq8ZyAAA="
+  },
+  "own-courtyard": {
+    "src": "/images/own/symmetrical-courtyard-christmas-tree-lighting-display.webp",
+    "alt": "Symmetrical courtyard walkway lined with trees wrapped in green and red Christmas lights leading to a decorated building entrance",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAwAA4BaJYgCdAD0LJ1W2AD+97Ogcm9IiW5zps9/su11OoyMeUM504rrUvFWExA9d9f+WcFLENdR2xglkgAA"
+  },
+  "own-snowy-park": {
+    "src": "/images/own/snowy-park-trees-wrapped-colorful-christmas-lights.webp",
+    "alt": "Several bare trees and a tall evergreen wrapped in colourful Christmas lights across a snowy park at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAQCdASoQAAwAA4BaJbAC7AEOjPgwAP712O2VhPduZsQ5l+sqR8pQDBejgzWJaYZRinUYJyLCPKBGH/KrSEt8zIhAAA=="
+  },
+  "own-park-trees": {
+    "src": "/images/own/town-park-trees-wrapped-warm-white-christmas-lights.webp",
+    "alt": "Town park trees wrapped in warm-white Christmas lights along a lamplit walkway",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADQAQCdASoQAAwAA4BaJZwAAtzzjhqGAAD++RfydI18PdWZ1by6VKMj7GODIIj8gwVXo6LYomO2gD/AgAA="
+  },
+  "own-town-square": {
+    "src": "/images/own/town-square-park-warm-white-christmas-light-tree-display.webp",
+    "alt": "Town square park with trees in warm-white Christmas lights and a lit Christmas tree at night",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoQAAwAA4BaJZQAAu1+R9RWf0MAAP74Ua+4uZT+eHR4loFefcbjInpND7k2WKQVjIzBcnayPvV0km5Na1///o1PA9AgAA=="
+  },
+  "own-park-arch": {
+    "src": "/images/own/town-park-entrance-arch-wrapped-warm-white-lights.webp",
+    "alt": "Town park entrance archway wrapped in warm-white holiday lights glowing at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJYgC7AEPR/55bQAAAP74kixNn016Fgrt3WeFGv68X8zeIYq1HOm0nZ6eA59aQi5E9kLELksm9epmVCZ6wdzwAAA="
+  },
+  "own-downtown-trees": {
+    "src": "/images/own/downtown-warm-white-tree-lights-blue-planter-display.webp",
+    "alt": "City sidewalk lined with warm-white tree wraps and blue-lit planters outside a downtown office building.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJZAC7ADw3GihMG0gAP70oBs3Jcf6WqgfsScL/l1XafEJsOZYYTQBjFyKiFUPgBj10ER9eRVdMc+Nzc88hbsRAm+gAA=="
+  },
+  "own-cone-plaza": {
+    "src": "/images/own/giant-golden-cone-christmas-tree-city-plaza-night.webp",
+    "alt": "Towering golden cone-shaped Christmas tree glowing at night in a downtown city plaza with a lit star topper",
+    "width": 1500,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQAgCdASoMABAAA4BaJbACdAD0jSTy9XEAAP7w36dn74KCaAd6yb2e0u4jJAjZOIfTSIQm69wCYcZ5UVJcw3y2JEkDL8kaMr7WnzXN5W1uw5sFjz9iECkAAAA="
+  },
+  "own-retail-timber": {
+    "src": "/images/own/commercial-grocery-storefront-warm-white-christmas-lights.webp",
+    "alt": "Commercial storefront facade lined with warm-white Christmas lights and a lit wreath at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoQAAwAA4BaJYgCdAClwM5AAP718aDqLgaOXZkRCzvH72+y5+j42vPJXbV6Atg8eUD+lLtkNLVBDzAeyCcCi3vYuD3uBpHjG3bSHhkHmYr/Jn6b1zDAAA=="
+  },
+  "own-retail-entrance": {
+    "src": "/images/own/commercial-entrance-canopy-christmas-wreaths-and-string-lights.webp",
+    "alt": "Commercial entrance canopy with warm-white string lights and lit Christmas wreaths on wooden posts",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAwAA4BaJZACdAEUjBzfWLBJEAD+979KbbyTPUTgjKkNQKrkHQ+MOtH5seGvOkny/XS/2z2gO5WyivYiFsbOjN8wwAAA"
+  },
+  "own-retail-gable": {
+    "src": "/images/own/commercial-storefront-warm-white-christmas-lights-entrance.webp",
+    "alt": "Commercial grocery storefront entrance gable trimmed with warm-white Christmas lights at night",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAAAQAgCdASoQAAwAA4BaJQBdgCHgC4BLYY8AAP75D9q7LFBxLuXAs9HwJZt7OCURw7wnm0BPXQGNG9npHgJb4zFdz7UkKMCAAAA="
+  },
+  "own-retail-facade": {
+    "src": "/images/own/commercial-storefront-christmas-wreaths-and-lit-columns.webp",
+    "alt": "Commercial storefront entrance with lit Christmas wreaths and warm-white garland-wrapped columns",
+    "width": 2000,
+    "height": 1500,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAwAA4BaJZACdAEWXrmqR0JNIAD++FZ2KHcUwtd3R2jdqDPWS9bhFxjoPjXxeJsV521w6W6lWumq9SRMkbxDJnxCKdGf7+IVnISWsAA="
+  },
+  "own-retail-columns": {
+    "src": "/images/own/warm-white-christmas-lights-commercial-storefront-entrance.webp",
+    "alt": "Warm-white Christmas string lights and lit wreaths on a commercial grocery storefront entrance at night",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoMABAAA4BaJZgCdADblOXpIYkgAP70vc27olvy4A9vJ0pC009ka7D9VEPrOnVPWeGXUCALS/oLcvsO4HOKtGB6iL0xGlOSJagAAA=="
+  },
+  "own-condo-blue": {
+    "src": "/images/own/commercial-building-blue-christmas-roofline-lights.webp",
+    "alt": "Corner of a commercial building lit with blue roofline lights and warm-white column garland at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJbAC7AEO+anxuoUgAP73xzMWgreXXFEzS5Nr0M455XJtLdd1U71spXzvxO0VkmhD7dBAizyzpsjSW93iylujZeAAAA=="
+  },
+  "own-condo-courtyard": {
+    "src": "/images/own/commercial-building-christmas-roofline-lights-courtyard-entrance.webp",
+    "alt": "Large residential complex with warm-white roofline Christmas lights and a holiday courtyard display at the entrance",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADQAQCdASoQAAwAA4BaJZwAAuZvHa8kAAD++RNdNA6lI+1m2Wgq6pgT1078vcMoTQgaO/juMJ2gszSBrB4AAA=="
+  },
+  "own-tower-entrance": {
+    "src": "/images/own/commercial-building-facade-christmas-tree-lighting.webp",
+    "alt": "Commercial office building facade with entrance trees wrapped in warm-white lights and blue accent uplighting.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAACQAQCdASoQAAwAA4BaJQBOgB7FzkAA/vNUYsI8/wnfrHEhCK+I5hkxIaI4LVOFcwL43ppXbirw14o6/Sx97Pd2djJbxwAA"
+  },
+  "own-cone-trees": {
+    "src": "/images/own/commercial-tree-wrapping-warm-white-lights-parking-lot.webp",
+    "alt": "Row of evergreen trees wrapped in warm-white Christmas lights outside a commercial property at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAwAgCdASoQAAwAA4BaJbACdH8AGA4ISqMpgAD+98VJuZx4CbMr6DF22mC+8JJ3hSBMX5CLAN6GwEAm/XjboZwjSmMnR5OBJYeeAAAA"
+  },
+  "own-cone-walkway": {
+    "src": "/images/own/warm-white-lit-evergreen-hedge-commercial-walkway.webp",
+    "alt": "Row of evergreen shrubs wrapped in warm-white lights along a commercial walkway at night",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQAAwAA4BaJZgCdADv3jtSsQAA/vSgczRazHyf0I18cgbD05N79a+Ttb8ac7K3OfB+uQGDNTUF1do7wcMwyry/GbDnYdF7LIkwPH2MtFiXAyOuEAA="
+  },
+  "own-patio-bistro": {
+    "src": "/images/own/commercial-patio-bistro-lights-christmas-cone-trees.webp",
+    "alt": "Modern commercial building with patio bistro string lights beside lit cone trees and a tall evergreen",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJbACdAD0jzo8ghwAAP7s0XYXlZZP+X+4q+vBrKJSUIcFbMDnnQdNZtV5iWK/bBaZL8JpoWwaBFx5FGUh03H8qvAAAA=="
+  },
+  "own-blue-spruce-office": {
+    "src": "/images/own/commercial-building-roofline-lights-multicolor-evergreens.webp",
+    "alt": "Commercial building with warm-white roofline lights and two large multicolour-lit evergreens in the parking lot",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAwAA4BaJYwC7AEOiKiD54AA/vhM1K6AuPujqcdvkbXl6Pe8nvU3dNi93sxYMH+hqTWRx2HkgfyaC2cW60AA"
+  },
+  "own-lobby-marble-wide": {
+    "src": "/images/own/commercial-marble-lobby-christmas-tree-wide-view.webp",
+    "alt": "Christmas tree with gold ribbon in a spacious commercial marble lobby with warm-white lighting",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJQBOgBc4xaomAAD+hB8a2E4QSh+nR+aARSG/KGpCktIEXtM8NB+wnklpzBh/MhFdGvuTlbIevKL8v2xCROTl36QJaAAA"
+  },
+  "own-lobby-atrium": {
+    "src": "/images/own/office-tower-lobby-christmas-tree-display.webp",
+    "alt": "Decorated Christmas tree lighting up a marble office tower lobby entrance.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAwAA4BaJZgCdAEfff5zyejgQAD+SfuejeCQYsi8WSbt0w3wz2XiJkxNLVRlajy+QzmeFvGFiNzMmDirv4/CGYMfIqeFb6zaIx5SAAA="
+  },
+  "own-lobby-gold": {
+    "src": "/images/own/corporate-lobby-christmas-tree-gold-ribbon.webp",
+    "alt": "Large professionally decorated Christmas tree with gold ribbon in a corporate marble lobby.",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAAAQAgCdASoMABAAA4BaJYgCdADdq+oCD2AAAPvQ+xVLMdepjKRVlaO0xLNvs65Pk7hhSnXVKMSvkFeuPKVM+I9yc1Yjk79erbXQAA=="
+  },
+  "own-lobby-flanking": {
+    "src": "/images/own/commercial-lobby-christmas-tree-flanking-accent-trees.webp",
+    "alt": "Symmetrical commercial lobby holiday display with a tall decorated tree between two lit accent trees",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoMABAAA4BaJYgCdAD0uA+N7Vk3gAD+8uqxGboXA0tyJHiWfB+UOoZQY/nDH0wlE8ihoR4/7GQoaeVKcxzYBZyMXAwVNHocjNRNmW+/pbIG8DLnU5v7vmYAAAA="
+  },
+  "own-lobby-blue-silver": {
+    "src": "/images/own/commercial-lobby-christmas-tree-blue-silver-ornaments.webp",
+    "alt": "Large decorated Christmas tree with blue and silver ornaments and gold ribbon in a commercial building lobby",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoMABAAA4BaJQBOgB6XT0e38GTwAP7sWOwW0kjtCREv3eX0pJIN92WPJejXL7js67CrHViTYSUOrKwyHe7NmGsDiLVrwiJzt/w1+lVRhhEzIV4y2rMsQAAA"
+  },
+  "own-lobby-reception": {
+    "src": "/images/own/corporate-lobby-christmas-tree-lit-garland.webp",
+    "alt": "Elegantly decorated Christmas tree and lit garland in a corporate office building lobby at night.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADQAQCdASoQAAwAA4BaJaACdAD0eSXGAAD+h1lvfQ769UdGXTPid6UV+vQhTzVV2CvqH1AueYMpGZBebf4QnXJlE91lT0Mc4tQyuFwbHfJ7W7M3sxhjGE/RgAA="
+  },
+  "own-lobby-glass": {
+    "src": "/images/own/warm-white-christmas-tree-granite-office-lobby.webp",
+    "alt": "Warm-white lit Christmas tree with gold ribbon in a granite corporate lobby beside fiddle-leaf plants.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAwAgCdASoQAAwAA4BaJbACdAERH2PrBc+6EAD+3aQzvg4WehJ+0k1gLJvY7rLgR+lyeO9fIPGMd+HE93xoXk6D8GrKQWUVX1zv2tI3cpXOkenBPikQExQAAAA="
+  },
+  "own-lobby-elevators": {
+    "src": "/images/own/office-lobby-christmas-tree-marble-elevator-hall.webp",
+    "alt": "Elegant Christmas tree with gold ribbon and lit gifts in a marble office elevator lobby",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAwAA4BaJYwCdAEOcxqXLQAA/r6Ivcluxd2+XgaH65x0pGaTjOKVaQcbJk9vhcn0684e3k8W+h88i4k4Du6tC6C/vaAA"
+  },
+  "own-lobby-three-trees": {
+    "src": "/images/own/office-lobby-decorated-christmas-tree-warm-white-lights.webp",
+    "alt": "Elegant office lobby Christmas tree with gold ribbon and warm-white lights beside two accent trees",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJQBOgB6VxFfvAVAA/u9bgO1bwCUIoi06K1pZOCoH6xZMRAKmtVpTrhurvGAXQ+v12wSl0DCRYtQ3woZtn6LK978m3CAA"
+  },
+  "own-lobby-planters": {
+    "src": "/images/own/commercial-lobby-potted-christmas-trees-gold-planters.webp",
+    "alt": "Three potted Christmas trees with warm and red lights in gold planters at a commercial building entrance",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoQAAwAA4BaJZACdAERH06tdHWC/AAAzjslSlctUtMRtxCTgsmCwSheiRb7DnPdVgsEyA81fZuD4QY2Qi+nIrUeikPTV/CptyaQgAAA"
+  },
+  "own-lobby-gift-boxes": {
+    "src": "/images/own/office-elevator-lobby-christmas-tree-lit-gift-boxes.webp",
+    "alt": "Gold-ribboned Christmas tree with lit gift boxes beside office elevators and a Merry Christmas sign",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADQAQCdASoQAAwAA4BaJZACdACwA9pI4ADypw8D1vPVj9XwD7PBNKTF7Ex0rq8y/49NN/l6lwSYfNQMMUXT4xCOFTVTRGhn9NPPvc9jrBidW7rXgAA="
+  },
+  "own-mall-cabin": {
+    "src": "/images/own/mall-santa-cabin-christmas-photo-set-centrepiece.webp",
+    "alt": "Overhead view of a mall Santa's log cabin photo set with snow-topped roof, wreath, Adirondack chairs and decorated Christmas trees",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJYwCsAELL/CUxWwA/s3KsR1kkx0ABtdeodoAP8IRUs5PFbc3r8xM621UfSq1l9x7HwqNid2eglSNjasR0fWM1XfgoAAA"
+  },
+  "own-mall-sleigh": {
+    "src": "/images/own/mall-atrium-christmas-sleigh-fairy-light-display.webp",
+    "alt": "Mall atrium planter feature with a red Christmas sleigh wrapped in warm fairy lights and lit birch trees",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADQAQCdASoQAAwAA4BaJZQCdACUSQtjQAD+j6ZhL7iivIzGuMsUXy8dilZTzMRBkeyBD1khxPVJ6frFg+jSBXu2PbPtCv78/gL0LkAA"
+  },
+  "own-mall-village": {
+    "src": "/images/own/mall-santa-cabin-christmas-display-enter-sign.webp",
+    "alt": "Mall Santa's cabin Christmas display with an ENTER sign, decorated trees and cozy photo set",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAgCdASoQAAwAA4BaJQBYeDgD/SXgp1VWbAcAAP68eVf7g+8DwkLVWtjnEDtSNxNl9c5OKi4Wby56bLQrmn90FWidTHWV7CT0idyI9avksjnFq7ACObsvfp6JEgAA"
+  },
+  "own-mall-reindeer": {
+    "src": "/images/own/mall-lit-reindeer-sculpture-christmas-trees.webp",
+    "alt": "Illuminated gold wire reindeer sculpture flanked by decorated Christmas trees in a shopping mall",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJYwCdAEVg9Z7gAAA/f00FCdoiQpb7gXh67pgyxk+b/bMMGH7eOUyxF3EujVvXpp6ODnUYyWeuC1n2AAAAA=="
+  },
+  "own-mall-concourse": {
+    "src": "/images/own/mall-concourse-christmas-tree-display.webp",
+    "alt": "Decorated Christmas trees and a rustic photo set lining a shopping mall concourse.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAwAA4BaJQBOgBbVr7UsTMAA+GOIUqc9VFVnz4/FJvBm5WjP+nMeov+OKHSx8XFkPF1FOn6hWR/mM25KUxm+ZXAAAA=="
+  },
+  "own-mall-photo-set": {
+    "src": "/images/own/mall-christmas-village-display-lit-trees-gold-deer.webp",
+    "alt": "Shopping mall Christmas village display with warm-white lit trees, a glowing reindeer and log-cabin decor",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJQBOgCLaf30VM4AA/OYE1NV3xRDZdby2wrbC3TocSSZveNF40XN1n0xloLgBWgQIp+VvNBLD6If6Ekx7/ezpp/AAAA=="
+  },
+  "own-install-atrium": {
+    "src": "/images/own/installer-decorating-large-atrium-christmas-tree.webp",
+    "alt": "Worker decorating a large ornamented Christmas tree in a marble office tower atrium.",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAQCdASoMABAAA4BaJaACdADVb0/cAM37IZpaQpTWhnHtVMs4lb2WK9+08jrGh2oHJ1S1rFPUrJuPYoPZzzpNLZBq0iCbC3FtP7opM622zNhgr/laOrxo9YAAAA=="
+  },
+  "own-install-lobby": {
+    "src": "/images/own/installer-decorating-lit-christmas-trees-commercial-lobby.webp",
+    "alt": "Installer setting up and decorating a row of pre-lit Christmas trees in a commercial lobby.",
+    "width": 2000,
+    "height": 1506,
+    "blurDataURL": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQAAwAA4BaJbACdADQzBtOEAD+y+K0ulDy7DtfUIiPOPQ73XkW1xvM/OhPGO1XIUKlYW7drbshkxVW9vYuEo9qKQAAAA=="
+  },
+  "own-install-tree": {
+    "src": "/images/own/worker-decorating-commercial-christmas-tree-indoors.webp",
+    "alt": "Installer kneeling to decorate a warm-white lit Christmas tree inside a commercial building.",
+    "width": 1506,
+    "height": 2000,
+    "blurDataURL": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoMABAAA4BaJZACdAEO5VlXCZsd4AD3Sl8yNj2mdrjvTrs9u8O0wVIvW+HI5TDnrAi03T+oQ80hDUi3vNxtCOZLISFXb5wsZqUbHTAA"
   }
 }

@@ -1,5 +1,5 @@
 import { site } from "@/lib/site";
-import { products } from "@/lib/content";
+import { products, industries, type Industry } from "@/lib/content";
 
 export interface Crumb {
   name: string;
@@ -27,11 +27,61 @@ export function breadcrumbLd(crumbs: Crumb[]) {
   };
 }
 
+/** FAQPage JSON-LD from a list of questions and answers. */
+export function faqLd(faqs: { q: string; a: string }[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: faqs.map((f) => ({
+      "@type": "Question",
+      name: f.q,
+      acceptedAnswer: { "@type": "Answer", text: f.a }
+    }))
+  };
+}
+
 const ORG_ID = `${site.url}/#organization`;
 const BUSINESS_ID = `${site.url}/#business`;
 const WEBSITE_ID = `${site.url}/#website`;
 const LOGO = `${site.url}/icon.svg`;
-const HERO_IMG = `${site.url}/images/photos/disp-scene-1.webp`;
+const HERO_IMG = `${site.url}/images/own/large-commercial-christmas-tree-shopping-plaza-night.webp`;
+
+const postalAddress = {
+  "@type": "PostalAddress",
+  streetAddress: site.address.street,
+  addressLocality: site.address.city,
+  addressRegion: site.address.region,
+  postalCode: site.address.postalCode,
+  addressCountry: site.address.country
+};
+const geo = { "@type": "GeoCoordinates", latitude: site.geo.latitude, longitude: site.geo.longitude };
+
+/** Service JSON-LD for one sector page, tied to the business node in the site graph. */
+export function industryLd(ind: Industry) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": `${site.url}/industries/${ind.slug}#service`,
+    name: `Holiday decor for ${ind.name.toLowerCase()}`,
+    serviceType: "Commercial Christmas decor design, installation, maintenance and takedown",
+    description: ind.metaDescription,
+    url: `${site.url}/industries/${ind.slug}`,
+    provider: { "@id": BUSINESS_ID },
+    audience: { "@type": "BusinessAudience", audienceType: ind.audience },
+    areaServed: [
+      { "@type": "AdministrativeArea", name: "Ontario" },
+      ...site.serviceAreas.map((c) => ({ "@type": "City", name: c }))
+    ],
+    hasOfferCatalog: {
+      "@type": "OfferCatalog",
+      name: `Typical scope for ${ind.short.toLowerCase()}`,
+      itemListElement: ind.scope.map((s) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: s.name, description: s.text }
+      }))
+    }
+  };
+}
 
 /**
  * The site-wide knowledge graph — Organization + LocalBusiness + WebSite.
@@ -52,6 +102,7 @@ export function businessGraph() {
         email: site.email,
         telephone: site.phone,
         slogan: site.tagline,
+        address: postalAddress,
         areaServed: site.serviceAreas.map((c) => ({ "@type": "City", name: c }))
       },
       {
@@ -68,23 +119,18 @@ export function businessGraph() {
         currenciesAccepted: "CAD",
         paymentAccepted: "Invoice, Purchase Order, EFT, Cheque",
         parentOrganization: { "@id": ORG_ID },
-        address: {
-          "@type": "PostalAddress",
-          addressLocality: site.address.city,
-          addressRegion: site.address.region,
-          addressCountry: site.address.country
-        },
-        geo: { "@type": "GeoCoordinates", latitude: 42.9849, longitude: -81.2453 },
+        address: postalAddress,
+        geo,
+        hasMap: site.mapLink,
         areaServed: site.serviceAreas.map((c) => ({ "@type": "City", name: c })),
-        serviceArea: {
-          "@type": "GeoCircle",
-          geoMidpoint: { "@type": "GeoCoordinates", latitude: 42.9849, longitude: -81.2453 },
-          geoRadius: 160000
-        },
+        serviceArea: { "@type": "GeoCircle", geoMidpoint: geo, geoRadius: 180000 },
         knowsAbout: [
           "Commercial Christmas decor",
-          "Municipal holiday lighting",
-          "Commercial Christmas trees",
+          "Shopping mall Christmas decorations and Santa sets",
+          "Corporate lobby Christmas trees",
+          "Holiday decor for government and public buildings",
+          "Holiday decor for embassies and consulates",
+          "Municipal and BIA holiday lighting",
           "Commercial wreaths and garland",
           "Pole-mounted LED motifs",
           "Custom holiday display fabrication"
@@ -107,16 +153,22 @@ export function businessGraph() {
         },
         hasOfferCatalog: {
           "@type": "OfferCatalog",
-          name: "Commercial holiday decor product lines",
-          itemListElement: products.map((p) => ({
-            "@type": "Offer",
-            itemOffered: {
-              "@type": "Service",
-              name: p.name,
-              description: p.summary,
-              url: `${site.url}/products/${p.slug}`
-            }
-          }))
+          name: "Commercial holiday decor",
+          itemListElement: [
+            ...products.map((p) => ({
+              "@type": "Offer",
+              itemOffered: {
+                "@type": "Service",
+                name: p.name,
+                description: p.summary,
+                url: `${site.url}/products/${p.slug}`
+              }
+            })),
+            ...industries.map((i) => ({
+              "@type": "Offer",
+              itemOffered: { "@id": `${site.url}/industries/${i.slug}#service` }
+            }))
+          ]
         }
       },
       {

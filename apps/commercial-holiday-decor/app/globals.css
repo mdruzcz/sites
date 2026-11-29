@@ -25,16 +25,16 @@
 --------------------------------------------------------------------------- */
 :root {
   /* Neutrals — warmer, with a touch more separation between bg and surface. */
-  --color-bg:              #f7f5f0;
-  --color-bg-warm:         #efece3;
-  --color-bg-tint:         #f2efe7;   /* alternating band, sits between bg and warm */
+  --color-bg:              #f1eee8;
+  --color-bg-warm:         #e8e3da;
+  --color-bg-tint:         #ece8e0;   /* alternating band, sits between bg and warm */
   --color-surface:         #ffffff;
   --color-surface-2:       #fbfaf6;
   --color-text:            #16201a;
   --color-text-soft:       #3f4a44;   /* 9.3:1 on --color-bg */
   --color-muted:           #5d6860;   /* 5.8:1 on --color-bg */
-  --color-border:          #e6e2d7;
-  --color-border-strong:   #cdc8b8;
+  --color-border:          #e0dbcf;
+  --color-border-strong:   #c9c3b3;
 
   /* Ink — deep evergreen-black for dark bands */
   --color-ink:             #16201a;
@@ -95,14 +95,14 @@
   --shadow-green: 0 12px 30px -10px rgba(20, 67, 47, 0.42);
 
   /* Fluid display type scale (clamped, viewport-aware). */
-  --fs-display: clamp(2.6rem, 1.6rem + 4.2vw, 4.35rem);
+  --fs-display: clamp(2.5rem, 1.5rem + 4.6vw, 4.75rem);
   --fs-h1:      clamp(2.1rem, 1.5rem + 2.6vw, 3.4rem);
   --fs-h2:      clamp(1.85rem, 1.35rem + 2.1vw, 3rem);
   --fs-h3:      clamp(1.35rem, 1.1rem + 1vw, 1.75rem);
   --fs-lead:    clamp(1.0625rem, 1rem + 0.35vw, 1.2rem);
 
-  --radius:     1rem;
-  --radius-lg:  1.5rem;
+  --radius:     0.875rem;
+  --radius-lg:  1.125rem;
   --radius-xl:  1.85rem;
 }
 
@@ -114,16 +114,12 @@
   html {
     scroll-behavior: smooth;
     /* Sticky header is ~112px; keep anchored targets clear of it. */
-    scroll-padding-top: 6.5rem;
+    scroll-padding-top: 5rem;
     -webkit-text-size-adjust: 100%;
   }
   html, body {
     /* A whisper of warmth instead of a flat fill — reads like paper. */
     background-color: var(--color-bg);
-    background-image:
-      radial-gradient(1200px 620px at 82% -8%, rgba(201, 150, 46, 0.06), transparent 60%),
-      radial-gradient(1000px 560px at -10% 4%, rgba(20, 67, 47, 0.05), transparent 58%);
-    background-attachment: fixed;
     color: var(--color-text);
     font-family: var(--font-sans);
     -webkit-font-smoothing: antialiased;
@@ -167,9 +163,9 @@
   /* --------------------------------- Type --------------------------------- */
   .font-display {
     font-family: var(--font-display);
-    font-weight: 700;
-    letter-spacing: -0.025em;
-    line-height: 1.06;
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.04;
   }
   h1, h2, h3, h4 { text-wrap: balance; }
   p { text-wrap: pretty; }
@@ -342,10 +338,10 @@
     background: var(--color-surface);
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-xs);
     transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
   }
-  .card:hover { border-color: var(--color-border-strong); box-shadow: var(--shadow-lg); transform: translateY(-3px); }
+  .card:hover { border-color: var(--color-border-strong); box-shadow: var(--shadow-md); transform: translateY(-2px); }
 
   /* A softly tinted panel — used for the "why no price" / callout boxes. */
   .panel {
@@ -353,6 +349,57 @@
     border: 1px solid var(--color-border);
     border-radius: var(--radius-lg);
     box-shadow: var(--shadow-sm);
+  }
+
+  /* ----------------------------- Header & nav ----------------------------- */
+  /* The header floats on the hero photograph; the nav sits in a dark glass pill. */
+  .pill-nav {
+    display: flex; align-items: center; gap: 0.125rem;
+    padding: 0.3rem;
+    border-radius: 999px;
+    background: rgba(13, 21, 17, 0.62);
+    border: 1px solid rgba(255, 255, 255, 0.16);
+    backdrop-filter: blur(14px) saturate(1.2);
+  }
+  .pill-link {
+    display: inline-flex; align-items: center; gap: 0.375rem;
+    min-height: 40px; padding: 0 0.95rem;
+    border-radius: 999px;
+    font-size: 0.875rem; font-weight: 600; white-space: nowrap;
+    color: rgba(255, 255, 255, 0.9);
+    transition: background 0.18s ease, color 0.18s ease;
+  }
+  .pill-link:hover, .pill-link[aria-expanded="true"] { background: rgba(255, 255, 255, 0.16); color: #fff; }
+
+  /* Small rounded tag used for sector chips on photographs. */
+  .chip {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    min-height: 44px; padding: 0 1rem;
+    border-radius: 999px;
+    font-size: 0.8125rem; font-weight: 600; white-space: nowrap;
+    color: #fff;
+    background: rgba(13, 21, 17, 0.55);
+    border: 1px solid rgba(255, 255, 255, 0.22);
+    backdrop-filter: blur(10px);
+    transition: background 0.18s ease, border-color 0.18s ease;
+  }
+  .chip:hover { background: rgba(13, 21, 17, 0.8); border-color: rgba(255, 255, 255, 0.5); }
+
+  /* Photo tile: image fills the card, label sits on a scrim at the base. */
+  .tile {
+    position: relative; isolation: isolate; display: block; overflow: hidden;
+    border-radius: var(--radius-lg);
+    background: var(--color-ink-deep);
+  }
+  .tile img { transition: transform 0.7s ease; }
+  .tile:hover img { transform: scale(1.05); }
+
+  /* Hero ground: darkens the top for the floating header and the base for copy. */
+  .hero-scrim {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(to bottom, rgba(8, 12, 9, 0.78) 0%, rgba(8, 12, 9, 0.28) 26%, rgba(8, 12, 9, 0.18) 46%, rgba(8, 12, 9, 0.72) 78%, rgba(8, 12, 9, 0.92) 100%),
+      linear-gradient(to right, rgba(8, 12, 9, 0.55) 0%, rgba(8, 12, 9, 0.12) 62%, rgba(8, 12, 9, 0) 100%);
   }
 
   /* ------------------------------- Prose ---------------------------------- */

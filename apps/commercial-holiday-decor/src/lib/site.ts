@@ -1,9 +1,5 @@
 /**
  * Single source of truth for business facts.
- *
- * TODO (Matt): confirm the phone number and mailing address below. They were
- * carried over from the Celebrate Lighting record because this is the same
- * operation; replace them if Commercial Holiday Decor uses a different line.
  */
 export const site = {
   name: "Commercial Holiday Decor",
@@ -16,11 +12,18 @@ export const site = {
   url: "https://commercialholidaydecor.ca",
 
   address: {
-    city: "London",
+    street: "105 George Street",
+    city: "Thamesford",
     region: "ON",
+    postalCode: "N0M 2M0",
     country: "CA"
   },
-  addressLine: "London, Ontario",
+  addressLine: "105 George Street, Thamesford, Ontario",
+  addressShort: "Thamesford, Ontario",
+  /** Approximate centre of Thamesford — used for schema geo and the service radius. */
+  geo: { latitude: 43.0593, longitude: -80.9966 },
+  mapEmbed: "https://www.google.com/maps?q=105+George+Street,+Thamesford,+ON&output=embed",
+  mapLink: "https://www.google.com/maps/search/?api=1&query=105+George+Street+Thamesford+ON",
 
   hours: "Mon–Fri 8 AM–6 PM · Peak season 7 days",
   responseTime: "1 business day",
@@ -44,11 +47,12 @@ export const site = {
   /** Southwestern Ontario service area. */
   serviceAreas: [
     "London",
+    "Woodstock",
+    "Ingersoll",
     "Kitchener-Waterloo",
     "Windsor",
     "Sarnia",
     "Chatham",
-    "Woodstock",
     "Stratford",
     "St. Thomas",
     "Brantford",
