@@ -5,10 +5,10 @@ export const site = {
   name: "Commercial Holiday Decor",
   shortName: "CHD",
   tagline: "Commercial Christmas Decor & Installation for Southwestern Ontario",
-  phone: "519-266-6796",
-  phoneHref: "tel:+15192666796",
-  email: "service@masterdecker.com",
-  emailHref: "mailto:service@masterdecker.com",
+  phone: "519-914-4628",
+  phoneHref: "tel:+15199144628",
+  email: "sales@commercialholidaydecor.ca",
+  emailHref: "mailto:sales@commercialholidaydecor.ca",
   url: "https://commercialholidaydecor.ca",
 
   address: {

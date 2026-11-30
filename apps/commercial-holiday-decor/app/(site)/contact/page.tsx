@@ -8,7 +8,7 @@ import { pageMeta } from "@/lib/meta";
 
 const TITLE = "Contact Commercial Holiday Decor | Thamesford, ON";
 const DESCRIPTION =
-  "Call 519-266-6796 or visit 105 George Street, Thamesford. Talk to us about commercial trees, wreaths, displays and installation. Reply in one business day.";
+  "Call 519-914-4628 or visit 105 George Street, Thamesford. Talk to us about commercial trees, wreaths, displays and installation. Reply in one business day.";
 
 export const metadata: Metadata = pageMeta({ title: TITLE, description: DESCRIPTION, path: "/contact" });
 
