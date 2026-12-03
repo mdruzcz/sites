@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE } from "@/lib/utils";
+import { ClearCartOnMount } from "@/components/clear-cart-on-mount";
 
 export const metadata: Metadata = {
-  title: "Order Received — We&apos;ll Be in Touch",
+  title: "Order Received — We'll Be in Touch",
   description: "Your Ready Kitchens order has been received. We'll confirm stock and pickup within one business day.",
   robots: { index: false, follow: false },
 };
@@ -14,6 +15,7 @@ export default async function SubmittedPage({ searchParams }: Props) {
   const { id } = await searchParams;
   return (
     <div className="mx-auto max-w-2xl px-4 py-20 text-center lg:px-8">
+      {id && <ClearCartOnMount />}
       <div className="mx-auto grid h-16 w-16 place-items-center rounded-full bg-[var(--color-sage)] text-white">
         <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="3" strokeLinecap="round" strokeLinejoin="round">
           <polyline points="20 6 9 17 4 12" />
