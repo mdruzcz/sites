@@ -1,13 +1,21 @@
 "use client";
 
-import { useEffect, useState, useTransition } from "react";
+import { useEffect, useRef, useState, useTransition } from "react";
 import { useRouter } from "next/navigation";
 import Link from "next/link";
+import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { useUI } from "./ui-context";
 import { submitOrder } from "@/lib/actions/quote";
 import { formatCad, SITE } from "@/lib/utils";
 
+// readykitchens.ca is in Turnstile widget group MD-10 (see workers/turnstile-verify/SITE_KEYS.md).
+// The server action rejects orders without a token in production, so the widget must render.
+// Site keys are public; pinned here so a copied-over env value from a sister site can't
+// point the widget at a group whose hostname list doesn't include readykitchens.ca.
+const TURNSTILE_SITE_KEY = "0x4AAAAAADXesqRDh-_yLbkh";
+
 export function RequestForm() {
+  const turnstile = useRef<TurnstileInstance | null>(null);
   const router = useRouter();
   const { lines, setQty, remove, hydrated, clear, getKit } = useUI();
   const [isPending, startTransition] = useTransition();
@@ -65,14 +73,25 @@ export function RequestForm() {
       lines: lines.map((l) => ({ slug: l.slug, qty: l.qty })),
     };
 
+    if (!payload.turnstile_token) {
+      setError(`Please finish the security check just above the button (it can take a few seconds). Having trouble? Call us at ${SITE.phoneDisplay}.`);
+      return;
+    }
+
     startTransition(async () => {
       try {
-        await submitOrder(payload);
+        const res = await submitOrder(payload);
+        if (res && !res.ok) {
+          setError(res.error);
+          turnstile.current?.reset(); // tokens are single-use
+          return;
+        }
         clear();
       } catch (e) {
-        const msg = e instanceof Error ? e.message : "Something went wrong — please try again.";
+        const msg = e instanceof Error ? e.message : "";
         if (!msg.includes("NEXT_REDIRECT")) {
-          setError(msg);
+          setError(`Something went wrong sending your order. Please try again, or call us at ${SITE.phoneDisplay}.`);
+          turnstile.current?.reset();
           router.refresh();
         }
       }
@@ -120,8 +139,20 @@ export function RequestForm() {
           />
         </div>
 
+        <div className="mt-4">
+          <Turnstile
+            ref={turnstile}
+            siteKey={TURNSTILE_SITE_KEY}
+            options={{ theme: "light" }}
+            onExpire={() => turnstile.current?.reset()}
+            onError={() =>
+              setError(`The security check couldn't load (a browser extension can block it). Reload the page to try again, or call us at ${SITE.phoneDisplay}.`)
+            }
+          />
+        </div>
+
         {error && (
-          <p className="mt-4 rounded border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>
+          <p role="alert" className="mt-4 rounded border border-red-200 bg-red-50 px-3 py-2 text-sm text-red-700">{error}</p>
         )}
 
         <button

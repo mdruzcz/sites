@@ -19,15 +19,27 @@ type SubmitInput = {
 
 async function verifyTurnstile(token: string | undefined): Promise<boolean> {
   if (!token) return process.env.NODE_ENV !== "production";
-  const endpoint = process.env.TURNSTILE_VERIFY_ENDPOINT ?? "https://turnstile.masterdecker.com";
-  const res = await fetch(endpoint, {
-    method: "POST",
-    headers: { "Content-Type": "application/json" },
-    body: JSON.stringify({ token, hostname: "readykitchens.ca" }),
-  });
-  const data = (await res.json()) as { success: boolean };
-  return data.success;
+  try {
+    const endpoint = process.env.TURNSTILE_VERIFY_ENDPOINT ?? "https://turnstile.masterdecker.com";
+    const res = await fetch(endpoint, {
+      method: "POST",
+      headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ token, hostname: "readykitchens.ca" }),
+    });
+    const data = (await res.json()) as { success: boolean };
+    return data.success === true;
+  } catch (e) {
+    console.error("Turnstile verify failed", e);
+    return false;
+  }
 }
+
+/**
+ * Returned (never thrown) for anything the visitor can act on: Next.js replaces a
+ * thrown Server Action message with a generic "Server Components render" error in
+ * production, so a thrown reason never reaches the form.
+ */
+export type SubmitResult = { ok: false; error: string };
 
 function lineRow(slug: string, name: string, pieces: number, qty: number, unit: number) {
   return `<tr>
@@ -39,15 +51,20 @@ function lineRow(slug: string, name: string, pieces: number, qty: number, unit: 
   </tr>`;
 }
 
-export async function submitOrder(input: SubmitInput) {
+export async function submitOrder(input: SubmitInput): Promise<SubmitResult | void> {
   if (!input.name?.trim() || !input.email?.trim()) {
-    throw new Error("Name and email are required");
+    return { ok: false, error: "Please add your name and email." };
   }
   if (!input.lines || input.lines.length === 0) {
-    throw new Error("Cart is empty");
+    return { ok: false, error: "Your cart is empty." };
   }
   const ok = await verifyTurnstile(input.turnstile_token);
-  if (!ok) throw new Error("Captcha failed — please try again");
+  if (!ok) {
+    return {
+      ok: false,
+      error: `The security check didn't go through. Tick it again and resubmit, or call us at ${SITE.phoneDisplay}.`,
+    };
+  }
 
   const resolved = await Promise.all(
     input.lines.map(async (l) => {
@@ -57,15 +74,17 @@ export async function submitOrder(input: SubmitInput) {
   );
   const items = resolved.filter((x): x is { line: { slug: string; qty: number }; kit: NonNullable<Awaited<ReturnType<typeof getKitBySlug>>> } => x !== null);
 
-  if (items.length === 0) throw new Error("Cart is empty");
+  if (items.length === 0) return { ok: false, error: "Your cart is empty." };
 
   const subtotal = items.reduce((s, { line, kit }) => s + kit.price_cad * line.qty, 0);
   const totalPieces = items.reduce((s, { line, kit }) => s + kit.pieces * line.qty, 0);
 
-  const supabase = createServerSupabase();
-  if (!supabase) throw new Error("Supabase env vars missing");
+  // Email is the critical path; the DB rows are the backup. Either one is enough.
   const requestId = crypto.randomUUID();
-  const { error: reqErr } = await supabase.from("readykitchens_quote_requests").insert({
+  let stored = false;
+  const supabase = createServerSupabase();
+  if (!supabase) console.error("Supabase env vars missing — order not stored", requestId);
+  const { error: reqErr } = !supabase ? { error: "no-supabase" } : await supabase.from("readykitchens_quote_requests").insert({
     id: requestId,
     name: input.name.trim(),
     email: input.email.trim().toLowerCase(),
@@ -79,21 +98,20 @@ export async function submitOrder(input: SubmitInput) {
 
   if (reqErr) {
     console.error("Order insert failed", reqErr);
-    throw new Error("Could not save your order — please try again.");
+  } else if (supabase) {
+    stored = true;
+    const { error: itemsErr } = await supabase.from("readykitchens_quote_request_items").insert(
+      items.map(({ line, kit }) => ({
+        request_id: requestId,
+        kit_slug: kit.slug,
+        kit_name: kit.name,
+        qty: line.qty,
+        pieces_each: kit.pieces,
+        unit_price_cad: kit.price_cad,
+      })),
+    );
+    if (itemsErr) console.error("Items insert failed", itemsErr);
   }
-
-  const { error: itemsErr } = await supabase.from("readykitchens_quote_request_items").insert(
-    items.map(({ line, kit }) => ({
-      request_id: requestId,
-      kit_slug: kit.slug,
-      kit_name: kit.name,
-      qty: line.qty,
-      pieces_each: kit.pieces,
-      unit_price_cad: kit.price_cad,
-    })),
-  );
-
-  if (itemsErr) console.error("Items insert failed", itemsErr);
 
   const itemsHtml = items
     .map(({ line, kit }) => lineRow(kit.slug, kit.name, kit.pieces, line.qty, kit.price_cad))
@@ -147,30 +165,39 @@ export async function submitOrder(input: SubmitInput) {
       <p style="margin-top:24px;">— ${SITE.name}<br><span style="color:#666;font-size:13px;">${SITE.phoneDisplay} · readykitchens.ca/contact</span></p>
     </div>`;
 
+  let emailed = false;
   if (process.env.RESEND_API_KEY) {
     try {
       const resend = new Resend(process.env.RESEND_API_KEY);
       const from = process.env.CONTACT_FROM_EMAIL || "noreply@masterdecker.com";
       const to = process.env.CONTACT_TO_EMAIL || SITE.internalEmail;
-      await resend.emails.send({
+      const sent = await resend.emails.send({
         from,
         to,
         replyTo: input.email.trim(),
         subject: `Order request — ${input.name.trim()} — ${items.length} kit${items.length === 1 ? "" : "s"} (${formatCad(subtotal)})`,
         html: internalHtml,
       });
-      if (input.email.trim().toLowerCase() === to.toLowerCase()) return;
-      await resend.emails.send({
-        from,
-        to: input.email.trim(),
-        subject: `We got your order — ${SITE.name}`,
-        html: customerHtml,
-      });
+      emailed = !sent.error;
+      if (sent.error) console.error("Resend internal email failed", sent.error);
+      if (input.email.trim().toLowerCase() !== to.toLowerCase()) {
+        const confirm = await resend.emails.send({
+          from,
+          to: input.email.trim(),
+          subject: `We got your order — ${SITE.name}`,
+          html: customerHtml,
+        });
+        if (confirm.error) console.error("Resend customer email failed", confirm.error);
+      }
     } catch (e) {
       console.error("Resend failed", e);
     }
   } else {
-    console.log("RESEND_API_KEY not set — skipping email send");
+    console.error("RESEND_API_KEY not set — skipping email send");
+  }
+
+  if (!emailed && !stored) {
+    return { ok: false, error: `We couldn't send your order. Please call us at ${SITE.phoneDisplay} and we'll take it over the phone.` };
   }
 
   redirect(`/request/submitted?id=${requestId}`);

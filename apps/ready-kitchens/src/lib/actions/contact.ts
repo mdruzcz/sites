@@ -65,23 +65,22 @@ export async function submitContact(formData: FormData): Promise<ContactResult> 
     attachmentUrls.push(pub.publicUrl);
   }
 
-  const { data: inserted, error: insErr } = await supabase
-    .from("readykitchens_contact_messages")
-    .insert({
-      name,
-      email: email.toLowerCase(),
-      phone: phone || null,
-      subject: subject || null,
-      message,
-      attachment_urls: attachmentUrls,
-    })
-    .select("id")
-    .single();
-
-  if (insErr || !inserted) {
-    console.error("Insert failed", insErr);
-    return { ok: false, error: "Could not save your message — please try again." };
-  }
+  // Pre-generate the id and insert without .select(): RETURNING needs an anon SELECT
+  // policy, and these lead tables are deliberately anon-INSERT-only (no PII reads).
+  // Email is the critical path; the row is the backup.
+  const inserted = { id: crypto.randomUUID() };
+  const { error: insErr } = await supabase.from("readykitchens_contact_messages").insert({
+    id: inserted.id,
+    name,
+    email: email.toLowerCase(),
+    phone: phone || null,
+    subject: subject || null,
+    message,
+    attachment_urls: attachmentUrls,
+  });
+  const stored = !insErr;
+  if (insErr) console.error("Insert failed", insErr);
+  let emailed = false;
 
   // Send email
   if (process.env.RESEND_API_KEY) {
@@ -104,17 +103,22 @@ export async function submitContact(formData: FormData): Promise<ContactResult> 
           ${attachmentsHtml}
           <p style="margin-top:24px;font-size:12px;color:#666;">Message ID: ${inserted.id}</p>
         </div>`;
-      await resend.emails.send({
+      const sent = await resend.emails.send({
         from,
         to,
         replyTo: email,
         subject: `Contact: ${subject || name} — ${SITE.name}`,
         html,
       });
+      emailed = !sent.error;
+      if (sent.error) console.error("Resend failed", sent.error);
     } catch (e) {
       console.error("Resend failed", e);
     }
   }
 
+  if (!emailed && !stored) {
+    return { ok: false, error: `We couldn't send your message. Please call us at ${SITE.phoneDisplay}.` };
+  }
   return { ok: true, id: inserted.id };
 }
