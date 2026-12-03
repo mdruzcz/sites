@@ -1,9 +1,9 @@
 "use client";
 
-import { useEffect, useMemo, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
-import { Turnstile } from "@marsidev/react-turnstile";
+import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
 import { useCart } from "@/lib/ui-context";
 import { site } from "@/lib/site";
 import { getCabinet, getPackage } from "@/lib/catalog";
@@ -34,6 +34,12 @@ export default function QuoteForm() {
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [token, setToken] = useState<string>("");
+  // A Turnstile token is single-use: once /api/quote has checked it, a retry with the
+  // same token always fails. Reset the widget after every failed attempt.
+  const turnstile = useRef<TurnstileInstance | null>(null);
+  const [captchaFailed, setCaptchaFailed] = useState(false);
+  const captchaOn = Boolean(process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY);
+  const fallback = ` If it keeps happening, call us at ${site.phone} or email ${site.email} and we'll take your quote that way.`;
   const [design, setDesign] = useState<DesignAttachment | null>(null);
   const [assemble, setAssemble] = useState(false);
   const [financing, setFinancing] = useState(false);
@@ -61,8 +67,12 @@ export default function QuoteForm() {
 
   async function handleSubmit(e: React.FormEvent<HTMLFormElement>) {
     e.preventDefault();
-    setSubmitting(true);
     setError(null);
+    if (captchaOn && !token) {
+      setError("Please finish the security check just above the button (it can take a few seconds)." + fallback);
+      return;
+    }
+    setSubmitting(true);
 
     const formData = new FormData(e.currentTarget);
 
@@ -103,7 +113,9 @@ export default function QuoteForm() {
       clearAttachment();
       router.push("/request/submitted");
     } catch (err) {
-      setError(err instanceof Error ? err.message : "Something went wrong");
+      setError((err instanceof Error ? err.message : "Something went wrong.") + fallback);
+      setToken("");
+      turnstile.current?.reset();
       setSubmitting(false);
     }
   }
@@ -204,8 +216,50 @@ export default function QuoteForm() {
             </label>
             <textarea id="message" name="message" rows={4} placeholder="Tell us about your project, timeline, a competitor price to match, or any questions." className="w-full border border-border rounded-md px-3 py-2 bg-white" />
           </div>
-          {process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && <Turnstile siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY} options={{ theme: "light" }} onSuccess={(t: string) => setToken(t)} />}
-          {error && <p className="text-red-600 text-sm">{error}</p>}
+          {captchaOn && (
+            <Turnstile
+              ref={turnstile}
+              siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY!}
+              options={{ theme: "light" }}
+              onSuccess={(t: string) => {
+                setToken(t);
+                setCaptchaFailed(false);
+              }}
+              onExpire={() => {
+                setToken("");
+                turnstile.current?.reset();
+              }}
+              onError={() => {
+                setToken("");
+                setCaptchaFailed(true);
+              }}
+            />
+          )}
+          {captchaFailed && (
+            <div className="rounded-md border border-accent/40 bg-accent-soft p-3 text-sm" role="alert">
+              <p className="font-semibold">The security check didn&apos;t load.</p>
+              <p className="mt-1">
+                A browser extension or a blocked script usually causes this.{" "}
+                <button
+                  type="button"
+                  className="underline"
+                  onClick={() => {
+                    setCaptchaFailed(false);
+                    turnstile.current?.reset();
+                  }}
+                >
+                  Try again
+                </button>
+                , or call <a href={site.phoneHref} className="font-semibold underline">{site.phone}</a> or email{" "}
+                <a href={`mailto:${site.email}`} className="underline">{site.email}</a> and we&apos;ll take your quote that way.
+              </p>
+            </div>
+          )}
+          {error && (
+            <p className="text-red-600 text-sm" role="alert">
+              {error}
+            </p>
+          )}
           <button type="submit" disabled={submitting || items.length === 0} className="bg-accent hover:bg-accent-dark text-white px-6 py-3 rounded-md font-medium disabled:opacity-50 min-h-[48px] w-full sm:w-auto">
             {submitting ? "Processing..." : "Request Quote"}
           </button>

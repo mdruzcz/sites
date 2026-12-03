@@ -238,9 +238,13 @@ export default {
       return json({ success: false, error: "verify-fetch-failed" }, 502, origin);
     }
 
-    // Defense in depth: assert siteverify's hostname matches what the caller claimed
+    // Defense in depth: assert siteverify's hostname matches what the caller claimed.
+    // www.<site> and <site> are the same site (same widget group): most sites serve
+    // both, while their API routes claim the bare domain, so an exact match rejected
+    // every visitor on the www address after the widget had already passed.
     const verifiedHostname = (verifyData.hostname || "").toLowerCase();
-    if (verifyData.success === true && verifiedHostname && verifiedHostname !== hostname) {
+    const bare = (h) => h.replace(/^www\./, "");
+    if (verifyData.success === true && verifiedHostname && bare(verifiedHostname) !== bare(hostname)) {
       return json(
         {
           success: false,
