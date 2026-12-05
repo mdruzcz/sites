@@ -1,0 +1,118 @@
+[
+  {
+    "group": "The program",
+    "items": [
+      {
+        "q": "What is a turnkey municipal holiday decor program?",
+        "a": "It is one contract that covers the whole cycle of a holiday display: pole survey and design, pole owner approvals, wind and certification documents, electrical work, installation, in-season service, removal, storage and maintenance. One contractor is accountable for every stage, and each stage ends with a document the client keeps."
+      },
+      {
+        "q": "Who is the program designed for?",
+        "a": "Municipalities, business improvement areas and downtown associations, and parks and recreation departments. The stages are the same for each, but the paperwork changes: council reports and procurement for towns, board budgets and merchant expectations for BIAs, and path access and ground work for parks."
+      },
+      {
+        "q": "Which areas do your installation crews cover?",
+        "a": "Our crews work across Southwestern Ontario: London and Middlesex, Oxford County, Elgin, Perth, Waterloo Region, Wellington, Hamilton, Brant, Lambton, Chatham-Kent, Essex and Windsor. Supply-only orders can ship elsewhere in Ontario and Canada, quoted case by case."
+      },
+      {
+        "q": "Can we buy only part of the program?",
+        "a": "Yes. Each service has its own scope, so you can start with a pole survey, buy a permit package on its own, or add storage to displays you already install yourselves. The proposal shows which parts are ours, which stay with you, and how the pieces connect."
+      },
+      {
+        "q": "Who do we deal with during the season?",
+        "a": "One program contact, from the first survey through removal and storage. Service calls, schedule questions and pole owner matters all go to the same place, and every call is logged so your file shows what was raised, when, and how it was resolved."
+      },
+      {
+        "q": "How quickly do you reply to an enquiry?",
+        "a": "We reply within one business day. If you already have a street or park in mind, include it with your enquiry, along with the season you are aiming for, so the first conversation can cover poles, ownership and a realistic plan."
+      }
+    ]
+  },
+  {
+    "group": "Approvals and safety",
+    "items": [
+      {
+        "q": "Do you get approval from the pole owner?",
+        "a": "Yes, in writing, before anything is attached. We prepare the attachment application with the pole list, photos, spec sheets, mounting details and wind data, and submit it with you or on your behalf. The owner may be the municipality, the local electricity distribution company or Hydro One."
+      },
+      {
+        "q": "What happens if a decoration goes up without approval?",
+        "a": "Utilities can and do remove attachments they did not approve, which can leave a street without its display for the season. An unapproved attachment is also difficult to defend if a piece falls. That is why installation is scheduled only after every pole in the plan has written approval."
+      },
+      {
+        "q": "Are the displays certified for use in Ontario?",
+        "a": "Every motif we supply carries a Canadian certification mark, such as CSA, cUL or cULus, or cETL, and the mark appears on its spec sheet. In Ontario, electrical products need a mark from a certification body accredited by the Standards Council of Canada. A US-only UL mark is not enough."
+      },
+      {
+        "q": "How do you handle wind load?",
+        "a": "There is no CSA standard that rates holiday motifs for wind. Each motif comes with the manufacturer's windage data, including projected area, weight and rated wind speed, and pole owners check it against their own loading criteria. When an owner asks, we arrange a letter or calculation from a licensed professional engineer (P.Eng.)."
+      },
+      {
+        "q": "Who makes the electrical connections?",
+        "a": "Licensed electrical contractors, with ESA notification filed where the Ontario Electrical Safety Code requires it. Circuits are GFCI protected and switched by a photocell or timer. We use the owner's approved receptacle where there is one, and we never tap a streetlight circuit without the owner's approval."
+      },
+      {
+        "q": "Do you carry liability insurance?",
+        "a": "Yes. We carry commercial general liability insurance and can provide a certificate naming the municipality as an additional insured on request. Send us the legal name and any wording your risk department needs, and the certificate goes into the program file before work starts."
+      }
+    ]
+  },
+  {
+    "group": "Budget and procurement",
+    "items": [
+      {
+        "q": "How much does a holiday decor program cost?",
+        "a": "It depends on the number of poles, the designs chosen, the power available and which services you need. We price from the pole survey, line by line, so council can see what each stage costs. Ask for a survey and proposal to get a figure based on your actual streets."
+      },
+      {
+        "q": "Can we spread the cost over several years?",
+        "a": "Yes. A display can be built in phases, starting with a main block or a focal tree and adding streets, parks or new designs in later seasons. Because the pieces are stored and reused, each year's budget adds to the display. The proposal can set out each phase separately."
+      },
+      {
+        "q": "Can you respond to our tender or RFP?",
+        "a": "Yes. Send the documents and we will respond in the format you require. If your scope is not written yet, a pole survey gives staff the pole counts, ownership and power details needed to describe the work clearly before the tender goes out."
+      },
+      {
+        "q": "What should we ask for in a holiday decor RFP?",
+        "a": "Ask for written pole owner approvals, spec sheets showing a Canadian certification mark, the manufacturer's wind data, licensed electrical work with ESA notification where required, a certificate of insurance, traffic control during installation, a service call process, and a storage and maintenance plan. Ask bidders to price each stage separately."
+      },
+      {
+        "q": "What ongoing costs should we plan for?",
+        "a": "Plan for yearly installation and removal, in-season service, storage and maintenance, the energy the display uses, and occasional replacement of worn pieces. Some pole owners may also have their own charges. The yearly condition report helps staff forecast replacements instead of discovering them on install day."
+      },
+      {
+        "q": "Can we commission a survey before committing a budget?",
+        "a": "Yes. A pole survey and proposal can be bought on their own. They give you pole counts, ownership, power options and a costed scope to take to council. The documents are yours to keep, whether or not you go ahead with the full program."
+      }
+    ]
+  },
+  {
+    "group": "Installation and storage",
+    "items": [
+      {
+        "q": "When are displays installed and removed?",
+        "a": "You set the dates. Installation is usually planned for the fall and removal after the holiday season, or later if you want the display to cover winter events and the pole owner's approval allows it. Dates are confirmed in writing with public works before crews are booked."
+      },
+      {
+        "q": "How do you manage traffic during installation?",
+        "a": "Crews set up temporary traffic control following Ontario Traffic Manual Book 7 and follow working-distance rules near overhead power lines. Sidewalks, curb ramps and sightlines are kept clear in keeping with AODA. If your process needs a road occupancy request or lane closure, we prepare it with public works."
+      },
+      {
+        "q": "Do you install ground-mounted displays in parks?",
+        "a": "Yes. Freestanding trees, arches and similar pieces are anchored against wind using stakes or ballasted bases. Anything staked into the ground gets an Ontario One Call locate first, and every piece is placed off walking routes so paths stay accessible."
+      },
+      {
+        "q": "Where are the displays kept in the off-season?",
+        "a": "In indoor, dry storage. Each piece is labelled by the pole number it came from, then inspected, tested and repaired before it goes back up. You receive a condition report each year, so staff know the state of the display without opening a single box."
+      },
+      {
+        "q": "Can you take over displays we already own?",
+        "a": "Often, yes. We inspect and test each piece, check for a Canadian certification mark and usable wind data, and confirm the brackets suit your poles. Pieces that pass can join the program. Anything that does not is listed with a recommendation before it goes on a pole owner application."
+      },
+      {
+        "q": "What if a display is damaged during the season?",
+        "a": "Call your program contact. The call is logged, a crew attends, and the piece is repaired, made safe or removed. The damaged piece is assessed in storage and repaired or replaced before next season, and the service record is added to your file."
+      }
+    ]
+  }
+]

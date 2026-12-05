@@ -1,0 +1,86 @@
+{
+ "municipal-park-tree": {
+  "src": "/images/municipal-park-tree.webp",
+  "width": 1355,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoQABUAPu1iqk2ppaQiMAgBMB2JYwDDNCHhT8tLUOWLgAD+9CeqgwRoPhkgQ6AZX4ILmU/fDW4v3NxghwAAAA==",
+  "alt": "Tall park evergreen in multicolour lights with string lights along the paths, municipal holiday display in Southwestern Ontario"
+ },
+ "street-lamp-dusk": {
+  "src": "/images/street-lamp-dusk.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJagC7ADcyfm3eI4A/vhWI8i2Wm76AwPhqC5ivdjHvVATcTFntu9FWmQOf5yX0An+IriRB8K/k6/AaHv76OYsjgA=",
+  "alt": "Lit evergreen cone trees under a street lamp on a town boulevard at dusk, Southwestern Ontario"
+ },
+ "cone-trees-sidewalk": {
+  "src": "/images/cone-trees-sidewalk.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAwAA4BaJbAC7ADdA8PEAP73gZg5cwuDFqnI+KlvMBJDvI7lT8i3/bXENxLIqKxK5Wuz8U2DZ1DsLGT66zQi4AA=",
+  "alt": "Tall illuminated evergreen cone trees along a sidewalk at blue hour, streetscape holiday lighting in Ontario"
+ },
+ "boulevard-median": {
+  "src": "/images/boulevard-median.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAwAA4BaJQBOgMXrnLtKDn8AAP7y6joYCAfW+NY9YE5qPrtjW7hs8LBlRGbLHqNrJmSqlCaH5W7xImg7zL4lTwKy2fKZtnMAAA==",
+  "alt": "White light cone trees on a road median between street lights at night, municipal holiday decor in Ontario"
+ },
+ "main-street-corner": {
+  "src": "/images/main-street-corner.webp",
+  "width": 960,
+  "height": 1280,
+  "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JQBhQBDv4nYUbsfTrU1BAAP70H0eKI5LxLrQ0WIW/plBv+HpvS2TC0F1HlAZ/C27vl5eCOYC/6dfyUw2HhE9JqGrdEFQA",
+  "alt": "Main street corner with a tree wrapped in white lights beside a lamp post on a wet winter night, Ontario downtown"
+ },
+ "sidewalk-evergreens": {
+  "src": "/images/sidewalk-evergreens.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAwAA4BaJZgCdAEPhUw5koAAAP70oHM0AMcwdQsTxYp+qHAaGg2xhrfXNqADp3IuLuR8hlQrQia9VKZkvQniT1sSiy5oRMwGTOVzUroAAA==",
+  "alt": "Row of evergreens in warm white lights along a curved sidewalk under a street light, Southwestern Ontario"
+ },
+ "park-lamp-post": {
+  "src": "/images/park-lamp-post.webp",
+  "width": 1024,
+  "height": 768,
+  "blur": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAADwAQCdASoQAAwAA4BaJZwAAt0AbfbvpAAA/vkX8nSNfD3Ve8DZh1oJCS6yPTIcCIxrZ5iUAj5yGfYB/gQAAA==",
+  "alt": "Park trees in warm white lights around a lamp post at night, municipal holiday lighting in Ontario"
+ },
+ "pavilion-snowflake": {
+  "src": "/images/pavilion-snowflake.webp",
+  "width": 1350,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAACwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZAAAW+sDZ16Z92Or8AD+7nYykT2f22o/JS1NUEw3BSiI0wnpYwf9nH8Oi8r5G9yy8MaMH/mt319LMOfDc3knAAA=",
+  "alt": "Community pavilion lit blue with a snowflake motif on the gable and light cone trees, Ontario holiday display"
+ },
+ "crew-downtown-tree": {
+  "src": "/images/crew-downtown-tree.webp",
+  "width": 1350,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAADwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JYgC7IExDA1l2t8hfIYRYAP7ymlb4zl4GZOjbAw3omT90+hAUOH36XL/6S3pOKDgUIvtxcOp37oI+JXJ0Let8dZAQJMhPlqtLMiS7Soxn2tEnmCk5c063fIZatQiSugAAAA==",
+  "alt": "Installer wrapping blue LED lights on a downtown street tree, commercial holiday installation in Ontario"
+ },
+ "downtown-street-people": {
+  "src": "/images/downtown-street-people.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAADwAQCdASoQAAwAA4BaJbAC7AD0FxdFHMgA/ryFjAz8LxcMGtPmmjA+wmD6A/R9OVX0QVM4gHZUF4Aav2tfwkWBbkhaOhot/p88PeWBfKAAAA==",
+  "alt": "Downtown street with trees wrapped in warm white lights and people walking past at night, Ontario"
+ },
+ "golden-cone-row": {
+  "src": "/images/golden-cone-row.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAQAgCdASoQAAwAA4BaJbACdH8AGA4DPFyAAP73xUm5nHf0VI0mr0umr6kQjzvCq1S8+QXSoTSa+3MzqeizjVNOKN8dIydHk8dlZewAAAA=",
+  "alt": "Row of evergreens wrapped in golden warm white lights beside a street at night, Southwestern Ontario"
+ },
+ "boulevard-walkway": {
+  "src": "/images/boulevard-walkway.webp",
+  "width": 1800,
+  "height": 1350,
+  "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAADwAQCdASoQAAwAA4BaJZQAAtusCjhK6SAA/veX4sfCS75hA2jthC6XXxaTFyc4QQ71TcYg+inSzAAA",
+  "alt": "Trees wrapped in warm white lights along a boulevard walkway at night, streetscape decor in Ontario"
+ }
+}

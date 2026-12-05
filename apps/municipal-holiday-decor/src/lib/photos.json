@@ -1,0 +1,86 @@
+{
+ "downtown-boulevard-blue": {
+  "src": "/images/downtown-boulevard-blue.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAwAA4BaJYgC7ADwuspD5y4AAP70oB0bWj32IlSAyjjcpgJPD5G1Z6r1PiA4+hngcFG9H6mUggjQlAs3FcLpaVJbSyNhAx8gTvoAAAA=",
+  "alt": "Downtown boulevard with trees wrapped in warm white lights and blue-lit hedges at night, municipal holiday decor in Ontario"
+ },
+ "downtown-street-warm": {
+  "src": "/images/downtown-street-warm.webp",
+  "width": 1355,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRpAAAABXRUJQVlA4IIQAAADwAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JZACdABVNHZgKeQTtep0AAP6/hcmpLyzgBmFzqY0EZ14ZU4Z+Z8dMV4Rb1L2g6QIYTfqtYa0TIyn7GrxUn9+/P7OA1TYZClVEuvF9K+QDdegvK5T6Hb0Q5Z9wcVe96yXhHOlcmbbvAuCyWAA=",
+  "alt": "Downtown street trees wrapped in warm white lights outside storefronts at night, Southwestern Ontario"
+ },
+ "planter-display": {
+  "src": "/images/planter-display.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAwAA4BaJYgC7ACTOjwp4AD+9KAbNydZhtMpOYntGf0H+WKOuRT3G/bfnlXn7AatxJM/q43y1ltW63g6pY9pgbdqyI2ZIZpn50AA",
+  "alt": "Downtown sidewalk with warm white tree lights and blue-lit planters, municipal streetscape decor in Ontario"
+ },
+ "office-tower-sidewalk": {
+  "src": "/images/office-tower-sidewalk.webp",
+  "width": 1355,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwAwCdASoQABUAPu1iqk2ppaQiMAgBMB2JQAAKANk9xwBPpH73uAD+7ulxba+MIqh5BRakC0dWa00x9JLb2roE946TGFtXHkYP137HPcHDfafx0mzXdlhgq6QIF/hSv1wen01BG/q+b+QUqJwAAA==",
+  "alt": "Sidewalk trees wrapped in lights beside blue-lit planters below an office tower, downtown holiday lighting in Ontario"
+ },
+ "park-entrance-arch": {
+  "src": "/images/park-entrance-arch.webp",
+  "width": 1800,
+  "height": 1355,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAwAA4BaJYgC7AEO52xc2IAA/viSNyMsntgpr3ISS0e+AQnpUUQFvVtzwjteZKtPGkGQ1MVmEbBZ0KSKL4mwTDtLKqsEAAA=",
+  "alt": "Town park entrance arch wrapped in warm white lights between stone pillars at night, Ontario municipal display"
+ },
+ "town-park-lamp": {
+  "src": "/images/town-park-lamp.webp",
+  "width": 1800,
+  "height": 1350,
+  "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAACwAQCdASoQAAwAA4BaJZwAAtzz6tHwAP75F/J0jXw91XvA9hzBajlCEWgB9ucDFyoeExSjz6CyBYoQAAA=",
+  "alt": "Town park trees wrapped in warm white lights around a park lamp post, municipal holiday decor in Ontario"
+ },
+ "town-square-trees": {
+  "src": "/images/town-square-trees.webp",
+  "width": 1800,
+  "height": 1350,
+  "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAwAA4BaJZQAAvqdq8Xw4NnRAAD++E8jmIeBWl0H787XKMUwcAr8M1ez5W2sZttuJ/O7tzEE17kKH9XA9AgA",
+  "alt": "Town square park with rows of trees in warm white lights and a bench along the path, Ontario holiday display"
+ },
+ "park-walk-families": {
+  "src": "/images/park-walk-families.webp",
+  "width": 1350,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JZQDDNCHfYVdHqy5JcAD+9CM6c9m1NDyIx/fGxJ2BjJDbuX6an6/nHuqpj4oKzejWfH+NKpmVhS1MpAA=",
+  "alt": "Visitors walking a lit park pathway between trees wrapped in white lights, community holiday display in Ontario"
+ },
+ "downtown-snow": {
+  "src": "/images/downtown-snow.webp",
+  "width": 1800,
+  "height": 1350,
+  "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJQBOgB7GR4jmwgAA/vF/kF68seYmqyjw1zUTP+HYmYsipUdzjSX35gUYnpMd6dCk1Hqp72WPdZqZu5ru94e82nu5TAAA",
+  "alt": "Snowy downtown street corner with trees wrapped in warm white and red lights, Ontario municipal holiday lighting"
+ },
+ "boom-lift-install": {
+  "src": "/images/boom-lift-install.webp",
+  "width": 1355,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAADwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JZQAAW+7Ai4ZIqjRwUQQAAP7zDZyz54QwtZJ/bOdm/opScq67XHQL9CRKZVqyXpel+3hWVYXlFdV4QAA=",
+  "alt": "Boom lift crew installing holiday lighting on a downtown commercial building at night, Ontario"
+ },
+ "park-trees-golden": {
+  "src": "/images/park-trees-golden.webp",
+  "width": 1163,
+  "height": 875,
+  "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAAAwAgCdASoQAAwAA4BaJYgCdAEQFIa7iNI4AAD++cGRKSf3FI7PRVqf8X8N11sFyLtaG8r9/y8E/1bF4wwjMWZrJW1dTzlggRbbIeaIAAA=",
+  "alt": "Two park trees wrapped in golden warm white lights at dusk, municipal holiday lighting in Southwestern Ontario"
+ },
+ "crew-blue-wrap": {
+  "src": "/images/crew-blue-wrap.webp",
+  "width": 1350,
+  "height": 1800,
+  "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAACQAwCdASoQABUAPu1kqU2ppaQiMAgBMB2JYwAAW+wElMFnWUW4AP70G9+NOkLuxdsLODsnkyVHqAXYf2b3GK87syL/h7+HJgPovgyJd0wYjl5Lm5ZWYldvOuVC9V/Io+q0AAAA",
+  "alt": "Crew member installing a blue LED tree wrap outside a commercial building, holiday installation in Ontario"
+ }
+}

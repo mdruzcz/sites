@@ -1,0 +1,312 @@
+@import "tailwindcss";
+/* Auto content detection has missed files on other fleet sites; list sources explicitly. */
+@source "../**/*.{ts,tsx}";
+
+/* Theme colours are set per brand on <html> from site.theme (layout.tsx). */
+:root {
+  --page: #f5f2ec;
+  --page-2: #fcfbf8;
+  --card: #ede5d8;
+  --ink: #171714;
+  --muted: #5c574d;
+  --line: #d8d0c2;
+  --gold: #b08a4a;
+  --gold-ink: #9c7437;
+  --link: #725421;
+  --dark: #171714;
+  --on-dark: #f8f6f2;
+  --gold-on-dark: #cda968;
+}
+
+@theme inline {
+  --font-sans: var(--font-inter-tight), "Helvetica Neue", Arial, sans-serif;
+  --font-serif: var(--font-gelasio), Georgia, "Times New Roman", serif;
+  --font-ui: var(--font-montserrat), "Helvetica Neue", Arial, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 3px;
+}
+
+@layer components {
+/* ---------- type ---------- */
+.eyebrow {
+  font-family: var(--font-ui);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--ink);
+}
+.eyebrow-rule {
+  display: inline-flex;
+  align-items: center;
+  gap: 1rem;
+}
+.eyebrow-rule::before {
+  content: "";
+  width: 2.25rem;
+  height: 1px;
+  background: var(--gold-ink);
+}
+.display {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.028em;
+  line-height: 1;
+  color: var(--ink);
+}
+.accent {
+  display: block;
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.02em;
+  color: var(--gold-ink);
+}
+.on-dark .accent {
+  color: var(--gold-on-dark);
+}
+.h1 {
+  font-size: clamp(2.5rem, 7vw, 4.4rem);
+}
+.h2 {
+  font-size: clamp(2rem, 4.6vw, 3.1rem);
+}
+.h3 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  font-size: 1.2rem;
+  letter-spacing: -0.015em;
+  line-height: 1.25;
+}
+.lede {
+  font-size: 1.1rem;
+  line-height: 1.65;
+  color: var(--muted);
+}
+.muted {
+  color: var(--muted);
+}
+.numeral {
+  font-family: var(--font-serif);
+  font-size: 1.9rem;
+  line-height: 1;
+  color: var(--gold-ink);
+}
+
+/* Long-form article text */
+.prose-lpm p {
+  margin-top: 1rem;
+  color: #2c2a25;
+}
+.prose-lpm p:first-child {
+  margin-top: 0;
+}
+.prose-lpm strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+.prose-lpm ul {
+  margin-top: 1rem;
+  display: grid;
+  gap: 0.6rem;
+}
+.prose-lpm li {
+  position: relative;
+  padding-left: 1.4rem;
+  color: #2c2a25;
+}
+.prose-lpm li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.72em;
+  width: 0.55rem;
+  height: 1px;
+  background: var(--gold-ink);
+}
+
+/* ---------- buttons and links ---------- */
+.btn {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.9rem;
+  padding: 0.8rem 1.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  font-weight: 650;
+  border: 1px solid transparent;
+  border-radius: 0;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+.btn-gold {
+  background: var(--gold);
+  color: #000;
+  border-color: var(--gold);
+}
+.btn-gold:hover {
+  background: #c29b58;
+}
+.btn-dark {
+  background: var(--ink);
+  color: var(--on-dark);
+  border-color: var(--ink);
+}
+.btn-dark:hover {
+  background: #2b2a25;
+}
+.btn-outline-light {
+  color: var(--on-dark);
+  border-color: color-mix(in srgb, var(--gold-on-dark) 70%, transparent);
+}
+.btn-outline-light:hover {
+  background: color-mix(in srgb, var(--on-dark) 10%, transparent);
+}
+.text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-ui);
+  font-size: 0.9rem;
+  font-weight: 500;
+  color: var(--ink);
+  text-decoration: underline;
+  text-decoration-color: color-mix(in srgb, var(--ink) 45%, transparent);
+  text-underline-offset: 0.55em;
+  text-decoration-thickness: 1px;
+}
+.text-link:hover {
+  text-decoration-color: var(--gold);
+}
+.on-dark .text-link {
+  color: var(--on-dark);
+  text-decoration-color: color-mix(in srgb, var(--on-dark) 45%, transparent);
+}
+
+/* ---------- surfaces ---------- */
+.section {
+  padding-block: 4.5rem;
+}
+@media (min-width: 768px) {
+  .section {
+    padding-block: 6rem;
+  }
+}
+.wrap {
+  width: 100%;
+  max-width: 82rem;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+}
+@media (min-width: 768px) {
+  .wrap {
+    padding-inline: 2.5rem;
+  }
+}
+.on-dark {
+  background: var(--dark);
+  color: var(--on-dark);
+}
+.on-dark .display,
+.on-dark .eyebrow {
+  color: var(--on-dark);
+}
+.on-dark .muted,
+.on-dark .lede {
+  color: color-mix(in srgb, var(--on-dark) 72%, transparent);
+}
+.rule-top {
+  border-top: 1px solid var(--line);
+}
+.card-tan {
+  background: var(--card);
+}
+.frame {
+  border-radius: 2px;
+  overflow: hidden;
+  box-shadow: 0 30px 60px -35px rgba(23, 23, 20, 0.45);
+}
+
+/* ---------- forms ---------- */
+.label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+.field {
+  width: 100%;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 2px;
+  font-size: 1rem;
+  color: var(--ink);
+}
+.field:focus {
+  outline: 2px solid var(--gold);
+  outline-offset: 0;
+  border-color: var(--gold);
+}
+
+/* ---------- FAQ accordion ---------- */
+.faq-item summary {
+  list-style: none;
+  cursor: pointer;
+}
+.faq-item summary::-webkit-details-marker {
+  display: none;
+}
+.faq-item .faq-plus {
+  transition: transform 0.2s;
+}
+.faq-item[open] .faq-plus {
+  transform: rotate(45deg);
+}
+
+/* Shimmer for image placeholders while they load */
+@keyframes shimmer {
+  0% {
+    background-position: -400px 0;
+  }
+  100% {
+    background-position: 400px 0;
+  }
+}
+.shimmer {
+  background: linear-gradient(90deg, #ece5d8 0%, #f6f1e8 50%, #ece5d8 100%);
+  background-size: 800px 100%;
+  animation: shimmer 1.6s linear infinite;
+}
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .shimmer {
+    animation: none;
+  }
+}

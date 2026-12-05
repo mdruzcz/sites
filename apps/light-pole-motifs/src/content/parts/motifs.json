@@ -1,0 +1,922 @@
+[
+  {
+    "path": "/motifs",
+    "kind": "hub",
+    "navLabel": "Light pole motifs",
+    "title": "Light Pole Motifs: Designs and Specs",
+    "metaDescription": "Light pole motifs in eight LED design families, from snowflakes and stars to custom crests. Each motif comes with a spec package for pole owner approval.",
+    "eyebrow": "The motif catalogue",
+    "h1": "Light pole motifs",
+    "h1Accent": "with the paperwork attached.",
+    "intro": "Light pole motifs are lit LED designs that mount on street light standards and utility poles. Pick a design family first, then compare spec packages before anything goes up.",
+    "answer": "Pole-mounted motifs are framed LED designs, such as snowflakes, stars, wreaths and crests, fastened to a street pole with brackets or banding. Choose a design family by street type, viewing distance and how long the display stays up. Every motif comes with a spec package covering size, weight, wind data, mounting detail, electrical rating and a Canadian certification mark.",
+    "summary": "Eight LED motif design families for street poles, each sold with a full spec package.",
+    "photo": "street-lamp-dusk",
+    "sections": [
+      {
+        "heading": "What a pole-mounted motif is",
+        "body": [
+          "A pole motif is a rigid frame, usually aluminum, shaped into a design and outlined in LED light or lit garland. It fastens to the side of a pole on brackets or banding and plugs into a receptacle the pole owner approves. Because it is a finished product, it can be drawn, weighed and certified before it ships, and the pole owner can review those documents first."
+        ]
+      },
+      {
+        "heading": "Choosing a design family",
+        "body": [
+          "Start with the street. Fast roads need a bold outline that reads at a glance, so stars and snowflakes do well. Walking streets reward detail, which suits wreaths, lanterns, bells and crests. If the display must run past New Year, choose a winter design such as a snowflake or maple leaf. Then settle on one light colour and repeat any added colour along the street."
+        ]
+      },
+      {
+        "heading": "What comes in every spec package",
+        "body": [
+          "Each of our pole-mount motifs ships with the same set of documents, so public works and the pole owner can check every design the same way. Ask any supplier for this list before you compare prices."
+        ],
+        "bullets": [
+          "Scaled drawing of the motif",
+          "Dimensions and weight",
+          "Projected (wind) area",
+          "The manufacturer's rated wind data",
+          "Mounting bracket detail for your pole type",
+          "Electrical rating in volts, watts and amps",
+          "The Canadian certification mark (CSA, cUL/cULus or cETL)",
+          "Installation notes"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we mix motif designs on one street?",
+        "a": "Yes. Many streets alternate two designs, or use one design along the block and a larger feature at each end as a gateway. Keep the light colour the same across both so the street reads as one plan."
+      },
+      {
+        "q": "Can we buy motifs without installation?",
+        "a": "Yes. Motifs are sold supply-only or supply-and-install, and both include the full spec package. Installation crews work across Southwestern Ontario; supply-only orders can ship elsewhere in Ontario and Canada, quoted case by case."
+      }
+    ],
+    "related": [
+      "/streetscape-decor",
+      "/lamp-post-displays",
+      "/safety/wind-load-ratings",
+      "/safety/csa-cul-certification",
+      "/guides/pole-motif-sizes-and-mounting-heights"
+    ]
+  },
+  {
+    "path": "/motifs/snowflake-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Snowflake motifs",
+    "title": "Snowflake Pole Motifs for Streets",
+    "metaDescription": "Snowflake pole motifs in LED for streets that stay lit all winter. Common sizes, colour choices, mounting, and a spec sheet with wind data and a Canadian mark.",
+    "eyebrow": "Motif family: snowflake",
+    "h1": "Snowflake pole motifs",
+    "h1Accent": "lit from November to March.",
+    "intro": "Snowflake pole motifs are the most flexible design in the catalogue. They read as winter rather than Christmas, so they can stay lit long after the holidays.",
+    "answer": "Snowflake pole motifs suit towns that want one display to run from late November to the end of winter. The open frame reads clearly at driving speed, works in warm or cool white, and avoids religious symbols. Common options run from about 3 to 6 feet across. Wind data, weight and the Canadian certification mark are on each spec sheet.",
+    "summary": "The winter-long design: reads at speed, suits every community, and stays lit past the holidays.",
+    "photo": "pavilion-snowflake",
+    "illustration": "snowflake",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 3 to 6 ft across (0.9 to 1.8 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED, as rope light or mini lights on garland" },
+      { "label": "Colour options", "value": "Cool white, warm white, or white with a blue accent" },
+      { "label": "Mounting", "value": "Two-point bracket or banding, matched to the pole type" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a snowflake, and why",
+        "body": [
+          "Snowflakes are the usual choice when a council wants one purchase to cover the whole winter. The shape says winter rather than Christmas, so it can go up in late November and stay lit through January and February without looking out of season. That spreads the cost of installation and removal over more lit nights, which is an easy point to make in a council report.",
+          "It is also a design few people object to. Snowflakes carry no religious meaning, so they suit communities of many faiths and routes where the same poles pass a hospital, a school and a shopping district. When holiday street decorations have to work for everyone, the snowflake is the safe default."
+        ]
+      },
+      {
+        "heading": "Where it works best",
+        "body": [
+          "The open, six-armed outline is easy to read at a distance and at speed. That makes snowflakes a strong fit for arterial roads, bridge approaches and long boulevards, where drivers see each motif only for a moment. A simple flat snowflake reads cleanly from down the block, while a layered or 3D snowflake rewards closer viewing on a walkable main street.",
+          "The trade-off is that a plain snowflake can look generic, especially if the next town over has the same one. Layering two outlines, adding a gentle twinkle section, or pairing cool white arms with a warm white centre gives it character without changing the mounting method."
+        ]
+      },
+      {
+        "heading": "Warm white, cool white or added colour",
+        "body": [
+          "**Cool white** looks crisp and icy, and it is the classic snowflake colour. **Warm white** feels softer and matches most storefronts and heritage lamp heads. Before choosing, look at the street at night. Many towns have switched to LED streetlights, and a snowflake that clashes with their colour can look unfinished.",
+          "Blue is the most popular added colour, either as a blue centre or a blue outer ring. Keep any accent the same from pole to pole. If you plan to add tree wraps later, settle the snowflake colour first and match the wraps to it, since the motifs set the tone for the street."
+        ]
+      },
+      {
+        "heading": "Mounting and the spec sheet",
+        "body": [
+          "Most snowflakes sit flat against the side of the pole on two brackets, one near the top of the frame and one near the bottom, with the face turned toward traffic. On steel and concrete standards, banding straps are common. On wood distribution poles, the pole owner decides whether anything may be bolted in, so the bracket detail is matched to their rules before installation.",
+          "Each snowflake's spec sheet lists the scaled drawing, dimensions and weight, projected wind area, the manufacturer's rated wind data, bracket detail for your pole type, the electrical rating in volts, watts and amps, the Canadian certification mark and installation notes. An open frame usually presents less area to the wind than a solid shape of the same size, but only the figure on the sheet counts when the pole owner checks it."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Snowflakes pair with almost anything. Alternate them with stars on every other pole, use a larger snowflake at each end of the block as a gateway, or run them above cool white tree wraps. They sit well beside winter banners too, as long as the banner arm and motif bracket are planned so they do not crowd each other.",
+          "The arms are the weak point. They are long and thin, so most damage happens in handling, not on the pole. Store snowflakes hung or on edge, never stacked flat under other motifs. If we store them for you, each one is kept indoors and dry, labelled by pole number, and inspected, tested and repaired before it goes back up."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can snowflake motifs stay up until March?",
+        "a": "Yes, and that is their main advantage. Because a snowflake reads as winter, many towns leave them lit until the end of the season. Check that the pole owner's approval covers the full display period, and keep the photocell or timer schedule in place so they only run after dark."
+      },
+      {
+        "q": "Warm white or cool white for snowflakes?",
+        "a": "Cool white looks more like ice and is the traditional choice. Warm white blends better with heritage lamp heads, storefront lighting and warm white tree wraps. Look at the street at night before deciding, and keep the same colour on every pole in the design."
+      },
+      {
+        "q": "Will a snowflake fit on our existing banner arms?",
+        "a": "Sometimes. It depends on the size and position of the arms and on whether the pole owner allows a motif and a banner at the same time. Send photos of your poles and arms, and the bracket detail on the spec sheet will show how the motif fastens to your pole type."
+      }
+    ],
+    "related": [
+      "/motifs/star-pole-motifs",
+      "/motifs/maple-leaf-pole-motifs",
+      "/safety/wind-load-ratings",
+      "/guides/pole-motif-sizes-and-mounting-heights",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/motifs/star-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Star motifs",
+    "title": "Star Pole Motifs for Roads and Gateways",
+    "metaDescription": "Star pole motifs give long roads and town entrances a bold LED outline that reads at speed. Sizes, colours, mounting and what each spec sheet should include.",
+    "eyebrow": "Motif family: star",
+    "h1": "Star pole motifs",
+    "h1Accent": "bold enough to read at speed.",
+    "intro": "Star pole motifs have the simplest outline in the catalogue. That is why they work on wide roads, town entrances and long approaches where people pass quickly.",
+    "answer": "Star pole motifs suit places seen from a moving car: arterial roads, entrance roads and town gateways. Five points read instantly, even at a distance. Common options run from about 3 to 6 feet tall, in warm white, cool white or gold, with comet-tail versions too. Wind data, weight, electrical rating and the Canadian certification mark are on each spec sheet.",
+    "summary": "The simplest outline for long roads and town entrances, built to read from a moving car.",
+    "photo": "boulevard-median",
+    "illustration": "star",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 3 to 6 ft tall (0.9 to 1.8 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED outline, steady or with a twinkle or comet-tail section" },
+      { "label": "Colour options", "value": "Warm white, cool white, gold, or white with a coloured tail" },
+      { "label": "Mounting", "value": "Two-point bracket or banding for steel, concrete or wood poles" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a star",
+        "body": [
+          "Stars tend to come from roads and public works staff rather than downtown groups. The job is usually a long stretch: an entrance road, a bridge approach or a boulevard leading into town. On that kind of road each motif is seen only for a moment from a moving car, so the design has to read at a glance. A star does that better than almost any other shape.",
+          "Stars also work well as hydro pole decorations on rural and edge-of-town roads, where the poles are wood distribution poles owned by the local utility or Hydro One. With few storefronts behind it, a simple bright outline stands out clearly against a dark sky."
+        ]
+      },
+      {
+        "heading": "Design choices and trade-offs",
+        "body": [
+          "The classic five-point star is clear and familiar. Many people read it as a Christmas symbol, which suits a December display but can look dated by February. If the motif needs to last all winter, consider a starburst, a cluster of small stars, or a star with a comet tail, which feel more like a winter night sky.",
+          "Simplicity is both the strength and the risk. The same plain star on every pole for a kilometre can feel repetitive. Most plans break the run with a larger star at each gateway, a different design at main intersections, or a twinkle effect on every third pole. Keep any twinkle gentle. Some road authorities restrict flashing lights near signals and crossings, so ask before you choose one."
+        ]
+      },
+      {
+        "heading": "Colour, size and viewing distance",
+        "body": [
+          "Warm white and gold read as festive and traditional. Cool white looks sharper against a dark rural sky. On a wide road, stars are seen among headlights, streetlights and signs, so a bright, solid outline holds up better than a fine pattern. As a precaution, avoid making red, amber or green the main colour on poles close to traffic signals.",
+          "Size follows distance. On a two-lane main street, a smaller star is plenty. On a four-lane arterial with wide boulevards, a larger star keeps its shape from farther away. Survey photos of your poles, with heights and setbacks noted, are the best guide, and the scaled drawing on each spec sheet lets you compare sizes against them."
+        ]
+      },
+      {
+        "heading": "Mounting and paperwork on utility poles",
+        "body": [
+          "A star usually mounts on two brackets so it cannot spin in the wind, facing oncoming traffic or set square to the road. On steel and concrete standards, banding straps hold the brackets without drilling. On wood distribution poles, the utility sets the fastening rules and where on the pole a decoration may sit, and installers follow working-distance rules near overhead power lines.",
+          "Because stars often go on utility-owned poles, the paperwork matters more than usual. We prepare the attachment application with the pole list, photos, spec sheets, mounting details and wind data, and submit it with you or on your behalf. Nothing is installed until written approval comes back, because utilities can and do remove attachments they have not approved.",
+          "The pole owner will look hardest at the projected area, the weight and the manufacturer's rated wind data, which they check against their own loading criteria. If they ask for more, we arrange a letter or calculation from a licensed professional engineer."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Stars pair naturally with snowflakes on alternating poles and with warm white tree wraps on the boulevard. On a long entrance road, a common plan is stars along the approach and a more detailed design once the road reaches the shops. The change of design tells drivers they have arrived downtown.",
+          "The points take the knocks. Pack stars with the points protected and store them standing, not stacked. Before each season, check the joints where the points meet the centre, the cord and plug, and every light run. Stars kept in our storage stay indoors and dry, labelled by pole number, and are inspected, tested and repaired before reinstallation."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can star motifs go on wood hydro poles?",
+        "a": "Often, but only with the pole owner's written approval. Wood distribution poles belong to the local electricity distributor or Hydro One, and some are shared with telecom carriers. Each owner has its own attachment rules, so the bracket detail and wind data go in the application before anything is installed."
+      },
+      {
+        "q": "Is a star too religious for a municipal display?",
+        "a": "That is a local decision. Many people see a five-point star as a Christmas symbol, while starbursts, star clusters and comet tails read more as a winter sky. If council wants a display that feels neutral or runs past New Year, those variations are a good compromise."
+      },
+      {
+        "q": "How big should a star be on a four-lane road?",
+        "a": "Larger than on a main street, because drivers see it from farther away and for less time. Compare the scaled drawings on the spec sheets with photos of your poles, and check the projected area and weight against the pole owner's loading criteria before you settle on a size."
+      }
+    ],
+    "related": [
+      "/motifs/snowflake-pole-motifs",
+      "/safety/utility-pole-permission",
+      "/safety/mounting-hardware",
+      "/guides/how-many-pole-motifs-per-block",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/motifs/wreath-and-bow-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Wreath and bow motifs",
+    "title": "Wreath and Bow Pole Motifs",
+    "metaDescription": "Wreath and bow pole motifs bring a traditional look to heritage main streets. Compare garland and outline styles, bow colours, mounting and spec sheet data.",
+    "eyebrow": "Motif family: wreath and bow",
+    "h1": "Wreath and bow motifs",
+    "h1Accent": "made for walking pace.",
+    "intro": "Wreath and bow pole motifs are the traditional choice for heritage main streets, where people walk past slowly and see the detail up close.",
+    "answer": "Wreath and bow pole motifs suit heritage downtowns, where people see them up close. Garland wreaths look full and traditional but catch more wind than open outline styles. Common options run from about 3 to 5 feet across, usually warm white with a red bow. Projected area, weight and the Canadian certification mark are on each spec sheet.",
+    "summary": "The traditional choice for heritage main streets, in full garland or lighter outline styles.",
+    "photo": "golden-cone-row",
+    "illustration": "wreath",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 3 to 5 ft across (0.9 to 1.5 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED mini lights set in garland, or an LED outline" },
+      { "label": "Colour options", "value": "Warm white with a red or gold bow is typical" },
+      { "label": "Mounting", "value": "Two-point bracket or banding, often below a banner arm" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Volts, watts and amps listed on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a wreath",
+        "body": [
+          "Wreaths come up most often with BIAs and downtown associations on older main streets. The look is familiar and gentle, and it suits brick storefronts, heritage lamp heads and painted fluted standards. When a downtown wants street pole decorations that feel like part of the architecture rather than an add-on, the wreath is usually on the shortlist.",
+          "It is a design for walking pace. People on the sidewalk see the texture of the garland, the shape of the bow and the way the light sits inside the greenery. From a car at speed those details blur, and a wreath reads as a simple ring. On a fast road, a star or snowflake will do more."
+        ]
+      },
+      {
+        "heading": "Garland or outline: the main trade-off",
+        "body": [
+          "There are two broad styles. A **garland wreath** uses artificial greenery with lights set into it, so it looks full in daylight as well as at night. An **outline wreath** is a frame traced in LED rope light or mini lights, so it is lighter and mostly open.",
+          "The garland style looks richer, but dense greenery presents more surface to the wind than an open frame of the same diameter. That shows up as a larger projected area on the spec sheet, and the pole owner will check it against their loading criteria. On exposed streets, an outline wreath or a smaller garland wreath can be the easier approval."
+        ]
+      },
+      {
+        "heading": "Bow colour and light colour",
+        "body": [
+          "Warm white is the usual light colour, because it flatters greenery and matches older storefront lighting. The bow carries the colour: red is traditional, gold feels more formal, and some towns match the bow to their civic colours. A lit bow keeps that colour visible after dark, while an unlit fabric bow almost disappears at night.",
+          "Fabric and vinyl bows can fade after many seasons outdoors. Ask whether the bow is a separate part that can be replaced on its own, so a faded bow does not mean replacing the whole wreath. That one question can save a budget line a few years from now."
+        ]
+      },
+      {
+        "heading": "Mounting and the spec sheet",
+        "body": [
+          "A wreath mounts on two brackets, or on banding at two points, so it hangs straight and cannot rotate. On decorative standards it often sits below an existing banner arm, which means the banner arm and the wreath bracket have to be planned together. Brackets with protective liners keep the clamps from scratching painted finishes.",
+          "For wreaths, pay closest attention to three lines on the spec sheet: the projected area, the weight and the bracket detail for your pole type. The rest of the package covers the scaled drawing, dimensions, the manufacturer's rated wind data, the electrical rating in volts, watts and amps, the Canadian certification mark and installation notes."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Wreaths pair naturally with garland wrapped on the lamp post below, with warm white tree wraps, and with winter banners on the arm above. If you alternate designs, a wreath and a lantern make a calm heritage pair. Avoid putting a garland wreath next to very bright cool white motifs; the contrast makes the wreath look dim.",
+          "Greenery crushes. Store garland wreaths hung or boxed, never with weight on top, and fluff the branches before each installation. Check the light runs inside the garland closely, since a dark section is harder to spot there. When wreaths go into our off-season storage, they are kept indoors and dry, labelled by pole number, then inspected, tested and repaired before the next install."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do garland wreaths flatten over time?",
+        "a": "Artificial garland does flatten if it is stored under weight, and some shedding is normal after several seasons. Storing wreaths hung or boxed, and fluffing them before installation, keeps them full. Ask whether the garland can be replaced on its existing frame rather than buying a whole new wreath."
+      },
+      {
+        "q": "Can a wreath share a pole with a banner?",
+        "a": "Often, if the pole owner allows both. The wreath usually sits below the banner arm, and the two brackets must not crowd each other. The combined projected area and weight matter, so both items should be listed together in the attachment application the pole owner reviews."
+      },
+      {
+        "q": "Is a lit bow worth it?",
+        "a": "On a street that is busy after dark, usually yes. An unlit bow becomes a dark patch at night, and the wreath reads as a plain ring. A lit bow keeps the colour visible through the evening shopping hours, when the display matters most to a downtown."
+      }
+    ],
+    "related": [
+      "/lamp-post-displays",
+      "/motifs/candle-and-lantern-pole-motifs",
+      "/safety/mounting-hardware",
+      "/safety/wind-load-ratings",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/motifs/candle-and-lantern-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Candle and lantern motifs",
+    "title": "Candle and Lantern Pole Motifs",
+    "metaDescription": "Candle and lantern pole motifs suit heritage streets, park paths and slim decorative posts. Sizes, warm white and flicker options, mounting and spec details.",
+    "eyebrow": "Motif family: candle and lantern",
+    "h1": "Candle and lantern motifs",
+    "h1Accent": "tall, slim and warm.",
+    "intro": "Candle and lantern pole motifs have a tall, narrow shape that fits slim decorative standards, heritage districts and park paths, where a wide motif would look crowded.",
+    "answer": "Candle and lantern pole motifs suit narrow decorative posts, heritage districts and park paths. Their tall, slim shape fits poles where a wide motif would crowd the sidewalk. Common options run from about 4 to 7 feet tall, usually in warm white, sometimes with a gentle flicker. Height, weight, wind data and the Canadian mark are on each spec sheet.",
+    "summary": "Tall, slim designs for heritage posts and park paths, where a wide motif would crowd the sidewalk.",
+    "photo": "park-lamp-post",
+    "illustration": "candle",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 4 to 7 ft tall (1.2 to 2.1 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED outline with a lit flame section, steady or flicker" },
+      { "label": "Colour options", "value": "Warm white body with a warm white, amber or gold flame" },
+      { "label": "Mounting", "value": "Two widely spaced brackets or bands; lined clamps for fluted posts" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a candle or lantern",
+        "body": [
+          "Parks and recreation staff and heritage committees ask for these designs most. A lantern echoes the shape of an old street lamp, so it looks at home on a fluted standard in a heritage district or along a lit park path. A candle has a long holiday tradition and suits a town square or a main street lined with older buildings.",
+          "The two shapes differ in one way that matters to councils. A candle is closely tied to the holidays, and some people link it to religious observance. A lantern reads as general winter warmth and can stay lit well past New Year. If your municipal Christmas decorations need to suit a wide community or run all winter, the lantern is the more flexible choice."
+        ]
+      },
+      {
+        "heading": "Fitting slim poles and narrow sidewalks",
+        "body": [
+          "The shape is the practical advantage. A tall, narrow motif stays close to the pole, so it projects less into the space above the sidewalk than a round wreath or a wide snowflake. On older downtowns with narrow sidewalks, that helps keep the walking route and sightlines clear for everyone, in line with the AODA.",
+          "The trade-off is height. A tall motif needs vertical room on the pole between the lowest height the pole owner allows and the luminaire or banner arm above. Measure that space on each pole type before choosing a size, and get the pole owner's rule for how high the bottom of a decoration must sit above the sidewalk and road."
+        ]
+      },
+      {
+        "heading": "Light colour and flicker effects",
+        "body": [
+          "Warm white is almost always the right choice, because a candle or lantern in cool white looks cold and odd. Some designs add an amber or gold flame. A gentle flicker in the flame makes the motif feel alive on a quiet street or park path, and this is one of the few designs where animation suits the shape.",
+          "Use flicker with care. Some road authorities restrict flashing or animated lighting near traffic signals and crossings, so ask before choosing it for poles at intersections. A sensible compromise is steady light on intersection poles and flicker mid-block or in the park, shown clearly on the design drawings."
+        ]
+      },
+      {
+        "heading": "Mounting and spec sheet details",
+        "body": [
+          "Because these motifs are tall, they usually mount on two brackets spread well apart, which keeps the frame stiff and stops it rocking. On fluted standards, padded band clamps or lined brackets sit in the flutes without marking the paint. Nothing is drilled into a decorative standard without the owner's approval.",
+          "On the spec sheet, check the overall height on the scaled drawing first, then the weight and projected area, since the pole owner will want to know how much load sits where on the pole. The package also lists dimensions, the manufacturer's rated wind data, bracket detail for your pole type, the electrical rating, the Canadian certification mark and installation notes."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Lanterns and candles pair well with garland on lamp posts, warm white tree wraps and wreaths. A common heritage plan alternates lanterns and wreaths along the main block, with a larger lantern at each end. In parks, lanterns on path lights and warm white wraps on nearby trees give a calm, even glow with little added colour.",
+          "Flame sections and any clear panels scratch easily, so store these motifs upright in their own slots or boxes. Before each season, check the flame section, the cord and the brackets. In our care over the off-season, they are stored indoors and dry, tagged with their pole number, and inspected, tested and repaired before they return to the street."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will a lantern motif fit on a decorative lamp post?",
+        "a": "Usually, because the shape is slim. Measure the clear space between the lowest height the pole owner allows and the base of the luminaire or banner arm, then compare it with the scaled drawing on the spec sheet. Lined brackets protect the painted finish."
+      },
+      {
+        "q": "Can candle motifs flicker?",
+        "a": "Many can, through an effect built into the flame section. Keep flicker away from traffic signals and crossings unless the road authority agrees, and use steady light on intersection poles. The effect does not change the paperwork; the electrical rating is still on the spec sheet."
+      },
+      {
+        "q": "Are candles appropriate for a public display?",
+        "a": "That depends on the community and council. Some people see a candle as a religious symbol, others as simple holiday warmth. A lantern gives a similar glow with a more neutral meaning, which is why lanterns suit displays meant to run through the winter."
+      }
+    ],
+    "related": [
+      "/lamp-post-displays",
+      "/motifs/wreath-and-bow-pole-motifs",
+      "/guides/pole-motif-sizes-and-mounting-heights",
+      "/safety/mounting-hardware"
+    ]
+  },
+  {
+    "path": "/motifs/tree-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Tree motifs",
+    "title": "Tree Pole Motifs for Main Streets",
+    "metaDescription": "Christmas tree pole motifs in LED for streets with few real trees. Outline, tiered and garland styles, colours, common sizes, mounting and spec sheet details.",
+    "eyebrow": "Motif family: tree",
+    "h1": "Tree pole motifs",
+    "h1Accent": "for streets without real trees.",
+    "intro": "Tree pole motifs put a lit Christmas tree on every pole. They make the most sense on streets with few real trees to wrap, such as wide arterials, new commercial strips and paved plazas.",
+    "answer": "Tree pole motifs suit streets with few real trees: newer commercial roads, wide boulevards with no planting, and paved plazas. A green or warm white tree with coloured ornaments reads clearly as Christmas. Common options run from about 4 to 8 feet tall. Wind data, weight and the Canadian mark are on each spec sheet.",
+    "summary": "A lit Christmas tree on every pole, for commercial roads and plazas with nothing to wrap.",
+    "photo": "cone-trees-sidewalk",
+    "illustration": "tree",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 4 to 8 ft tall (1.2 to 2.4 m), plus any topper; exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED outline, tiered outlines or lit garland, with ornament lights" },
+      { "label": "Colour options", "value": "Green or warm white tree; multicolour, red or gold ornaments" },
+      { "label": "Mounting", "value": "Two-point bracket or banding, matched to the pole type" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Where a tree motif earns its place",
+        "body": [
+          "Not every street has trees to wrap. Newer commercial roads, widened arterials and paved plazas often have nothing but poles, signs and parking. A tree motif on each pole gives those streets the Christmas tree they are missing, and it does it at a height people can see over parked cars and snowbanks.",
+          "Where a street already has mature trees in warm white wraps, a tree motif can feel like a repeat of the same idea. On those streets, a wreath, star or snowflake on the poles usually adds more. Think of tree motifs as the answer to a bare street, not a default."
+        ]
+      },
+      {
+        "heading": "Who picks a tree, and the timing trade-off",
+        "body": [
+          "Tree motifs are a favourite for community centre approaches, arena and library frontages, and residential collector roads, where families are the main audience. The message is clear and cheerful, and children recognise it instantly. Among LED pole motifs, it is the most plainly Christmas design.",
+          "That clarity cuts both ways. A Christmas tree looks out of place by mid-January, so plan on a shorter display than a snowflake or maple leaf would allow. If the poles need to stay decorated all winter, consider tree motifs on alternate poles, with winter designs between them that can stay up longer."
+        ]
+      },
+      {
+        "heading": "Styles, colours and sizes",
+        "body": [
+          "**Outline trees** trace the shape in LED light and are the lightest option. **Tiered trees** layer two or three outlines for depth. **Garland trees** fill the shape with lit artificial greenery, so they look full in daylight but present more area to the wind. Many designs add a star on top, which adds height, so include it when you measure the space on the pole.",
+          "A green outline can look dim from a distance against a dark sky, so many designs add a warm white edge or trunk and coloured ornaments inside. Multicolour ornaments feel playful and family-friendly, while a single ornament colour, such as red or gold, looks more formal."
+        ]
+      },
+      {
+        "heading": "Mounting and the spec sheet",
+        "body": [
+          "Tree motifs are taller than they are wide, so they mount on two brackets spaced to keep the frame steady and stop it twisting. On steel and concrete poles, banding is common. On wood distribution poles, the utility sets the fastening rules, and the bracket detail is matched to them before installation.",
+          "Read the spec sheet with the pole owner's requirements beside you. These are the lines that come with every tree motif:"
+        ],
+        "bullets": [
+          "Scaled drawing, with overall height including any topper",
+          "Dimensions and weight",
+          "Projected (wind) area",
+          "The manufacturer's rated wind data",
+          "Bracket detail for your pole type",
+          "Electrical rating in volts, watts and amps",
+          "The Canadian certification mark: CSA, cUL/cULus or cETL",
+          "Installation notes"
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Tree motifs pair well with banners on the arm above that carry a winter or community message, and with snowflakes on alternate poles to stretch the display past the holidays. At a plaza or community centre entrance, one larger tree motif on each side of the drive works as a gateway.",
+          "Toppers and ornaments are the parts that break, so protect them and store trees standing, not stacked. Before each season, check every ornament light, the topper joint and the cord. Trees in our storage are kept indoors and dry with a pole-number label, and each one is inspected, tested and repaired before it returns."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Should we put tree motifs on a street that already has lit trees?",
+        "a": "Usually not. Where mature trees already carry warm white wraps, a tree motif repeats the same idea. A wreath, star or snowflake adds more variety. Tree motifs work best where the street has no real trees to light."
+      },
+      {
+        "q": "How long can tree motifs stay up?",
+        "a": "Most towns take them down in early January, because a Christmas tree looks out of season after the holidays. If you want decorated poles until March, mix tree motifs with snowflakes or maple leaves and remove only the trees after the holidays. Check that the pole owner's approval covers both periods."
+      },
+      {
+        "q": "Does a star topper change the approval?",
+        "a": "It can. A topper adds height and some area, so the scaled drawing and projected area on the spec sheet should include it. Submit the tree and its topper as one item in the attachment application, so the pole owner reviews the full shape that will go up."
+      }
+    ],
+    "related": [
+      "/motifs/star-pole-motifs",
+      "/motifs/snowflake-pole-motifs",
+      "/safety/csa-cul-certification",
+      "/guides/how-many-pole-motifs-per-block"
+    ]
+  },
+  {
+    "path": "/motifs/maple-leaf-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Maple leaf motifs",
+    "title": "Maple Leaf Pole Motifs for Winter",
+    "metaDescription": "Maple leaf pole motifs in LED: a Canadian design that stays lit from late November through winter festivals. Sizes, red and white options, mounting and specs.",
+    "eyebrow": "Motif family: maple leaf",
+    "h1": "Maple leaf pole motifs",
+    "h1Accent": "Canadian, and lit all winter.",
+    "intro": "Maple leaf pole motifs are the Canadian design in the catalogue. They read as civic pride rather than Christmas, so they can stay lit from late November through winter festivals.",
+    "answer": "Maple leaf pole motifs suit towns that want a Canadian, non-religious design that stays up past the holidays and through winter festivals. Red and white is the usual palette, often a white outline with a red fill. Common options run from about 4 to 6 feet tall. Wind data and the Canadian mark are on each spec sheet.",
+    "summary": "The Canadian design, neutral and festive enough to stay lit from November through winter festivals.",
+    "photo": "sidewalk-evergreens",
+    "illustration": "maple-leaf",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 4 to 6 ft tall (1.2 to 1.8 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED outline with a lit fill, flat or layered" },
+      { "label": "Colour options", "value": "Red and white, red and warm white, or all white" },
+      { "label": "Mounting", "value": "Two-point bracket or banding, matched to the pole type" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a maple leaf",
+        "body": [
+          "Maple leaves suit councils that want the decorated season to last. The design says Canada, not Christmas, so it looks right in late November, through the holidays and into a February winter festival or carnival. One installation covers more lit weeks, which helps when staff have to justify the cost of putting motifs up and taking them down.",
+          "It is also a good answer when a council wants holiday street lighting that includes everyone. A maple leaf carries no religious meaning, it is easy to explain at a public meeting, and it gives a town a display that looks different from the usual holiday shapes."
+        ]
+      },
+      {
+        "heading": "Colour: why red needs help",
+        "body": [
+          "Red and white is the natural palette, but red light has a quirk. Red LEDs can look dimmer than white ones from a distance, so a solid red leaf may turn into a dull blob from down the block. Most designs solve this with a white or warm white outline around a red fill, or a red outline around a white centre.",
+          "Compare night photos of the design before ordering a full street. Also consider the background. Against red brick storefronts a red leaf can lose its edge, while the same leaf on a boulevard with open sky behind it reads clearly. An all-white leaf is a quiet option for streets that already carry a lot of colour."
+        ]
+      },
+      {
+        "heading": "Shape, size and viewing distance",
+        "body": [
+          "The flag-style leaf has eleven points and a stem, so it is more detailed than a star. That detail looks good up close on a main street but softens at speed. On fast roads, choose a larger leaf with a bold, simple outline; on walking streets, a layered or 3D leaf gives people more to look at.",
+          "A maple leaf is wider than a candle or tree of the same height, so check the clearance on the road side of the pole and to any banner on the arm. The scaled drawing on the spec sheet shows the width at the widest point, and your pole survey photos show how much room there is."
+        ]
+      },
+      {
+        "heading": "Mounting and paperwork for a longer season",
+        "body": [
+          "Maple leaves mount like most flat motifs: two brackets or two bands, with the face turned to the road and the frame held so it cannot spin. The bracket detail on the spec sheet is drawn for your pole type, whether that is a steel or concrete street light standard or a wood distribution pole.",
+          "A longer display has one paperwork effect that is easy to miss. A pole owner's written approval may state the dates a decoration can stay on the pole. If the leaves will stay up until a February festival, say so in the attachment application, alongside the pole list, photos, spec sheets, mounting details and wind data, so the approval matches the plan."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Maple leaves pair well with snowflakes, which share the winter theme, and with white tree wraps. For the holidays only, some towns add wreath motifs on alternate poles and remove those in January, leaving the leaves up. Banners with the town name or festival dates fit naturally on the arms above.",
+          "The points and stem are the fragile parts. Store leaves standing or hung, with the points protected, and check each point's light run before reinstalling. A longer season means more freeze-thaw cycles, so look closely at the cord, plug and bracket fasteners. Leaves stored with us are kept indoors and dry, labelled by pole number, and inspected, tested and repaired before each season."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can maple leaf motifs stay up after Christmas?",
+        "a": "Yes. That is the main reason towns choose them. A maple leaf reads as Canadian rather than seasonal, so it suits a display that runs into a February winter festival. Make sure the pole owner's approval covers the longer period, and keep the photocell or timer schedule in place."
+      },
+      {
+        "q": "Should the maple leaf be solid red?",
+        "a": "Usually not on its own. Red light can look dimmer than white from a distance, so a solid red leaf may lose its shape down the block. A white or warm white outline with a red fill, or the reverse, keeps the leaf readable at night."
+      },
+      {
+        "q": "Can the maple leaf include our town name or logo?",
+        "a": "Yes, but that makes it a custom design. Combining the leaf with a town name, crest or festival logo means a new scaled drawing and its own spec package, including wind data and the Canadian certification mark. Keep any lettering large and simple so it reads in light."
+      }
+    ],
+    "related": [
+      "/motifs/snowflake-pole-motifs",
+      "/motifs/custom-crest-pole-motifs",
+      "/safety/utility-pole-permission",
+      "/safety/installation-and-storage",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/motifs/bell-and-ornament-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Bell and ornament motifs",
+    "title": "Bell and Ornament Pole Motifs",
+    "metaDescription": "Bell and ornament pole motifs for downtown Christmas decorations on busy shopping streets. Sizes, colours, 3D shapes, mounting and the spec sheet to ask for.",
+    "eyebrow": "Motif family: bell and ornament",
+    "h1": "Bell and ornament motifs",
+    "h1Accent": "bright for shopping streets.",
+    "intro": "Bell and ornament pole motifs are the most playful designs in the catalogue. They suit downtown Christmas decorations on busy shopping streets, where colour draws people in.",
+    "answer": "Bell and ornament pole motifs suit downtown shopping streets. Bright colours and familiar shapes catch the eye at walking pace and draw attention to storefronts. Common options run from about 3 to 6 feet tall. 3D ornaments look full but catch more wind and need more storage space. Wind data and the Canadian mark are on each spec sheet.",
+    "summary": "Playful, colourful designs for the holiday shopping season, in flat or 3D styles.",
+    "photo": "downtown-street-people",
+    "illustration": "bell",
+    "facts": [
+      { "label": "Common sizes", "value": "Often about 3 to 6 ft tall (0.9 to 1.8 m); exact size on the spec sheet" },
+      { "label": "Light source", "value": "LED outline or lit 3D shells" },
+      { "label": "Colour options", "value": "Red, gold, green, blue or mixed, often with warm white" },
+      { "label": "Mounting", "value": "Two-point bracket for flat designs; stand-off arm for 3D designs" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks bells and ornaments",
+        "body": [
+          "These designs usually come from BIAs and downtown associations planning for the holiday shopping season. The goal is simple: make the street feel festive, bright and worth a walk. Bells and ornaments are recognised instantly, they work well in colour, and they suit a display that goes up in mid-November and comes down in early January.",
+          "They are less suited to displays that must run all winter or stay neutral, because a bell or ornament clearly says Christmas. If council also wants decorated poles in February, plan a mix: bells and ornaments for the shopping season, with snowflakes or maple leaves on alternate poles that can stay up longer."
+        ]
+      },
+      {
+        "heading": "Flat or 3D: the main trade-off",
+        "body": [
+          "**Flat motifs** show the shape in outline from the front and back. They are lighter, store more compactly, and their projected area is simple to state. **3D ornaments and bells** look full from every angle, which works well on a pedestrian street where people approach from all directions.",
+          "The cost of 3D is bulk and wind. A round ornament presents much the same area to the wind from any direction, and it takes far more shelf space than a flat motif. Some 3D designs come apart or nest for storage. Ask about that before ordering, because storing eighty bulky ornaments for eleven months is a real line in the budget."
+        ]
+      },
+      {
+        "heading": "Colour on a shopping street",
+        "body": [
+          "This is the family where added colour earns its place. Red and gold are classic, and a mix of red, green, gold and blue feels playful. On a street full of shop signs and window displays, pick two or three colours and repeat them, so the poles read as one design rather than more visual noise.",
+          "Balance coloured ornaments with warm white elsewhere, such as warm white tree wraps or garland on lamp posts, to keep the street from looking busy. If the BIA has brand colours, ornaments are an easy place to use them. Colours look different lit than in a photo, so compare them at night where you can."
+        ]
+      },
+      {
+        "heading": "Mounting and spec sheet notes",
+        "body": [
+          "Flat bells and ornaments mount on two brackets or bands like other flat motifs. A 3D ornament is usually held on a bracket arm that stands it off the pole, so the arm detail on the spec sheet matters. On decorative standards, the bracket must clear the banner arm and must not scratch the paint, which lined clamps prevent.",
+          "When you compare spec sheets, read the projected area closely. For a 3D design, ask which direction the stated area applies to, since the pole owner will check the largest figure. The sheet also lists the scaled drawing, dimensions and weight, the manufacturer's rated wind data, bracket detail, electrical rating, the Canadian certification mark and installation notes."
+        ]
+      },
+      {
+        "heading": "Pairing, care and storage",
+        "body": [
+          "Bells and ornaments pair well with garland on lamp posts, warm white tree wraps and holiday banners carrying the BIA's name. Alternating a bell and an ornament along the block keeps the rhythm lively. At each end of the block, a larger ornament or a cluster of them makes a cheerful gateway.",
+          "Ornament shells and bell clappers take knocks in handling. Store 3D pieces in their own boxes or nested, never under heavier motifs, and check every shell for cracks and every light run before reinstalling. In our storage, each piece is kept indoors and dry, labelled by its pole number, and inspected, tested and repaired before the next season."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Are 3D ornaments harder to get approved?",
+        "a": "Not necessarily, but they need clearer paperwork. A 3D shape faces the wind from every direction, so the pole owner will look closely at its projected area and weight. Make sure the spec sheet says which direction the area figure applies to, and include the bracket arm detail in the application."
+      },
+      {
+        "q": "Can we use our BIA colours on ornament motifs?",
+        "a": "Often, yes. Ornaments are the easiest family to colour-match, through coloured LEDs or coloured shells lit from inside. Get the colour options in writing and compare them at night if you can, because colours look different lit than in a catalogue photo."
+      },
+      {
+        "q": "How should we store 3D ornaments?",
+        "a": "Boxed or nested, standing upright, never under heavier motifs, in a dry indoor space. Before ordering, ask whether the design comes apart or nests, and plan the shelf space. Bulky 3D motifs can take far more room than the same number of flat ones."
+      }
+    ],
+    "related": [
+      "/lamp-post-displays",
+      "/motifs/snowflake-pole-motifs",
+      "/safety/installation-and-storage",
+      "/safety/wind-load-ratings",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/motifs/custom-crest-pole-motifs",
+    "kind": "motif",
+    "hub": "/motifs",
+    "navLabel": "Custom crest motifs",
+    "title": "Custom Crest and Logo Pole Motifs",
+    "metaDescription": "Custom pole motifs built from your town crest, logo or heritage design. How artwork becomes a lit LED motif, with drawings, wind data and a Canadian mark.",
+    "eyebrow": "Motif family: custom crest",
+    "h1": "Custom crest motifs",
+    "h1Accent": "drawn from your town.",
+    "intro": "Custom pole motifs turn a town crest, BIA logo or heritage design into a lit motif built for your poles. They take more planning than a catalogue design, and the paperwork has to keep pace.",
+    "answer": "Custom pole motifs start from your crest, logo or heritage artwork. The design is simplified so it reads in light, drawn to scale for your approval, then built to the approved drawing. Expect more planning time than a catalogue design. Each custom motif still gets a full spec package, including wind data and a Canadian certification mark.",
+    "summary": "Your crest, logo or heritage design, simplified to read in light and documented like any motif.",
+    "photo": "municipal-park-tree",
+    "illustration": "crest",
+    "facts": [
+      { "label": "Common sizes", "value": "Set by the design; often similar to catalogue motifs, about 4 to 6 ft" },
+      { "label": "Light source", "value": "LED outline and fill, traced from your approved artwork" },
+      { "label": "Colour options", "value": "Two or three colours drawn from your crest or brand, with white" },
+      { "label": "Mounting", "value": "Bracket detail drawn for your pole type on the spec sheet" },
+      { "label": "Certification", "value": "Canadian mark (CSA, cUL/cULus or cETL) on the spec sheet" },
+      { "label": "Wind data", "value": "Projected area, weight and rated wind speed on the spec sheet" },
+      { "label": "Power", "value": "Electrical rating (volts, watts, amps) on the spec sheet" }
+    ],
+    "sections": [
+      {
+        "heading": "Who picks a custom design",
+        "body": [
+          "Custom motifs usually come from a municipality or BIA that wants its streets to look like nowhere else. The design might be the town crest, a BIA logo, a heritage building outline or a symbol tied to local history. It works best as a feature at gateways, a town hall frontage or a main intersection, rather than on every pole.",
+          "Because the design belongs to the town, it can do more than one season's work. A crest motif with no holiday imagery can stay up through the winter. Some towns add a seasonal layer, such as a wreath frame around the crest, as a separate piece that comes down in January."
+        ]
+      },
+      {
+        "heading": "From artwork to approved drawing",
+        "body": [
+          "The process starts with your artwork, ideally a vector file from your communications team. Before anything is built, the town confirms in writing that it holds the right to reproduce the design, since crests and logos are often governed by municipal policy or trademark. Then the design is simplified for light, because fine lines, small text and subtle shading do not survive being traced in LEDs.",
+          "The result is a scaled drawing that shows the motif at its real size, the light colour of each line, and how it attaches to your pole type. Review it with the people who manage the brand and with public works at the same time, so the look and the mounting are approved together. Changes are cheap on paper and costly once a frame is built."
+        ]
+      },
+      {
+        "heading": "Design rules that keep a crest readable",
+        "body": [
+          "Heritage outlines, such as a clock tower or a bridge, often read better than a full crest, because a silhouette is already simple. A crest can also be framed inside a familiar shape, such as a shield or a circle, which gives it a clean edge at night.",
+          "A few rules of thumb make the difference between a crest people recognise and a glowing tangle:"
+        ],
+        "bullets": [
+          "Keep the outline bold and the interior simple",
+          "Drop small text; a short town name in large letters can work, a motto usually cannot",
+          "Limit the palette to two or three colours, with white for the main outline",
+          "Judge the drawing at the distance most people will see it from",
+          "Keep the overall shape compact so the projected area stays reasonable"
+        ]
+      },
+      {
+        "heading": "Spec package and certification for a one-off",
+        "body": [
+          "Custom does not mean less paperwork. A custom motif gets the same spec package as a catalogue design: scaled drawing, dimensions and weight, projected wind area, the manufacturer's rated wind data, mounting bracket detail for your pole type, the electrical rating in volts, watts and amps, the Canadian certification mark and installation notes.",
+          "Ask about certification early. A custom motif is held to the same rule as a catalogue piece: it carries a Canadian mark from CSA, cUL/cULus or cETL, or a field evaluation label from an accredited body, before it goes on a pole, and the mark appears on its spec sheet. A US-only UL listing is not enough for use in Canada. If the pole owner asks for an engineering review of the wind loading, we arrange a letter or calculation from a licensed professional engineer."
+        ]
+      },
+      {
+        "heading": "Planning, spares, care and storage",
+        "body": [
+          "Custom motifs take longer to plan than catalogue designs, because the drawing, the brand review and the pole owner's review all happen before building starts. Start the conversation well before the season you want them lit. The build schedule is confirmed in writing with the quote.",
+          "Order a spare or two. A catalogue motif can be reordered, but a custom crest damaged by a vehicle or a storm may need a full build to replace. Keep the approved drawing in your own records too. Custom pieces in our storage are kept indoors and dry, labelled by pole number, and inspected, tested and repaired before each season."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you make a motif from our town crest?",
+        "a": "Usually, once the design is simplified to read in light. We start from your artwork file, produce a scaled drawing for your approval, and build from the approved drawing. The town confirms it holds the right to reproduce the crest before work begins."
+      },
+      {
+        "q": "Does a custom motif still carry a certification mark?",
+        "a": "Yes. Every motif we supply, custom or catalogue, carries a Canadian certification mark from CSA, cUL/cULus or cETL, shown on its spec sheet. In Ontario, electrical products need a mark from a certification body accredited by the Standards Council of Canada."
+      },
+      {
+        "q": "How many custom motifs should we order?",
+        "a": "Most towns use custom motifs as features rather than on every pole: one at each gateway, at the town hall, or at a main intersection. Add a spare or two, since a custom piece cannot be pulled from stock if one is damaged."
+      }
+    ],
+    "related": [
+      "/safety/csa-cul-certification",
+      "/motifs/maple-leaf-pole-motifs",
+      "/safety/wind-load-ratings",
+      "/streetscape-decor",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/lamp-post-displays",
+    "kind": "article",
+    "navLabel": "Lamp post displays",
+    "title": "Lamp Post Displays and Decorations",
+    "metaDescription": "Lamp post displays and lamp post decorations: garland, wraps, banners, toppers and motifs, with brackets that protect paint and keep sidewalks clear for all.",
+    "eyebrow": "Decorative lamp posts",
+    "h1": "Lamp post displays",
+    "h1Accent": "without scratching the paint.",
+    "intro": "Lamp post displays dress a decorative street light with garland, wraps, banners, toppers or a motif. The right brackets protect the finish, and the right heights keep the sidewalk clear.",
+    "answer": "Lamp post decorations include garland spiralled up the post, lit wraps, banners on arms, toppers near the luminaire and motifs on brackets. On decorative posts and fluted standards, use lined clamps or banding that will not scratch the paint, keep everything clear of the walking route under the AODA, and get the pole owner's written approval first.",
+    "summary": "Garland, wraps, banners, toppers and motifs for decorative lamp posts, mounted without marking the finish.",
+    "photo": "main-street-corner",
+    "illustration": "garland",
+    "sections": [
+      {
+        "heading": "What a lamp post display includes",
+        "body": [
+          "Decorative lamp posts are the cast or fluted standards with heritage-style lantern heads found on many main streets, park paths and town squares. Most are owned by the municipality, and they are shorter and more ornate than a typical road light pole. That makes them ideal for displays people see at eye level, but the painted finish is part of the asset and worth protecting.",
+          "Most lamp post displays combine a few of these elements, chosen so the post still reads as one tidy piece:"
+        ],
+        "bullets": [
+          "Garland spiralled up the post, lit or unlit",
+          "LED wraps or light strands around the post",
+          "Banners on banner arms",
+          "Toppers or collars near the luminaire",
+          "Slim motifs on brackets, such as lanterns, candles and wreaths"
+        ]
+      },
+      {
+        "heading": "Garland and wraps",
+        "body": [
+          "Garland is the classic lamp post decoration. It reads as festive in daylight, which matters on short December days when people shop before dark, and lit garland adds warm light at eye level. Ask whether the garland is made for outdoor use and whether lit garland carries a Canadian certification mark, the same as any motif.",
+          "Wraps hold up best when they are fastened to the post at several points rather than relying on tension. Loose garland slides down, sags and catches on bags and strollers. Many towns start the spiral above arm's reach rather than at the base, so it cannot be pulled or snagged, and route the cord up the back of the post, away from the walking side."
+        ]
+      },
+      {
+        "heading": "Banners, toppers and motifs",
+        "body": [
+          "Banners hang on arms that stand out from the post, usually in pairs. If the post already has banner arms, check whether a holiday banner and a motif can share the post without crowding, and whether the pole owner allows both at once. The owner reviews the combined weight and projected area of everything on the post, not each item alone.",
+          "Toppers and collars sit near the luminaire, where they frame the lantern head. Keep them clear of the light itself and any access panel, so they do not block the light and maintenance crews can still reach the fixture. Motifs on decorative posts are usually slimmer designs, such as lanterns, candles and wreaths, which suit the narrow shaft."
+        ]
+      },
+      {
+        "heading": "Brackets that protect painted finishes",
+        "body": [
+          "A painted decorative standard is costly to touch up, and a scratch through the coating can let moisture reach the metal. Agree the fastening method with the pole owner before anything is installed. On most decorative posts, that means no drilling, no screws and no bare metal against the paint.",
+          "Good brackets for lamp post decorations use rubber or neoprene liners between the clamp and the post, stainless steel banding with protective sleeves, and clamps shaped to sit in the flutes of a fluted standard rather than flatten them. The bracket detail on each spec sheet shows the fastening method and any liner for your post type, so public works can approve it before the first install."
+        ]
+      },
+      {
+        "heading": "Clearance for pedestrians and sightlines",
+        "body": [
+          "Sidewalks have to stay usable for everyone, including people using wheelchairs, walkers, canes and strollers. Keeping the walking route clear is part of meeting the AODA, so lamp post displays should not narrow the path, stick out at head height, or put cords across the sidewalk. Power comes from a receptacle the pole owner approves, with GFCI protection and a photocell or timer.",
+          "Sightlines matter for drivers too. Keep bulky pieces off posts beside crosswalks, stop signs and traffic signals, where they could block a driver's view of a pedestrian or a sign. The pole owner sets the minimum height for the bottom of any decoration above the sidewalk and road, so build the design around that figure rather than the other way round."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Before you order lamp post decorations",
+      "items": [
+        "Photograph each post type, including the base, flutes, banner arms and luminaire",
+        "Confirm who owns the posts, pole by pole, and get their attachment rules in writing",
+        "Measure the clear height between the owner's minimum and the banner arm or luminaire",
+        "Ask for bracket detail showing liners or sleeves for painted finishes",
+        "Check that every lit item carries a Canadian certification mark",
+        "Plan receptacles and cords so nothing crosses the sidewalk",
+        "Mark posts near crosswalks and signals for slimmer displays",
+        "Plan indoor, dry storage with each piece labelled by post number"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Can we drill into decorative lamp posts to mount decorations?",
+        "a": "Only if the pole owner approves it in writing, and most prefer that you do not. Drilling breaks the protective coating. Lined clamps and banding hold displays without holes, and the bracket detail on the spec sheet shows the fastening method for your post type."
+      },
+      {
+        "q": "How do lit lamp post displays get power?",
+        "a": "Through a pole-top or pole-side receptacle the pole owner approves, protected by GFCI and controlled by a photocell or timer. Licensed electrical contractors make the connections, with ESA notification filed where the Ontario Electrical Safety Code requires it. A streetlight circuit is never tapped without the owner's approval."
+      },
+      {
+        "q": "Do we need approval if the town owns the lamp posts?",
+        "a": "Yes, though it is internal. Get it in writing from the department that maintains the street lights. Some posts that look municipal belong to a utility, so confirm ownership pole by pole before the order is placed."
+      }
+    ],
+    "related": [
+      "/motifs/candle-and-lantern-pole-motifs",
+      "/motifs/wreath-and-bow-pole-motifs",
+      "/safety/mounting-hardware",
+      "/safety/electrical-connections",
+      "/streetscape-decor"
+    ]
+  },
+  {
+    "path": "/streetscape-decor",
+    "kind": "article",
+    "navLabel": "Streetscape decor",
+    "title": "Streetscape Decor: Planning a Street",
+    "metaDescription": "Streetscape decor planning: pole rhythm, alternating sides, gateways at block ends, mixing motifs with tree wraps and banners, and phasing a design over years.",
+    "eyebrow": "Planning a whole street",
+    "h1": "Streetscape decor",
+    "h1Accent": "planned as one street.",
+    "intro": "Good streetscape decor is planned for the whole street, not pole by pole. Rhythm, gateways and a design you can grow into matter more than any single motif.",
+    "answer": "Streetscape decor works best as a plan for the whole street. Decide the rhythm first: every pole or every other pole, same side or alternating sides. Mark gateway poles at the block ends for larger features. Then layer tree wraps and banners, keep one light colour throughout, and phase the purchase over several years using the same design family.",
+    "summary": "How to plan a whole street: rhythm, gateways, layering with wraps and banners, and phasing over years.",
+    "photo": "boulevard-walkway",
+    "illustration": "banner",
+    "sections": [
+      {
+        "heading": "Start with the street, not the motif",
+        "body": [
+          "The most common mistake is choosing a motif first and spreading it along the street until the budget runs out. A better start is a pole survey: every pole on the route, who owns it, its type and height, what is already on it, and where the receptacles are. Photos of each pole, numbered on a simple map, become the base for every later decision.",
+          "From the survey, sort the poles into types. Decorative standards on the main block, taller cobra-head poles on the approaches and wood distribution poles at the edges each take different brackets and may have different owners. A plan that works with those types, rather than against them, is simpler to approve and install."
+        ]
+      },
+      {
+        "heading": "Setting the rhythm",
+        "body": [
+          "Rhythm is how often a motif appears and where. **Every pole** gives the richest look but doubles the motif count, the power connections and the storage compared with every other pole. **Every other pole** still reads as continuous from a car. On a walking street with closely spaced posts, every other pole often looks better, because each motif has room to breathe.",
+          "Then decide on sides. **Paired** motifs, directly across the street from each other, look formal and frame the road. **Alternating** sides, in a zig-zag, spread the light evenly with fewer motifs. If poles stand on one side only, keep the spacing even and let tree wraps or lit planters carry the other side."
+        ]
+      },
+      {
+        "heading": "Gateways and focal points",
+        "body": [
+          "Block ends and entrances deserve something different. A larger motif, a pair of motifs on the first poles, or a custom crest at the gateway tells people where the downtown starts. It also gives the street a beginning and an end, so the rhythm in between feels intentional rather than random.",
+          "Mid-block focal points work the same way. A main intersection, a town hall frontage or a park entrance can take a feature motif or a full lamp post display while the poles on either side keep the regular rhythm. Keep features to a few places. When every pole is special, none of them is."
+        ]
+      },
+      {
+        "heading": "Mixing motifs with tree wraps and banners",
+        "body": [
+          "Strong streetscape holiday lighting usually has three layers: motifs on the poles, lit wraps on street trees and banners on the arms. The layers work when they share one light colour, usually all warm white or all cool white, with added colour kept to one element, such as bows or ornaments. Mixing warm and cool whites on the same block looks like a mistake, even when it was planned.",
+          "Check how the layers share each pole. A banner arm, a motif bracket and a power cord all compete for the same stretch of pole, and the pole owner reviews their combined weight and projected area. Put them in one attachment application, so nothing is approved piece by piece and then found not to fit."
+        ]
+      },
+      {
+        "heading": "Phasing a design over several years",
+        "body": [
+          "Few towns decorate a whole downtown in one budget year. Phasing works when the full plan is drawn first and each year fills in part of it. A typical approach is the main block in year one, the approaches in year two and gateway features in year three, with tree wraps and banners added as budgets allow.",
+          "Phasing has two risks: designs that no longer match, and paperwork that has to be redone. Choose a design family you can reorder in later years, keep every spec sheet and drawing on file, and ask whether the pole owner can approve the full plan at once. Buy a spare or two in the first order, so a damaged motif does not leave a gap."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "What to put in a streetscape plan",
+      "items": [
+        "A pole map with every pole numbered and its owner noted",
+        "Pole types, heights and existing attachments, with photos",
+        "The rhythm: every pole or every other pole, paired or alternating",
+        "Gateway and focal-point locations",
+        "One light colour for motifs, tree wraps and lit garland",
+        "Spec sheets for every motif, with combined loads per pole",
+        "Receptacle locations and photocell or timer control",
+        "A phase-by-phase count with spares, and an indoor storage plan"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Should motifs go on every pole or every other pole?",
+        "a": "Every other pole is the usual starting point. It reads as continuous from a car, halves the number of motifs, power connections and storage space, and leaves room for banners. Every pole suits short, important blocks where you want the richest look."
+      },
+      {
+        "q": "Can we add to our display over several years?",
+        "a": "Yes, and it is a common approach. Draw the full plan first, choose a design family you can reorder, and keep the spec sheets on file. Each new phase then matches the last, and the pole owner sees a consistent application every time."
+      },
+      {
+        "q": "Who should sign off on a streetscape plan?",
+        "a": "Usually several people: the department that owns the street lights, any utility that owns poles on the route, roads staff for sightlines near intersections, and council or the BIA board for the budget. One drawn plan with spec sheets attached is easier for all of them to review."
+      }
+    ],
+    "related": [
+      "/guides/how-many-pole-motifs-per-block",
+      "/lamp-post-displays",
+      "/motifs",
+      "/motifs/custom-crest-pole-motifs",
+      "/safety/utility-pole-permission"
+    ]
+  }
+]

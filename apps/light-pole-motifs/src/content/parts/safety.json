@@ -1,0 +1,533 @@
+[
+  {
+    "path": "/safety",
+    "kind": "hub",
+    "navLabel": "Safety and compliance",
+    "title": "Light Pole Motif Safety and Compliance",
+    "metaDescription": "Light pole motif safety in Ontario: the five questions a pole owner or risk manager will ask about wind, certification, permission, power and mounting.",
+    "eyebrow": "Risk, paperwork and approvals",
+    "h1": "Safety questions, answered",
+    "h1Accent": "with documents, not promises.",
+    "intro": "Before light pole motifs go up, a pole owner or risk manager will ask five questions. Each one has a document that answers it, and this section shows where each document comes from.",
+    "answer": "Pole owners and risk managers want to know five things: will the motif stay up in wind, is it certified for Canada, who approved it on that pole, how is it powered, and how is it attached. The answers are windage data, the Canadian certification mark, written pole owner approval, an electrical plan and bracket details.",
+    "summary": "The five questions pole owners and risk managers ask, and the document that answers each one.",
+    "photo": "street-lamp-dusk",
+    "facts": [
+      { "label": "Will it stay up in a wind storm?", "value": "Manufacturer's windage data on the spec sheet, plus a P.Eng. letter when the pole owner asks" },
+      { "label": "Is it certified for use in Canada?", "value": "A CSA, cUL/cULus or cETL mark on the motif and on its spec sheet" },
+      { "label": "Who approved it on this pole?", "value": "The pole owner's written approval of the attachment application" },
+      { "label": "How is it powered?", "value": "Electrical rating on the spec sheet, a licensed electrical contractor, and ESA notification where required" },
+      { "label": "How is it attached?", "value": "Mounting bracket detail for the pole type, and the installation notes" }
+    ],
+    "sections": [
+      {
+        "heading": "Five questions, five documents",
+        "body": [
+          "Council reports, insurers and utility engineers rarely ask whether a motif looks good. They ask whether it is safe on that pole, on that street, in that wind. Those questions have plain answers on paper, and the table on this page pairs each one with the document that settles it. The pages below take them one at a time."
+        ]
+      },
+      {
+        "heading": "What the spec package covers",
+        "body": [
+          "Most of the answers sit in the spec package that comes with every motif we supply: a scaled drawing, dimensions and weight, projected (wind) area, the manufacturer's rated wind data, mounting bracket detail for the pole type, the electrical rating in volts, watts and amps, the Canadian certification mark, and installation notes. The rest, such as the pole owner's approval, is gathered before anything goes up."
+        ]
+      },
+      {
+        "heading": "Insurance and the paper trail",
+        "body": [
+          "Risk managers often ask for one more document: proof of insurance. We carry commercial general liability insurance and can provide a certificate naming the municipality as an additional insured on request. File it with the approval, the spec sheets and any engineer's letter. A sixth page covers install day, mid-season checks and storage, where the same records follow each motif."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "What paperwork should a light pole motif supplier provide?",
+        "a": "At minimum, a spec package for each design: scaled drawing, dimensions and weight, projected area, rated wind data, bracket detail for your pole type, electrical rating, the Canadian certification mark and installation notes. Ask for a certificate of insurance as well, and confirm who will prepare the pole owner application."
+      },
+      {
+        "q": "Do pole motifs need an engineer's sign-off?",
+        "a": "Not always. There is no CSA standard that rates holiday motifs for wind, so pole owners compare the windage data with their own loading criteria. If the owner asks for an engineering review, we arrange a letter or calculation from a licensed professional engineer (P.Eng.)."
+      }
+    ],
+    "related": ["/motifs", "/streetscape-decor", "/guides/pole-motif-sizes-and-mounting-heights", "/contact"]
+  },
+  {
+    "path": "/safety/wind-load-ratings",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "Wind-load ratings",
+    "title": "Wind-Load Ratings for Pole-Mount Motifs",
+    "metaDescription": "Wind-load ratings for pole-mount motifs explained: projected area, weight and rated wind speed, how pole owners check them, and when a P.Eng. letter is needed.",
+    "eyebrow": "Wind and pole loading",
+    "h1": "Wind-load ratings",
+    "h1Accent": "on paper before poles.",
+    "intro": "Every pole-mount motif adds weight and wind area to a pole. This page explains the windage data that shows that load on paper, how pole owners check it, and when an engineer gets involved.",
+    "answer": "Every motif we supply comes with the manufacturer's windage data: projected area, weight and rated wind speed. There is no CSA standard that rates holiday motifs for wind, so pole owners check these figures against their own loading criteria. When a pole owner asks, we arrange a letter or calculation from a licensed professional engineer (P.Eng.).",
+    "summary": "Projected area, weight and rated wind speed: what pole owners check, and when a P.Eng. letter helps.",
+    "photo": "boulevard-median",
+    "sections": [
+      {
+        "heading": "What windage data includes",
+        "body": [
+          "Windage data is the short set of numbers that describes how a motif behaves in wind. **Projected area** is the size of the motif's silhouette as the wind sees it, usually given for the front face and sometimes for the side. **Weight** covers the motif with its bracket and hardware. **Rated wind speed** is the manufacturer's stated design wind for the motif and its mounting.",
+          "All three figures are on each motif's spec sheet, next to the scaled drawing, dimensions, bracket detail and installation notes. We don't publish one wind figure for the whole catalogue, because the values change with size, shape and frame style. A small snowflake and a tall tree motif can load a pole very differently, even when they share the same frame stock."
+        ]
+      },
+      {
+        "heading": "How pole owners check the load",
+        "body": [
+          "A pole owner, whether a municipality or a utility, knows what each pole was designed to carry: the luminaire, its arm, and sometimes banners, signs or hanging baskets. Its engineering or asset staff compare the motif's projected area and weight against the capacity left in that design. Some owners call this effective projected area, or EPA, and use their own form for it.",
+          "Each owner sets its own loading criteria, so the same motif can be accepted on one street and questioned on another. Older poles, poles that already carry banners, and poles in open, exposed locations tend to get a closer look. That is why the windage data belongs in the attachment application from the start, not in a file that surfaces only after something goes wrong."
+        ]
+      },
+      {
+        "heading": "When a P.Eng. letter is needed",
+        "body": [
+          "Some approvals rest on the manufacturer's data alone. Others need more: a letter or calculation from a licensed professional engineer (P.Eng.) reviewing whether the pole and its attachments can carry the added load. When a pole owner asks for one, we arrange it. The engineer works from the spec sheet, the pole details and the actual mounting height.",
+          "A request is more likely for custom or oversized motifs, for poles that already carry banners or signs, for poles with unknown design data, and in exposed spots such as open country or a lakeshore. Asking the owner early, before the order is final, keeps an engineering review from landing in the middle of install season."
+        ]
+      },
+      {
+        "heading": "Why shape and mounting height change the load",
+        "body": [
+          "Two motifs with the same outline can load a pole differently. An open wireframe design lets wind pass through its gaps. A motif with solid panels, a backing board or a fabric fill behaves more like a sign and catches more of the wind. Wet snow and ice can also cling to a frame for days at a time, adding both weight and area.",
+          "Height matters as well. Wind is generally stronger higher above the ground, and a load mounted higher on a pole has more leverage at the base. A motif that sits off to one side can also twist the pole when gusts hit it off-centre. The pole owner's review should use the real mounting height, not a typical one."
+        ]
+      },
+      {
+        "heading": "What to ask a supplier",
+        "body": [
+          "Before you compare prices, compare paperwork. A supplier who cannot produce windage data for a motif is asking you, and the pole owner, to take its strength on trust. Ask these questions about every design on the order, including any custom piece, and get the answers in writing before you sign.",
+          "Keep the answers with the attachment application and the purchase order. If a council member or an insurer asks later how the decision was made, the record shows what was checked, by whom and when. That is a far stronger position than a supplier's verbal assurance."
+        ],
+        "bullets": [
+          "What is the projected area of the front and side faces?",
+          "What does the motif weigh with its bracket and hardware?",
+          "What rated wind speed does the manufacturer state, and what does it cover?",
+          "Is there a bracket detail for our pole type: round, square or fluted?",
+          "Can you arrange a P.Eng. letter if the pole owner asks for one?"
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is there a CSA wind rating for pole motifs?",
+        "a": "No. There is no CSA standard that rates holiday motifs for wind. The useful figures are the manufacturer's windage data: projected area, weight and rated wind speed. The pole owner compares them with its own loading criteria and can ask for a P.Eng. review if it wants one."
+      },
+      {
+        "q": "Do we need a P.Eng. letter for every pole?",
+        "a": "That is the pole owner's decision. Where the poles and motifs on a street match, an engineer may be able to review a typical or worst-case pole and cover the group in one letter or calculation. When the owner asks for a review, we arrange it."
+      },
+      {
+        "q": "Does a bigger motif always need engineering?",
+        "a": "Not always, but larger motifs, solid-panel designs and high mounting positions all add load, so they are more likely to prompt a review. Ask the pole owner what it requires before you settle on a size. Changing a design on paper costs far less than changing it after approval."
+      },
+      {
+        "q": "What if a pole owner turns down a motif on wind grounds?",
+        "a": "The usual options are a smaller design, an open frame instead of solid panels, a lower mounting position, or a different pole. We revise the spec sheet and resubmit. Because the data is on paper first, the change happens at the design stage, before any motifs are built."
+      }
+    ],
+    "related": ["/safety/mounting-hardware", "/safety/utility-pole-permission", "/guides/pole-motif-sizes-and-mounting-heights", "/motifs/custom-crest-pole-motifs"]
+  },
+  {
+    "path": "/safety/csa-cul-certification",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "CSA and cUL marks",
+    "title": "CSA and cUL Marks on LED Pole Motifs",
+    "metaDescription": "LED pole motifs used in Ontario need a Canadian certification mark: CSA, cUL/cULus or cETL. Why US-only UL isn't enough, and what to check on delivery.",
+    "eyebrow": "Canadian certification marks",
+    "h1": "The right certification mark",
+    "h1Accent": "for Canadian streets.",
+    "intro": "LED pole motifs are electrical products, and in Ontario they need a Canadian certification mark before they are plugged in on a public street. Here is how to read that mark and check it.",
+    "answer": "Every LED pole motif used in Ontario must carry a Canadian certification mark such as CSA, cUL or cULus, or cETL, from a certification body accredited by the Standards Council of Canada. A US-only UL mark is not enough. Every motif we supply carries a Canadian mark, and the mark appears on its spec sheet.",
+    "summary": "CSA, cUL/cULus and cETL marks, why a US-only UL mark falls short, and what to check when motifs arrive.",
+    "photo": "park-lamp-post",
+    "sections": [
+      {
+        "heading": "Why the mark matters in Ontario",
+        "body": [
+          "In Ontario, electrical products must carry a mark from a certification body accredited by the Standards Council of Canada. The requirement sits under the Ontario Electrical Safety Code, which the Electrical Safety Authority (ESA) administers. A pole motif is an electrical product, even though it reads as decor, so the same rule applies to it as to a light fixture.",
+          "The mark tells an inspector, an insurer and a pole owner that the product was tested to Canadian standards and that its production is subject to ongoing follow-up by the certification body. Without it, a motif can be flagged by an ESA inspector, refused by a pole owner, or questioned by an insurer after an incident."
+        ]
+      },
+      {
+        "heading": "The marks you will see",
+        "body": [
+          "On outdoor decorative lighting, you will usually see one of three marks. The **CSA** mark comes from CSA Group. The **cUL** or **cULus** mark comes from UL, with the small 'c' showing Canadian certification. The **cETL** mark comes from Intertek, again with a 'c' for Canada. Each of these bodies is accredited by the Standards Council of Canada.",
+          "Other accredited bodies exist, and their marks can be acceptable too. What matters is the Canadian indicator and the accreditation behind it, not whether the logo looks familiar. ESA publishes the certification marks it recognizes, so if a supplier shows you a mark you don't know, ask which body issued it and check it against that list."
+        ]
+      },
+      {
+        "heading": "Why US-only UL isn't enough",
+        "body": [
+          "UL is a respected name, which is why this gap catches buyers out. A UL mark without the Canadian indicator means the product was certified to US requirements for the US market. Canadian standards differ in places, and a US-only certification does not meet the Ontario requirement. The fix is not a letter from the supplier; it is a product certified for Canada.",
+          "Catalogues and online product pages often blur the difference. A page may mention UL when only the plug-in power supply carries a mark, or when the mark is US-only. Ask for a photo of the actual label on the motif, and check it against the spec sheet before you place the order, not after the motifs arrive."
+        ]
+      },
+      {
+        "heading": "How to read the label",
+        "body": [
+          "The certification label is usually a printed or moulded tag on the frame, the power cord or the controller housing. Look at the small letters beside the logo. A 'c' on the left means certified for Canada, and 'us' on the right means certified for the United States. A CSA mark on its own also indicates Canada. Both indicators together mean both markets.",
+          "The label should also show the manufacturer, the model number and the electrical rating in volts, watts or amps. For outdoor motifs, look for wording that says the product is suitable for wet or outdoor locations. Each separate piece that plugs in, such as a power supply or controller, should carry its own mark, and a mark on one piece does not cover the others."
+        ]
+      },
+      {
+        "heading": "What to check on delivery",
+        "body": [
+          "Certification is easy to check when motifs arrive and hard to fix once they are on the poles. Open a sample of each design before the install crew loads the truck. Compare the label with the spec sheet: same model number, same electrical rating, same Canadian mark. Photograph one label per design for your records.",
+          "Look for damage that could affect safety as well: cracked housings, cut or crushed cords, bent plug pins and missing strain reliefs. Set damaged units aside rather than repairing them on site. Keep the spec sheets and label photos with the pole owner's approval, so the whole record for the display sits in one file."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Certification check on delivery",
+      "items": [
+        "Canadian mark (CSA, cUL/cULus or cETL) on every motif",
+        "Model number matches the spec sheet",
+        "Electrical rating matches the spec sheet",
+        "Wet or outdoor location suitability shown",
+        "Power supplies and controllers carry their own marks",
+        "Cords, plugs and housings undamaged",
+        "One label photo per design saved to file"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Is a UL mark acceptable in Ontario?",
+        "a": "Only if it includes the Canadian indicator, as in cUL or cULus. A UL mark without the 'c' shows US certification only, which does not meet the Ontario requirement. Check the label on the product itself, not just the box or the online listing."
+      },
+      {
+        "q": "Where is the certification shown for your motifs?",
+        "a": "On each motif's spec sheet and on the product label. The spec sheet names the mark, the model number and the electrical rating, so your electrical contractor, pole owner or insurer can match the paperwork to the motif on the pole."
+      },
+      {
+        "q": "Does a custom crest motif need certification too?",
+        "a": "Yes. A custom design is still an electrical product, so it needs a Canadian certification mark like any other motif. Every motif we supply, standard or custom, carries a CSA, cUL/cULus or cETL mark, and the mark is listed on that motif's spec sheet."
+      },
+      {
+        "q": "Who checks certification in Ontario?",
+        "a": "The Electrical Safety Authority administers the Ontario Electrical Safety Code, which includes the certification requirement. In practice, your electrical contractor, the pole owner and your insurer may all look for the mark too, which is why it belongs on the spec sheet as well as the label."
+      }
+    ],
+    "related": ["/safety/electrical-connections", "/safety/installation-and-storage", "/guides/led-pole-motif-power-and-running-costs", "/motifs"]
+  },
+  {
+    "path": "/safety/utility-pole-permission",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "Utility pole permission",
+    "title": "Permission for Hydro Pole Decorations",
+    "metaDescription": "Hydro pole decorations need the pole owner's written approval. Who owns which pole, what goes in an attachment application, and why unapproved motifs come down.",
+    "eyebrow": "Pole owner approval",
+    "h1": "Permission in writing",
+    "h1Accent": "before a bracket goes on.",
+    "intro": "Hydro pole decorations, light pole motifs and lamp post displays have one thing in common: the pole belongs to someone, and that owner has to approve the attachment in writing first.",
+    "answer": "Nothing should go on a pole without the pole owner's written approval. The owner may be the municipality, the local electricity distribution company or Hydro One, and some poles are shared with telecom carriers. We prepare the attachment application, with pole list, photos, spec sheets, mounting details and wind data, and submit it with you or for you.",
+    "summary": "Who owns which pole, what an attachment application contains, and why unapproved decorations come down.",
+    "photo": "main-street-corner",
+    "sections": [
+      {
+        "heading": "Who owns which pole",
+        "body": [
+          "On most main streets, ownership is split. Decorative street light standards, the ornamental poles that carry streetlights, are usually owned by the municipality. Wooden or concrete distribution poles carrying power lines are usually owned by the local electricity distribution company, or by Hydro One where it is the distributor. A streetlight hung on a utility pole does not make that pole municipal.",
+          "Some poles are joint-use, shared by the power utility and one or more telecom carriers. The pole has one owner, but several parties have equipment on it and space set aside for them. Most poles carry a tag or number, but tags can be missing or out of date, so we confirm the owner pole by pole before an application goes in."
+        ]
+      },
+      {
+        "heading": "What goes into an attachment application",
+        "body": [
+          "Pole owners need enough detail to judge the load, the clearances and the risk to their own crews. A complete application answers those questions before the owner has to ask. We prepare it from the pole survey and the spec package, then submit it with the client or on the client's behalf, whichever the owner prefers.",
+          "Some owners have their own form or portal, and some ask for extra items, such as a traffic control plan or proof of crew training. Approval times and fees vary from owner to owner, so we don't promise either. Starting early is the most dependable way to keep the approval from holding up the install."
+        ],
+        "bullets": [
+          "A pole list with pole numbers, locations and the motif planned for each pole",
+          "Photos of each pole showing its condition and existing attachments",
+          "Spec sheets for every motif, including dimensions, weight and the Canadian certification mark",
+          "Mounting details showing the bracket, banding and mounting height",
+          "Windage data, plus a P.Eng. letter if the owner asks for one",
+          "Power details, if motifs will connect to a receptacle on the pole",
+          "Install and removal dates, and a certificate of insurance"
+        ]
+      },
+      {
+        "heading": "Joint-use poles",
+        "body": [
+          "A joint-use pole adds a layer. The owner manages who attaches what and where, and the space on the pole is divided between power and communications equipment. A motif has to stay clear of other parties' cables and hardware and must not block access for their crews. The owner may need to check with the other attachers before it signs off.",
+          "Joint-use poles can take more coordination, because more parties have a stake in the same stretch of pole. Where a block offers a choice between a decorative standard and a joint-use pole, the decorative standard is often the simpler path. The pole survey flags which is which before you commit to a layout or an order."
+        ]
+      },
+      {
+        "heading": "Unapproved attachments come down",
+        "body": [
+          "Utilities can and do remove attachments they haven't approved. Their crews need clear, predictable poles to work safely, especially during storm restoration, and an unknown bracket or cord is a hazard to them. Removal may happen with little notice, in the middle of the season, and the motif may not come back in the condition it went up.",
+          "An unapproved attachment is also a liability question. If it falls, damages the pole or injures someone, the first document anyone asks for is the approval. Without it, the organization that put the motif up has very little to point to. A written approval on file costs far less than that conversation with an insurer or a council."
+        ]
+      },
+      {
+        "heading": "Keep the approval current",
+        "body": [
+          "Approvals come with terms. Some cover one season, others run longer, and many tie the approval to the motifs, brackets and poles listed in the application. If you add poles, change a design or move motifs to a new street, check whether the owner needs an amended application. Keep a copy of the approval with the pole list each year.",
+          "Treat the approval as part of the display's permanent records, not a one-off. When a new coordinator, a new council or an insurer asks how the motifs got onto the poles, a dated approval, the application it answered and the spec sheets behind it tell the whole story in a few pages."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we put decorations on hydro poles without asking?",
+        "a": "No. Hydro pole decorations need the pole owner's written approval, whether that owner is the local distribution company, Hydro One or the municipality. Utilities can and do take down attachments they haven't approved, and the organization that installed them is left without paperwork to fall back on."
+      },
+      {
+        "q": "How do we find out who owns a pole?",
+        "a": "Start with the tag or number on the pole, then confirm with the municipality's streetlight records or the local utility. Ownership is usually split between decorative standards owned by the town and distribution poles owned by the utility. We confirm the owner pole by pole during the survey."
+      },
+      {
+        "q": "How long does utility approval take?",
+        "a": "It varies by owner and by time of year, so we don't quote a timeline. A complete application helps, because missing photos or data lead to back-and-forth. Apply well before you want to install, and treat approval as the first milestone in the schedule."
+      },
+      {
+        "q": "Do we need approval again every year?",
+        "a": "It depends on the terms. Some approvals cover a single season and others run longer. Read the approval for its term and for the poles and designs it covers. Any change to the pole list or the motif design may need an amended application."
+      }
+    ],
+    "related": ["/safety/wind-load-ratings", "/safety/mounting-hardware", "/lamp-post-displays", "/locations"]
+  },
+  {
+    "path": "/safety/electrical-connections",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "Electrical connections",
+    "title": "Electrical Connections for Pole Motifs",
+    "metaDescription": "Streetscape holiday lighting needs safe power: approved receptacles, GFCI protection, photocell or timer control, licensed electricians and ESA notification.",
+    "eyebrow": "Power, protection and control",
+    "h1": "Safe power at the pole",
+    "h1Accent": "connected by licensed electricians.",
+    "intro": "Streetscape holiday lighting is only as safe as its connections. Here is how LED pole motifs should be powered, protected and switched, and who should do the work.",
+    "answer": "LED pole motifs should plug into an approved pole-top or pole-side receptacle provided by the pole owner, on a circuit protected by a GFCI and switched by a photocell or timer. Connections are made by a licensed electrical contractor, with ESA notification filed where the Ontario Electrical Safety Code requires it. Never tap a streetlight circuit without the owner's approval.",
+    "summary": "Receptacles, GFCI, photocell and timer control, licensed electricians, and tidy cords with drip loops.",
+    "photo": "downtown-street-people",
+    "sections": [
+      {
+        "heading": "Start with the receptacle",
+        "body": [
+          "Some decorative street light standards have a receptacle near the top of the pole or on its side, installed by the owner for seasonal lighting. Where one exists and the owner approves its use, it is the right place to plug in. It was designed for outdoor use, sits on a known circuit, and keeps cords short and well off the sidewalk.",
+          "Where there is no receptacle, adding one is electrical work on someone else's asset. It needs the pole owner's approval, a licensed electrical contractor and, where the code requires it, an ESA notification. Plan it well ahead of the season, because design, permission and installation all come before any motif lights up. Extension cords strung from storefronts are not a substitute."
+        ]
+      },
+      {
+        "heading": "GFCI protection and weatherproofing",
+        "body": [
+          "A ground fault circuit interrupter, or GFCI, cuts power very quickly when current leaks to ground, for example through a person touching a faulty part. Outdoor holiday circuits should be GFCI protected. The protection can sit in the receptacle itself or upstream in the circuit, as the electrical contractor decides for that site.",
+          "Moisture is a common cause of nuisance tripping. Water in a plug, a connector lying in slush, or a cord with a nicked jacket can trip a GFCI on a wet night and leave a block dark. The answer is better connections, not removing the protection. Receptacle covers designed to stay weatherproof while a cord is plugged in help keep water out."
+        ]
+      },
+      {
+        "heading": "Photocell and timer control",
+        "body": [
+          "Motifs should switch themselves on and off. A photocell turns them on at dusk and off at dawn. A timer can turn them off at a set hour to save energy, or run a schedule for event nights. A common setup combines the two: on at dusk by photocell, then off late in the evening by timer.",
+          "Some pole receptacles are fed from the streetlight circuit and are only live when the streetlights are on. That can work well, but only where the owner has approved it. Each motif's spec sheet lists its electrical rating in volts, watts and amps, so the contractor can add up the load on every circuit and keep it within the circuit and receptacle ratings."
+        ]
+      },
+      {
+        "heading": "Never tap a streetlight circuit",
+        "body": [
+          "A streetlight circuit belongs to its owner and was designed for a known load. Splicing into it, or into a luminaire's wiring, adds load the owner did not plan for and may affect how the circuit is billed. It can also leave line crews unaware of equipment on a circuit they are about to work on. Without the owner's written approval, it is off-limits.",
+          "The same goes for any power source you don't control, such as a neighbouring building's outdoor outlet or a traffic signal cabinet. If the power plan for a display isn't written down and approved by whoever owns the supply, it is a fault, a billing dispute or a safety incident waiting to happen."
+        ]
+      },
+      {
+        "heading": "Cord management and drip loops",
+        "body": [
+          "Use cords rated for outdoor, wet-location use, sized for the load and no longer than needed. Run them up the pole and secure them with UV-resistant ties or straps so they can't flap or chafe. Keep every cord off the sidewalk and out of reach from the ground, so the route stays clear and accessible for everyone, in keeping with AODA.",
+          "Form a drip loop at each connection: let the cord dip below the plug or connector before it rises to meet it, so water runs to the low point and drips off instead of following the cord into the connection. Keep connectors well up the pole, away from snowbanks, plow spray and road salt. Your electrical contractor sets the exact details for each site."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we plug pole motifs into the streetlight?",
+        "a": "Only with the pole owner's written approval. Some receptacles are fed from the streetlight circuit for exactly this purpose, and those can be used once approved. Splicing into luminaire wiring or a streetlight circuit without approval is not acceptable, however convenient it looks."
+      },
+      {
+        "q": "Do we need a licensed electrician for pole motifs?",
+        "a": "Yes for the electrical work. Connections, new receptacles, circuits and controls are handled by a licensed electrical contractor, with ESA notification filed where the Ontario Electrical Safety Code requires it. The contractor uses each motif's spec sheet to check the load on every circuit."
+      },
+      {
+        "q": "Why do our motifs keep tripping the GFCI?",
+        "a": "Moisture is a common cause: water in a plug, a connection lying in slush, or a damaged cord. Small leaks add up and can trip a protected circuit. Check the drip loops, lift connections off the ground and replace damaged cords. Don't bypass the GFCI; it is there to protect people."
+      },
+      {
+        "q": "How are pole motifs switched on and off?",
+        "a": "By a photocell, a timer or both. A photocell turns motifs on at dusk and off at dawn, and a timer can end the display at a set hour. Your electrical contractor sets up the controls so nobody has to switch the street on by hand each night."
+      }
+    ],
+    "related": ["/safety/csa-cul-certification", "/guides/led-pole-motif-power-and-running-costs", "/safety/installation-and-storage", "/streetscape-decor"]
+  },
+  {
+    "path": "/safety/mounting-hardware",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "Mounting hardware",
+    "title": "Mounting Hardware for Pole Motifs",
+    "metaDescription": "Mounting hardware for street pole decorations: banding brackets for round, square and fluted poles, finish protection, stainless parts and safety cables.",
+    "eyebrow": "Brackets, bands and tethers",
+    "h1": "Hardware that fits",
+    "h1Accent": "the pole you actually have.",
+    "intro": "Street pole decorations are only as secure as the hardware holding them. The right bracket depends on the pole's shape, finish and material, and on what the pole owner allows.",
+    "answer": "Pole motifs should be mounted with banding brackets matched to the pole's shape, whether round, square or fluted, using stainless steel bands and hardware, protective pads to save the pole's finish, and a secondary safety cable. Fasteners are tightened to the bracket maker's torque and checked during the season. Mounting heights and clearances follow the pole owner's rules.",
+    "summary": "Banding brackets for round, square and fluted poles, finish protection, stainless hardware and safety tethers.",
+    "photo": "sidewalk-evergreens",
+    "sections": [
+      {
+        "heading": "Banding brackets, not drill holes",
+        "body": [
+          "Pole motifs usually attach with banding: stainless steel straps that wrap the pole and clamp a bracket in place, with no holes drilled. Banding spreads the load around the pole and comes off cleanly at the end of the season. Two bands, one high and one low, resist the twisting a gust puts on a motif that sits off to one side.",
+          "Drilling is a different matter. A hole can weaken a pole, break through its corrosion protection and go beyond what the owner approved. Don't drill a pole, or weld to one, without the owner's written consent. If a design seems to need a drilled fixing, that is a sign the bracket or the motif should change instead."
+        ]
+      },
+      {
+        "heading": "Round, square and fluted poles",
+        "body": [
+          "A **round pole** takes a curved saddle that matches its diameter. Many round poles taper, so the diameter at the mounting point differs from the base, and the bracket has to fit at the actual mounting height. A **square pole** needs a bracket shaped to its flat faces, or corner pieces that stop the band from cutting into the edges.",
+          "**Fluted poles**, the decorative kind with vertical ridges, need the most care. A plain band touches only the tops of the ridges and can slip or crush them. A fitted saddle or padded liner that bears evenly across the flutes holds better and protects the surface. Each spec package includes a mounting bracket detail for the pole type it was quoted for."
+        ]
+      },
+      {
+        "heading": "Protect the finish, prevent corrosion",
+        "body": [
+          "Decorative poles are often powder-coated or painted, and many are aluminum. Bare metal against the finish will scratch it, and a scratch on a coated steel pole lets rust in. Rubber or neoprene pads between the band and the pole protect the surface and add grip. Check the pads when motifs come down and replace any that have hardened or split.",
+          "Hardware should be stainless steel: bands, bolts, nuts and washers. Road salt and freeze-thaw cycles corrode plain steel quickly. Stainless touching bare aluminum in salty meltwater can also cause galvanic corrosion, so the pads do a second job as a barrier between the two metals. Mixed hardware from a hardware-store bin has no place on a public pole."
+        ]
+      },
+      {
+        "heading": "Safety cables and torque checks",
+        "body": [
+          "Every motif should have a secondary safety cable or tether: a separate stainless cable that ties the motif to the pole independently of the bracket. If a band loosens or a bracket fails, the tether holds the motif against the pole instead of letting it fall to the sidewalk or the road. It is a small part that changes the worst case.",
+          "Fasteners are tightened to the torque the bracket maker specifies, which appears in the installation notes. Temperature swings and wind vibration can loosen hardware over a season, so torque is checked again at a mid-season visit and after severe wind or ice storms. Loose hardware found early is a quick fix; found late, it can mean a motif on the ground."
+        ]
+      },
+      {
+        "heading": "Mounting heights and clearances",
+        "body": [
+          "How high a motif sits, and how far it stays from everything else on the pole, is the pole owner's call. Check the pole owner's rule for the minimum height above the sidewalk and above the roadway, the distance from the luminaire, and the space to keep clear of power lines, signs and other attachments. Rules vary by owner, so we never assume one set fits all.",
+          "Sightlines matter too. A motif should not hide a traffic signal, a stop sign or a street name, and it should not shade the streetlight it shares a pole with. On the road side, allow for tall vehicles and snow-clearing equipment. Keep sidewalks and sightlines clear for everyone, including people using mobility aids, in keeping with AODA."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Mounting hardware check",
+      "items": [
+        "Bracket detail matches the pole type: round, square or fluted",
+        "Stainless bands, bolts, nuts and washers",
+        "Pads between the bands and the pole finish",
+        "Secondary safety cable fitted on every motif",
+        "Fasteners torqued to the installation notes",
+        "Mounting height and clearances per the pole owner's rule",
+        "No drilling or welding without the owner's written consent"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Will brackets damage our decorative poles?",
+        "a": "They shouldn't when they are fitted properly. Banding brackets clamp around the pole without drilling, and rubber or neoprene pads sit between the hardware and the finish. Matching the bracket to the pole shape matters too, because a poorly fitted band can scratch paint or crush the ridges on a fluted pole."
+      },
+      {
+        "q": "Can brackets stay on the poles all year?",
+        "a": "Sometimes. It depends on the pole owner's approval and on how the brackets look without motifs on them. Leaving them up saves labour each season, but they still need checks for corrosion and tightness. Ask the owner before you plan on it."
+      },
+      {
+        "q": "What mounting height should we use for pole motifs?",
+        "a": "Start with the pole owner's rule, which sets the minimum clearance above the sidewalk and roadway and the spacing from the luminaire and other equipment. Within those limits, the motif size and pole height decide what looks right. Our sizing guide covers the visual side."
+      },
+      {
+        "q": "Why do pole motifs need a safety cable?",
+        "a": "Because hardware can loosen. Temperature swings, vibration and wind work on brackets all season. A secondary stainless cable tied to the pole holds the motif if the primary bracket fails, so a loose motif stays on the pole instead of dropping to the street below."
+      }
+    ],
+    "related": ["/safety/wind-load-ratings", "/guides/pole-motif-sizes-and-mounting-heights", "/safety/installation-and-storage", "/lamp-post-displays"]
+  },
+  {
+    "path": "/safety/installation-and-storage",
+    "kind": "article",
+    "hub": "/safety",
+    "navLabel": "Installation and storage",
+    "title": "Installing and Storing Pole Motifs",
+    "metaDescription": "How holiday street decorations are installed and stored safely: traffic control, lift work, testing, mid-season checks, removal and labelled indoor storage.",
+    "eyebrow": "Install, service and storage",
+    "h1": "Up safely, down carefully",
+    "h1Accent": "stored ready for next year.",
+    "intro": "Holiday street decorations spend one season on the poles and the rest of the year in storage. Both halves of that cycle carry risk, and both can be planned.",
+    "answer": "A safe install starts with approvals in hand, motifs labelled by pole number, and traffic control under Ontario Traffic Manual Book 7. Crews work from lifts within the rules for overhead power lines, test every motif before leaving and check them mid-season. After removal, motifs go into labelled, dry indoor storage and are inspected, tested and repaired before reinstalling.",
+    "summary": "Install day, traffic control, lift work, testing, mid-season checks, removal and labelled indoor storage.",
+    "photo": "crew-downtown-tree",
+    "sections": [
+      {
+        "heading": "Before install day",
+        "body": [
+          "The install is the last step, not the first. Before a crew rolls out, the pole owner's written approval should be in hand, the electrical work done or booked, and each motif labelled with the pole number it belongs to. The labels match the pole list in the approval, so every motif goes where the owner agreed it would.",
+          "Check the forecast as well. High wind, freezing rain and heavy snow make lift work unsafe and are reason enough to move the date. Ground-mounted pieces, such as staked displays at the base of a pole, need Ontario One Call locates before anything goes into the ground. Pole motifs on their own don't, because nothing is dug."
+        ]
+      },
+      {
+        "heading": "Install day: traffic, lifts and testing",
+        "body": [
+          "Most pole work happens from a bucket truck or boom lift parked in a live lane or on the sidewalk. That means temporary traffic control set up under Ontario Traffic Manual Book 7: signs, cones and, where needed, traffic control persons, laid out for the road type and speed. Pedestrian routes stay open or are detoured along a clear, accessible path.",
+          "Lift operators are trained on the machine they use, wear fall protection in the basket, and plan each set-up to stay outside the minimum working distances Ontario sets for overhead power lines. After each block goes up, the crew powers the motifs, confirms the GFCI and controls work, checks the safety cables and photographs each pole for the record."
+        ]
+      },
+      {
+        "heading": "Mid-season checks",
+        "body": [
+          "Weather works on displays all season. A mid-season check looks for dark motifs, loose bands, slipped safety cables, cords pulled out of their ties, and damage from plows or vehicles. Crews recheck torque, swap failed units for spares and clear anything that has drifted into the sidewalk or a driver's sightline.",
+          "A severe wind or ice storm justifies an extra look, even if nothing has been reported. Drive the route at night, when outages show up clearly, and keep a simple log by pole number. That log becomes the repair list at the end of the season, so nothing found in January is forgotten by November."
+        ]
+      },
+      {
+        "heading": "Removal",
+        "body": [
+          "Removal mirrors the install: the same traffic control, the same lift precautions and the same care with power. Circuits are switched off and confirmed off before anything is unplugged. Each motif comes down with its bracket hardware, the two are tagged together, and everything is checked against the pole list so nothing is left on a pole or lost in transit.",
+          "Note damage as each motif comes down, while the cause is still obvious: a cracked frame, a crushed cord, a dark section of LEDs. If the approval allows brackets to stay up year-round, inspect them before leaving them. Otherwise take them down too, and report any marks on the pole finish to the owner."
+        ]
+      },
+      {
+        "heading": "Labelled indoor storage and repair",
+        "body": [
+          "Motifs belong indoors, in a dry space, off the floor and stacked so frames aren't crushed. Damp storage corrodes frames and connectors, and rodents chew cords. Each motif keeps its pole-number label, so next season's install follows the same map, and the spec sheets stay with the stock. We also offer indoor, dry off-season storage on that basis.",
+          "Before a motif goes back up, it is inspected, tested under power and repaired. Repairs follow the manufacturer's instructions and parts, because field changes to wiring can affect the certification. A motif that fails inspection stays off the street until it is fixed or replaced, and the pole list is updated so the gap is planned, not discovered on install day."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Season checklist",
+      "items": [
+        "Pole owner's written approval on file",
+        "Motifs labelled by pole number to match the pole list",
+        "Traffic control set up under Ontario Traffic Manual Book 7",
+        "Lift set-ups planned around overhead power lines",
+        "Every motif powered and tested before the crew leaves",
+        "Mid-season check, plus a look after severe weather",
+        "Damage noted at removal, by pole number",
+        "Inspected, tested and repaired before reinstall"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Do you close the street to install pole motifs?",
+        "a": "It depends on the street. Pole work is often done with a lane or sidewalk closure and temporary traffic control under Ontario Traffic Manual Book 7. The plan depends on the road, the traffic and the pole positions, and the municipality may also require its own road occupancy permit."
+      },
+      {
+        "q": "How should we store pole motifs over the summer?",
+        "a": "Indoors, dry and off the floor, stacked so frames can't be crushed. Keep each motif's pole-number label and spec sheet with it. If you don't have the room, we offer indoor, dry off-season storage, with every motif labelled by pole number and checked before it goes back up."
+      },
+      {
+        "q": "What happens if a motif is damaged at removal?",
+        "a": "It is tagged, set aside and logged by pole number. Over the off-season it is inspected, repaired with the manufacturer's parts and tested under power. If it can't be repaired, the pole list is updated so a replacement can be ordered in time for the next install."
+      },
+      {
+        "q": "Do pole motifs need checking during the season?",
+        "a": "Yes. Wind, ice, plows and vehicles all take a toll. A mid-season check covers dark motifs, loose bands, safety cables, cords and sightlines, and an extra look after severe weather catches problems early. Keep a log by pole number so repairs are planned for the off-season."
+      }
+    ],
+    "related": ["/safety/mounting-hardware", "/safety/electrical-connections", "/safety/utility-pole-permission", "/guides/how-many-pole-motifs-per-block", "/contact"]
+  }
+]

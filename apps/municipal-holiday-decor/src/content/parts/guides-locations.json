@@ -1,0 +1,893 @@
+[
+  {
+    "path": "/guides",
+    "kind": "hub",
+    "navLabel": "Planning guides",
+    "title": "Holiday Decor Planning Guides",
+    "metaDescription": "Plain-language guides to municipal holiday decor in Ontario: writing an RFP, getting pole attachment permits and building a budget your council can follow.",
+    "eyebrow": "Guides for staff and BIAs",
+    "h1": "Planning guides",
+    "h1Accent": "for the people who sign off.",
+    "intro": "Three working guides for public works staff, purchasing officers and downtown coordinators who need to buy, permit and pay for municipal holiday decor without surprises.",
+    "answer": "These guides cover the three jobs that come before any installation: writing a clear request for proposals, getting written approval from every pole owner, and building a budget that shows council the full cost over several seasons. Each one is written for the staff who have to justify the decision, not just make it.",
+    "summary": "Guides to RFPs, pole attachment permits and budgets for municipal holiday decor.",
+    "photo": "town-square-trees",
+    "sections": [
+      {
+        "heading": "Who these guides are for",
+        "body": [
+          "Most holiday decor decisions in a town are made by people with other full-time jobs. A roads manager looks after the poles, a clerk or buyer handles the purchase, and a BIA coordinator speaks for the merchants. Each guide is written so those people can find their part quickly and pass the rest to the right desk.",
+          "The guides stick to process and paperwork. Where a rule or a number belongs to someone else, such as a pole owner's loading criteria or your own purchasing bylaw, we say so and suggest you ask them directly rather than rely on a general answer."
+        ]
+      },
+      {
+        "heading": "Where to start",
+        "body": [
+          "Start with the budget guide if council has not yet agreed to a program. Move to the permit guide once you know which streets you want to decorate, because pole ownership shapes every step after that. Use the RFP checklist when you are ready to go to market, even if you only plan to request quotes."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do we need a formal RFP for holiday decorations?",
+        "a": "That depends on your purchasing policy and the value of the work. Many towns use a request for quotes for smaller purchases and a full request for proposals for multi-year programs. The checklist in our RFP guide works for either, so your documents ask bidders for the same things."
+      },
+      {
+        "q": "Can a BIA use these guides too?",
+        "a": "Yes. A BIA or downtown association goes through the same steps: pole owner approval, electrical work, insurance and storage. The difference is usually who signs the application and who pays. The permit and budget guides point out where a BIA and the municipality need to agree before work starts."
+      }
+    ],
+    "related": ["/turnkey-program", "/services", "/faq", "/contact"]
+  },
+  {
+    "path": "/guides/municipal-holiday-decor-rfp-checklist",
+    "kind": "guide",
+    "hub": "/guides",
+    "navLabel": "RFP checklist",
+    "title": "Holiday Decor RFP Checklist",
+    "metaDescription": "A municipal holiday decor RFP checklist for Ontario: scope, certification marks, wind data, pole owner approvals, electrical, insurance, storage and scoring.",
+    "eyebrow": "Guide for purchasing staff",
+    "h1": "Write the RFP",
+    "h1Accent": "you can defend later.",
+    "intro": "A municipal holiday decor RFP sets the terms for every season that follows. This checklist covers what to ask for, so bids can be compared fairly and the paperwork is in hand before anything goes on a pole.",
+    "answer": "A strong RFP or RFQ for municipal holiday decor defines the scope, requires a Canadian certification mark on every product, asks for windage data and a P.Eng. letter when a pole owner requests one, assigns pole owner approvals and electrical work, requires an insurance certificate, covers storage, prices each year, and publishes how bids will be scored.",
+    "summary": "What to put in an RFP or RFQ for holiday decor so bids compare cleanly and the paperwork is complete.",
+    "photo": "office-tower-sidewalk",
+    "sections": [
+      {
+        "heading": "Define the scope in plain terms",
+        "body": [
+          "Bidders can only price what you describe. List the streets or areas, the approximate number of poles, and the kinds of display you want: pole-mounted motifs, lamp post displays, tree wraps, banners or a focal tree. If you are unsure of pole counts, say so and ask bidders to include a pole survey as a separately priced item.",
+          "Then say which parts of the work you want. A turnkey scope covers design, permits, electrical, installation, mid-season service, removal and off-season storage. A supply-only scope covers the products and their documents, with your staff or another contractor doing the rest. Mixing the two without saying so is a common reason bids cannot be compared."
+        ]
+      },
+      {
+        "heading": "Require the documents up front",
+        "body": [
+          "Ask for a spec package for every product offered: a scaled drawing, dimensions and weight, projected (wind) area, the manufacturer's rated wind data, mounting bracket details for your pole types, the electrical rating in volts, watts and amps, the Canadian certification mark, and installation notes.",
+          "Be specific about certification. In Ontario, electrical products must carry a mark from a certification body accredited by the Standards Council of Canada, such as CSA, cUL or cULus, or cETL. A US-only listing is not enough for use in Canada. Ask to see the mark on each spec sheet.",
+          "On wind, there is no CSA standard that rates holiday motifs. What you can require is the manufacturer's windage data for each product, plus a commitment to provide a letter or calculation from a licensed professional engineer (P.Eng.) whenever a pole owner asks for one."
+        ]
+      },
+      {
+        "heading": "Assign approvals and electrical work",
+        "body": [
+          "Nothing should go on a pole without the pole owner's written approval. Your document should say who prepares and submits the attachment application and require that approvals are in hand before installation starts. Owners can include the municipality, the local distribution company, Hydro One and telecom carriers on joint-use poles, so name the ones you already know.",
+          "Electrical responsibility needs the same clarity. Require that connections are made by licensed electrical contractors, with ESA notification filed where the Ontario Electrical Safety Code requires it. Ask how circuits will be protected and controlled, and state that no streetlight circuit may be tapped without the owner's approval."
+        ]
+      },
+      {
+        "heading": "Cover insurance and site conditions",
+        "body": [
+          "Ask for a certificate of commercial general liability insurance naming the municipality as an additional insured, with the limit your risk manager sets. Ask for whatever safety documents your own policies require, including a traffic control plan based on Ontario Traffic Manual Book 7 for any work that affects lanes or sidewalks.",
+          "List the site rules that matter to you: sidewalks and sightlines kept clear with AODA in mind, safe working distances near overhead power lines, Ontario One Call locates for anything staked into the ground, and the hours when crews may work on a busy street."
+        ]
+      },
+      {
+        "heading": "Storage, multi-year terms and scoring",
+        "body": [
+          "If storage is in scope, ask where products will be kept, whether storage is indoor and dry, and how each motif is labelled, inspected, tested and repaired before it goes back up.",
+          "Multi-year terms save staff from going to market every summer. A base term with optional renewal years, each priced separately, lets council see the full cost and keep the right to stop. Ask bidders to break out installation, removal, storage and repairs so each year can be compared line by line.",
+          "Publish your evaluation criteria and their weighting before bids open. Price matters, but so do complete documents, a credible plan for pole owner approvals, and references from similar public work. Scoring the paperwork, not just the price, is what protects staff if the decision is questioned later."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "RFP checklist",
+      "items": [
+        "Streets, approximate pole counts and display types listed",
+        "Turnkey or supply-only scope stated clearly",
+        "Spec package required for every product",
+        "Canadian certification mark shown on each spec sheet",
+        "Windage data supplied, P.Eng. letter when a pole owner asks",
+        "Written pole owner approval before installation",
+        "Licensed electrical contractor, ESA notification where required",
+        "Insurance certificate, storage terms, yearly pricing and published scoring"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "Should we issue an RFP or an RFQ for holiday decor?",
+        "a": "Follow whatever your purchasing policy requires for the value and length of the contract. An RFQ suits a simple purchase where price decides. An RFP suits a multi-year turnkey program where documents, approach and service all matter. The same checklist works for both."
+      },
+      {
+        "q": "Should we require engineering for every pole?",
+        "a": "You can, but it may add cost the pole owner never asked for. Owners check attachments against their own loading criteria, and their requirements vary. A practical clause asks for the manufacturer's windage data on every product and a P.Eng. letter or calculation whenever a pole owner requests one."
+      },
+      {
+        "q": "Who should own the motifs, the town or the contractor?",
+        "a": "Either can work. If the town owns them, it keeps the asset and can change contractors later. If the contractor owns them, the cost may be spread across a service agreement. Whichever you choose, state it in the RFP and say what happens to stored products if the contract ends."
+      },
+      {
+        "q": "How do we compare bids with different designs?",
+        "a": "Ask every bidder to price the same pole list and to supply spec packages in the same format. Then compare like for like: rated wind data, electrical rating, certification mark, bracket fit for your poles and the full yearly cost, not just the purchase price."
+      }
+    ],
+    "related": ["/guides/utility-pole-attachment-permits-ontario", "/guides/holiday-decor-budget-for-small-towns", "/turnkey-program", "/services/wind-load-engineering", "/who-we-serve/municipalities"]
+  },
+  {
+    "path": "/guides/utility-pole-attachment-permits-ontario",
+    "kind": "guide",
+    "hub": "/guides",
+    "navLabel": "Pole attachment permits",
+    "title": "Pole Attachment Permits in Ontario",
+    "metaDescription": "How utility pole attachment permits for holiday decor work in Ontario: finding each pole owner, what an application holds and why unapproved items come down.",
+    "eyebrow": "Guide to pole owner approval",
+    "h1": "Ask the pole owner",
+    "h1Accent": "before anything goes up.",
+    "intro": "Before hydro pole decorations or lamp post displays go up, the pole owner has to agree in writing. This guide explains how utility pole attachment permits generally work in Ontario and how to plan around them.",
+    "answer": "In Ontario, each pole owner decides what can be attached to its poles and sets its own approval process. Owners can include the municipality, the local distribution company, Hydro One and telecom carriers on joint-use poles. You identify the owner of each pole, apply with pole lists, photos, spec sheets, mounting details and wind data, then wait for written approval.",
+    "summary": "How decorative attachment approval works in Ontario, who owns the poles and how to plan ahead.",
+    "photo": "boom-lift-install",
+    "sections": [
+      {
+        "heading": "Find out who owns each pole",
+        "body": [
+          "A single block can have more than one owner. Decorative street light standards along a downtown are most often owned by the municipality. Wood or concrete distribution poles usually belong to the local distribution company, or to Hydro One where it is the distributor. Some poles are joint-use, shared with telecom carriers, and more than one party may have a say.",
+          "Do not assume ownership from what a pole looks like or what already hangs on it. Many poles carry an owner tag, but tags fade and records change. The reliable approach is to build a pole list and confirm the owner of each pole before an application goes in. That list becomes the backbone of every document that follows."
+        ]
+      },
+      {
+        "heading": "What an application usually contains",
+        "body": [
+          "Each owner sets its own forms and requirements, so the first step is to ask what they need. Most requests still draw on the same core material, and having it ready before you call makes the conversation shorter and more useful:"
+        ],
+        "bullets": [
+          "A pole list with locations, pole numbers where they exist, and the owner of each",
+          "Photos of each pole type, showing anything already attached",
+          "Spec sheets for each product, showing the Canadian certification mark",
+          "Mounting bracket details for each pole type",
+          "Manufacturer's windage data: projected area, weight and rated wind speed",
+          "Electrical details, including where the power will come from"
+        ]
+      },
+      {
+        "heading": "Engineering letters and wind data",
+        "body": [
+          "There is no CSA standard that rates holiday motifs for wind. Instead, the manufacturer's windage data comes with every motif, and the pole owner checks the attachment against its own loading criteria. That is why projected area and weight matter as much as the design itself.",
+          "Some owners also ask for a letter or calculation from a licensed professional engineer (P.Eng.) confirming the attachment suits the pole. We arrange one whenever an owner asks. Treat the request as routine rather than a sign of trouble; it gives the owner something in writing to rely on."
+        ]
+      },
+      {
+        "heading": "Why utilities remove unapproved attachments",
+        "body": [
+          "Utilities can and do take down attachments they did not approve. A pole carries conductors, equipment, streetlights and sometimes telecom cables, and its owner is responsible for the load on it and for what line workers will meet when they climb it or reach it with a bucket truck.",
+          "An unapproved motif is a load the owner has not checked, hardware it has not seen and perhaps a power connection it does not know about. If it falls, causes a fault or gets in the way of storm repairs, the question of who approved it comes up fast. Written approval protects the town as much as the utility."
+        ]
+      },
+      {
+        "heading": "Power is part of the approval",
+        "body": [
+          "Permission to attach a motif is not always permission to power it. Where an owner provides an approved pole-top or pole-side receptacle, the application should say so. Where it does not, the plan must show another source. No one should tap a streetlight circuit without the owner's approval.",
+          "Connections are made by licensed electrical contractors, with ESA notification filed where the Ontario Electrical Safety Code requires it. Circuits are protected with GFCI and switched by photocell or timer. Putting those details in the application answers the owner's questions before they are asked."
+        ]
+      },
+      {
+        "heading": "Plan ahead and keep the paper trail",
+        "body": [
+          "Each owner reviews on its own schedule, and questions or site visits can add steps. Start the conversation well before the season, apply for the full program rather than street by street, and leave room for changes. If a pole is refused, the layout should still work without it.",
+          "Keep every approval on file with the pole list it covers. Approvals can carry conditions, such as mounting height or bracket type, and those conditions belong on the crew's install sheet. When the program grows to new poles, check with the owner whether the existing approval covers them."
+        ]
+      }
+    ],
+    "checklist": {
+      "title": "Before you apply",
+      "items": [
+        "Pole list built and every owner confirmed",
+        "Owner's current requirements requested",
+        "Spec sheets with Canadian certification marks gathered",
+        "Bracket details matched to each pole type",
+        "Windage data ready, P.Eng. letter arranged if asked",
+        "Power source and licensed electrical contractor identified"
+      ]
+    },
+    "faqs": [
+      {
+        "q": "How long does pole owner approval take?",
+        "a": "It varies by owner and by the size of the request, and each owner sets its own schedule. We do not quote approval times on an owner's behalf. The practical answer is to apply early, send a complete package the first time and respond quickly to questions."
+      },
+      {
+        "q": "Does the town need approval for its own street light standards?",
+        "a": "If the municipality owns the standards, approval is an internal decision, but it still deserves paperwork. Roads or public works staff should sign off on the pole list, brackets and power plan, so the decision is on file if a standard is damaged or replaced later."
+      },
+      {
+        "q": "Can a BIA apply directly to the utility?",
+        "a": "Whether an owner deals with a BIA directly or expects the municipality to be involved is the owner's call, so ask first. We prepare the attachment application and submit it with the client or on their behalf, so the BIA and the town work from the same documents."
+      },
+      {
+        "q": "What happens if a pole is refused?",
+        "a": "The design changes around it. A refused pole might be skipped, swapped for a nearby municipal standard, or decorated another way, such as a tree wrap. A good layout leaves room for refusals so one answer does not unravel the whole street."
+      }
+    ],
+    "related": ["/services/utility-pole-permits", "/services/wind-load-engineering", "/services/electrical-hookups", "/guides/municipal-holiday-decor-rfp-checklist", "/who-we-serve/bias-and-downtown-associations"]
+  },
+  {
+    "path": "/guides/holiday-decor-budget-for-small-towns",
+    "kind": "guide",
+    "hub": "/guides",
+    "navLabel": "Small-town budgets",
+    "title": "Small-Town Holiday Decor Budgets",
+    "metaDescription": "Build a holiday decor budget for a small Ontario town: every cost line from purchase to storage, phasing, multi-year terms and partners, without surprises.",
+    "eyebrow": "Guide to budget planning",
+    "h1": "A budget council can follow",
+    "h1Accent": "season after season.",
+    "intro": "A holiday decor budget for a small town has more lines than the purchase price. This guide lists them all, so downtown Christmas decorations do not arrive with surprise costs in year two.",
+    "answer": "Build the budget around the full life of the program, not the purchase. List every cost line: products, permits, engineering letters, electrical work, installation, removal, storage, repairs and energy. Then decide whether to buy everything at once or in phases, whether a multi-year agreement suits you, and which partners, such as a BIA, can share costs.",
+    "summary": "Every cost line in a holiday decor program, and how small towns phase and share them.",
+    "photo": "park-trees-golden",
+    "sections": [
+      {
+        "heading": "List every cost line",
+        "body": [
+          "The purchase price is the line everyone remembers, and usually the one that causes the least trouble. Surprises come from the lines nobody priced. Before a number goes to council, make sure each of these has a figure, or a clear note saying who covers it:"
+        ],
+        "bullets": [
+          "Products: motifs, lamp post displays, wraps, brackets and spares",
+          "Permits, and any charges set by pole owners",
+          "Engineering letters when a pole owner asks for one",
+          "Electrical work: receptacles, connections, GFCI protection and controls",
+          "Installation, including traffic control and lift equipment",
+          "Mid-season service calls",
+          "Removal and transport",
+          "Off-season storage, inspection, testing and repairs",
+          "Energy for the nights the displays are lit"
+        ]
+      },
+      {
+        "heading": "Separate start-up from yearly costs",
+        "body": [
+          "Some lines happen once and some repeat every year. Products, the first pole survey and most of the first approvals are start-up costs. Installation, removal, storage, repairs and energy come back every season. Splitting the two is the most useful thing a budget can do, because it shows council what the program costs to start and what it costs to keep.",
+          "Repairs deserve their own line. Even well-made products take wear from wind, road salt and handling. A modest yearly repair allowance, set after the first season shows what is typical, is easier to defend than an emergency request in December."
+        ]
+      },
+      {
+        "heading": "Work out energy yourself",
+        "body": [
+          "Energy is the easiest line to estimate, because every motif's spec sheet lists its electrical rating. Multiply the rated watts by the hours lit each night and the number of nights, then divide by 1,000 to get kilowatt-hours. Multiply that by your electricity rate.",
+          "Here is a hypothetical example. Say a motif is rated at 60 watts and runs 8 hours a night for 50 nights. That is 24 kilowatt-hours per motif per season, and forty such motifs would use 960 kilowatt-hours. Use the real ratings from your spec sheets and your own rate. A timer that switches displays off late at night cuts the hours, and the cost, directly."
+        ]
+      },
+      {
+        "heading": "Buy once, then phase",
+        "body": [
+          "Few small towns decorate every street in one year, and few need to. A phased plan buys a consistent set of designs for the core blocks first, then adds blocks, side streets or a park in later years. The look stays consistent because the designs, brackets and colour temperature were chosen once.",
+          "Phasing also spreads the paperwork. The first year carries the most, and later phases add poles under an existing approval or a smaller new one, depending on what each pole owner requires. Ask for the first pole survey to cover the whole long-term area, so later phases do not start from scratch."
+        ]
+      },
+      {
+        "heading": "Multi-year agreements and partners",
+        "body": [
+          "Installation, removal and storage repeat every year. A multi-year service agreement prices them for each year of the term, so the cost is known before each budget cycle starts. Keep it honest: price each year separately, state what happens if council ends the program early, and say who owns the products.",
+          "If your downtown has a BIA, it may want to fund displays on its blocks while the municipality covers parks or gateways. Agree in writing who pays for what and who signs the pole owner applications. Grants and sponsorships can help in some years, but programs change, so treat them as a bonus rather than the plan."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you give us a ballpark price per pole?",
+        "a": "We quote from a pole list rather than a rule of thumb. Cost depends on the designs, the pole types and brackets, what each pole owner requires, where power comes from and how much of the program we handle. A pole survey gives a figure council can rely on."
+      },
+      {
+        "q": "Should we buy all the decorations in the first year?",
+        "a": "Only if the budget allows it comfortably. Buying the full set at once can simplify design and approvals, but phasing over several seasons spreads the cost and lets you see how the first blocks perform. Either way, choose the designs once so later phases match."
+      },
+      {
+        "q": "Who pays for the electricity?",
+        "a": "That depends on where the power comes from. If displays draw from a municipal receptacle or account, the municipality usually pays. If a BIA arranges its own supply, the BIA may pay. Settle it in writing before the season, along with who pays for repairs."
+      },
+      {
+        "q": "How do we explain ongoing costs to council?",
+        "a": "Show two numbers: the cost to start and the cost per season after that. Break the seasonal cost into installation, removal, storage, repairs and energy. Attach the supporting documents, such as the pole list and spec packages, so council can see the plan behind the figures."
+      }
+    ],
+    "related": ["/guides/municipal-holiday-decor-rfp-checklist", "/services/storage-and-maintenance", "/who-we-serve/bias-and-downtown-associations", "/turnkey-program", "/holiday-displays"]
+  },
+  {
+    "path": "/locations/woodstock",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Woodstock",
+    "title": "Woodstock Holiday Street Decor",
+    "metaDescription": "Woodstock holiday street decorations from one accountable contractor: light pole motifs, City and Hydro One approvals, install, service calls and storage.",
+    "eyebrow": "Woodstock, Oxford County",
+    "h1": "Woodstock holiday street decorations",
+    "h1Accent": "planned pole by pole.",
+    "intro": "Woodstock holiday street decorations, run as one program: we survey the poles, secure the approvals, install the light pole motifs, answer service calls and store everything until next year.",
+    "answer": "We plan and run municipal holiday decor in Woodstock as a turnkey program. Decorative street light standards are usually owned by the City and distribution poles usually by Hydro One, and we confirm the owner of every pole. We prepare the approvals, arrange licensed electrical work, install, service, remove and store the displays.",
+    "summary": "Turnkey holiday street decorations for Woodstock, from City and Hydro One approvals to storage.",
+    "photo": "downtown-street-warm",
+    "facts": [
+      { "label": "County", "value": "Oxford County" },
+      { "label": "Pole owners", "value": "The City (decorative street light standards) and Hydro One (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Survey, design, approvals, electrical, install, service calls, removal, storage" },
+      { "label": "Documents", "value": "Pole list, spec packages, wind data, approvals, insurance certificate" },
+      { "label": "Season", "value": "Install and removal dates set with City staff each year" }
+    ],
+    "city": { "name": "Woodstock", "region": "Oxford County", "poleOwners": "The City (decorative street light standards) and Hydro One (distribution poles)", "mainStreet": "Dundas Street" },
+    "sections": [
+      {
+        "heading": "Who owns the poles in Woodstock",
+        "body": [
+          "Pole ownership in Woodstock is usually split two ways. The City owns most decorative street light standards, and Hydro One owns most distribution poles, some of them shared with telecom carriers. One stretch of street can include both, so we confirm the owner of each pole before any design is final.",
+          "Hydro One sets its own requirements for attachments to its poles. We ask for the current requirements at the start, build the application around them and keep the approval on file with the pole list it covers. Nothing goes on a Hydro One pole, or a City standard, without written approval."
+        ]
+      },
+      {
+        "heading": "Light pole motifs on Dundas Street",
+        "body": [
+          "Dundas Street is where most people will see the program, so it deserves the most planning. Choose one or two designs and repeat them at a steady rhythm rather than mixing many shapes. Match the colour temperature to any lighting already on the street, so the motifs look planned rather than added.",
+          "Mount motifs clear of sidewalks, store signs and delivery trucks, and keep sightlines open at crossings and corners. Use bracket details that suit each pole type on the street. If the street mixes City standards and utility poles, the design should still read as one continuous line."
+        ]
+      },
+      {
+        "heading": "One contractor from survey to storage",
+        "body": [
+          "A turnkey program means City staff deal with one contact all season. We survey the poles, prepare the design and the attachment applications, and arrange a P.Eng. letter if Hydro One or the City asks for one. Licensed electrical contractors make the connections, with ESA notification filed where the Ontario Electrical Safety Code requires it.",
+          "Our office in Thamesford is also in Oxford County, which keeps mid-season service calls practical. After the season we remove the displays, label each motif by pole number and store them indoors. Each one is inspected, tested and repaired before it goes back up."
+        ]
+      },
+      {
+        "heading": "Roads, partners and paperwork",
+        "body": [
+          "Oxford County is a two-tier county, so a street can be a County road or a City street, and that affects who approves lane closures during installation. We plan traffic control based on Ontario Traffic Manual Book 7 and check with the right road authority for each stretch we work on.",
+          "If your downtown has a BIA, it will want a say in the design and may share the cost. We can present options to the BIA and City staff together, so both see the same drawings, spec packages and budget. Decide early who signs the applications and who owns the products."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you install decorations on Hydro One poles in Woodstock?",
+        "a": "Only with Hydro One's written approval. We prepare the application with the pole list, photos, spec sheets, mounting details and wind data, and submit it with the City or on its behalf. If Hydro One asks for an engineering letter, we arrange one from a licensed P.Eng."
+      },
+      {
+        "q": "Do you handle service calls during the season?",
+        "a": "Yes. Mid-season service calls are part of the turnkey program. If a motif is out, damaged or loose, City staff call one contact and we send a crew. Repairs are logged against the pole number, so the record follows the motif into storage."
+      },
+      {
+        "q": "Can we start with part of Dundas Street?",
+        "a": "Yes. Starting with the core blocks is a sensible way to phase a program. We survey the full area first, so later phases use the same designs and brackets and the pole list already covers the poles you plan to add."
+      }
+    ],
+    "related": ["/turnkey-program", "/services/utility-pole-permits", "/locations/ingersoll", "/locations/tillsonburg"]
+  },
+  {
+    "path": "/locations/ingersoll",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Ingersoll",
+    "title": "Municipal Holiday Decor, Ingersoll",
+    "metaDescription": "Municipal holiday decor in Ingersoll, planned to grow over time: lamp post displays and motifs, Town and ERTH Power approvals, install, removal and storage.",
+    "eyebrow": "Ingersoll, Oxford County",
+    "h1": "A program for Ingersoll",
+    "h1Accent": "that grows each season.",
+    "intro": "Municipal holiday decor in Ingersoll does not need to arrive all at once. We help the Town build a program that starts on Thames Street and grows, with every approval, connection and stored motif documented.",
+    "answer": "We deliver municipal holiday decor in Ingersoll as a turnkey program that can start small and grow. Decorative street light standards are usually owned by the Town and distribution poles usually by ERTH Power, confirmed pole by pole. We handle approvals, licensed electrical work, installation, service calls, removal and indoor storage.",
+    "summary": "A phased holiday decor program for Ingersoll, from Thames Street lamp post displays to storage.",
+    "photo": "town-park-lamp",
+    "facts": [
+      { "label": "County", "value": "Oxford County" },
+      { "label": "Pole owners", "value": "The Town (decorative street light standards) and ERTH Power (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Phased turnkey program, from pole survey to off-season storage" },
+      { "label": "Documents", "value": "Pole list, spec packages, approvals, electrical records, insurance certificate" },
+      { "label": "Season", "value": "Set with Town staff each year: installed before the holidays, removed after" }
+    ],
+    "city": { "name": "Ingersoll", "region": "Oxford County", "poleOwners": "The Town (decorative street light standards) and ERTH Power (distribution poles)", "mainStreet": "Thames Street" },
+    "sections": [
+      {
+        "heading": "Pole ownership in Ingersoll",
+        "body": [
+          "In Ingersoll, the Town usually owns the decorative street light standards and ERTH Power usually owns the distribution poles. Some poles may also carry telecom lines under joint use. Because ownership can change from one pole to the next, we confirm each owner before the design is final and before any application goes in.",
+          "That pole-by-pole check is what makes the rest of the paperwork reliable. Each application lists the poles it covers, with photos, spec sheets, mounting details and the manufacturer's windage data. If ERTH Power or the Town asks for an engineering letter, we arrange one from a licensed P.Eng."
+        ]
+      },
+      {
+        "heading": "Lamp post displays on Thames Street",
+        "body": [
+          "A compact main street rewards restraint. Lamp post displays such as garland, wraps or a single motif per standard can carry Thames Street on their own, with larger pieces saved for a gateway or a corner where people gather. Fewer, well-placed pieces often look more finished than many small ones.",
+          "Keep displays above head height and clear of storefront signs, and leave sightlines open at crossings. Where a lamp post already has a banner arm, decide whether the display shares the pole or the banners come down for the season. Those details go on the pole list, so the crew installs the same way every year."
+        ]
+      },
+      {
+        "heading": "Building the program over several seasons",
+        "body": [
+          "A phased program suits a town that wants a consistent look without one large purchase. In the first year we survey the full area the Town might decorate, choose the designs and brackets, and install the core blocks. Later seasons add poles from the same pole list, so new pieces match the first ones.",
+          "The service stays the same as the program grows. One contact handles applications, licensed electrical work, installation, mid-season service calls, removal and storage. Each motif is labelled by pole number, inspected, tested and repaired before it goes back up, so the Town always knows what it owns and where it is."
+        ]
+      },
+      {
+        "heading": "Working with the downtown",
+        "body": [
+          "If your downtown has a BIA, it can be a natural partner for Thames Street while the Town looks after parks and entrances. Agree early who pays for which poles, who owns the products and who signs the applications. We prepare one set of drawings and documents that both groups review together, so nobody approves a different version."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can Ingersoll start with just a few blocks?",
+        "a": "Yes. A first season can cover a few blocks of Thames Street and grow from there. We still survey the wider area so later phases fit, and every pole still needs written approval from its owner before anything goes up."
+      },
+      {
+        "q": "Do lamp post displays need the same approvals as motifs?",
+        "a": "Yes. Anything attached to a pole needs the pole owner's written approval, whether it is a motif, garland or a wrap. Lighter displays may raise fewer questions, but the application still lists each pole, the product, the mounting method and the power source."
+      },
+      {
+        "q": "Who stores the decorations between seasons?",
+        "a": "We do, as part of the turnkey program. Everything goes into indoor, dry storage, labelled by pole number. Before the next season, each motif is inspected, tested and repaired, so problems are found in the shop rather than on the street."
+      }
+    ],
+    "related": ["/turnkey-program", "/holiday-displays", "/guides/holiday-decor-budget-for-small-towns", "/locations/woodstock"]
+  },
+  {
+    "path": "/locations/tillsonburg",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Tillsonburg",
+    "title": "Tillsonburg Holiday Street Decor",
+    "metaDescription": "Tillsonburg holiday street decorations and streetscape decor as a turnkey program: pole inventory, Town and Tillsonburg Hydro approvals, install and storage.",
+    "eyebrow": "Tillsonburg, Oxford County",
+    "h1": "Tillsonburg holiday street decorations",
+    "h1Accent": "starting from what exists.",
+    "intro": "Most towns already have something on their poles: older decorations, banner arms, a few receptacles. Tillsonburg holiday street decorations work best when the program starts by taking stock of all of it.",
+    "answer": "We run Tillsonburg holiday street decorations as a turnkey program that begins with a pole inventory. The Town usually owns decorative street light standards and Tillsonburg Hydro usually owns distribution poles, confirmed pole by pole. From there we handle design, approvals, licensed electrical work, installation, service calls, removal and storage.",
+    "summary": "Holiday street decorations for Tillsonburg, starting with an inventory of what is already on the poles.",
+    "photo": "planter-display",
+    "facts": [
+      { "label": "County", "value": "Oxford County" },
+      { "label": "Pole owners", "value": "The Town (decorative street light standards) and Tillsonburg Hydro (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Pole inventory, design, approvals, electrical, install, removal, storage" },
+      { "label": "Documents", "value": "Pole survey, pole list, spec packages, approvals, insurance certificate" },
+      { "label": "Season", "value": "Dates agreed with the Town before each install" }
+    ],
+    "city": { "name": "Tillsonburg", "region": "Oxford County", "poleOwners": "The Town (decorative street light standards) and Tillsonburg Hydro (distribution poles)", "mainStreet": "Broadway" },
+    "sections": [
+      {
+        "heading": "Start with a pole inventory",
+        "body": [
+          "Before choosing new designs, we walk the street and record every pole: its type, its owner, what is already attached, whether it has a receptacle, and its condition. Older decorations, banner arms and leftover hardware all show up in that survey, and it often answers cost and approval questions before anyone asks them.",
+          "The inventory also shows what might be reused. Some existing brackets may suit new pieces, and some older decorations may be worth refurbishing. Any lit piece that stays needs a Canadian certification mark, and anything without one should be retired. Mixing old and new works when the colour temperature and scale match."
+        ]
+      },
+      {
+        "heading": "Who owns the poles in Tillsonburg",
+        "body": [
+          "Ownership in Tillsonburg is usually divided between the Town, for decorative street light standards, and Tillsonburg Hydro, for distribution poles. Some poles may be joint-use with telecom carriers. We confirm the owner of every pole in the inventory and note it on the pole list that goes with each application.",
+          "Do not assume an older decoration was approved just because it has been up for years. If there is no written approval on file, treat the pole as new and apply. Each owner sets its own process, so we ask for current requirements first and prepare the application to match."
+        ]
+      },
+      {
+        "heading": "Streetscape decor on Broadway",
+        "body": [
+          "Broadway is the street most visitors see, so it sets the tone for the whole program. Treat it as one piece of streetscape decor rather than a row of separate ornaments: a steady rhythm of pole motifs, lamp post displays at corners, and lit planters or tree wraps where the sidewalk has room.",
+          "Keep sightlines clear at intersections and crossings, and keep sidewalks free for people using mobility devices, with AODA in mind. If any display is staked into the ground, Ontario One Call locates come first. Those rules shape the layout as much as the designs do."
+        ]
+      },
+      {
+        "heading": "The program after the survey",
+        "body": [
+          "Once the inventory is done, the turnkey program runs the same way each year. We handle applications, licensed electrical connections with ESA notification where required, installation, mid-season service calls and removal. If your downtown has a BIA, we can bring it into the design review so the Town and the merchants agree on one plan.",
+          "Everything returns to indoor, dry storage at the end of the season, labelled by pole number. Each motif is inspected, tested and repaired before it goes back up, and the inventory is updated so the Town keeps a current record of what it owns."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we reuse Tillsonburg's existing decorations?",
+        "a": "Sometimes. We check each piece for condition, fit and a Canadian certification mark. Sound pieces with a valid mark can often be refurbished and mixed with new ones. Pieces without a Canadian mark, or with damaged wiring, should be retired rather than powered."
+      },
+      {
+        "q": "Do older attachments need new approval?",
+        "a": "If there is no written approval on file, plan on applying. A new program is a good time to bring every pole under a current approval with an up-to-date pole list. Each owner decides its own requirements, so we ask Tillsonburg Hydro and the Town what they need."
+      },
+      {
+        "q": "Is the pole inventory a separate service?",
+        "a": "It can be quoted on its own or as the first step of a turnkey program. Either way, the survey, pole list and photos are useful to the Town even if plans change, because they record what is on each pole today."
+      }
+    ],
+    "related": ["/services/pole-survey-and-design", "/services/storage-and-maintenance", "/locations/woodstock", "/locations/st-thomas"]
+  },
+  {
+    "path": "/locations/st-thomas",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "St. Thomas",
+    "title": "St. Thomas Holiday Street Decor",
+    "metaDescription": "St. Thomas holiday street decorations and municipal Christmas decorations, planned block by block on Talbot Street with City and Entegrus approvals and storage.",
+    "eyebrow": "St. Thomas, Elgin County",
+    "h1": "St. Thomas holiday street decorations",
+    "h1Accent": "planned block by block.",
+    "intro": "St. Thomas holiday street decorations work best when the program is planned along the street, not one pole at a time. We map Talbot Street in blocks and run every season from that map.",
+    "answer": "We deliver municipal Christmas decorations in St. Thomas as a turnkey program organized by block. The City usually owns decorative street light standards and Entegrus usually owns distribution poles, confirmed pole by pole. We prepare approvals, arrange licensed electrical work, install, answer service calls, then remove and store everything.",
+    "summary": "Block-by-block holiday street decorations for St. Thomas, with City and Entegrus approvals.",
+    "photo": "downtown-boulevard-blue",
+    "facts": [
+      { "label": "County", "value": "Elgin County" },
+      { "label": "Pole owners", "value": "The City (decorative street light standards) and Entegrus (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Block-by-block plan, approvals, electrical, install, service, removal, storage" },
+      { "label": "Documents", "value": "Block map, pole list, spec packages, approvals, insurance certificate" },
+      { "label": "Season", "value": "Install and removal dates agreed with the City" }
+    ],
+    "city": { "name": "St. Thomas", "region": "Elgin County", "poleOwners": "The City (decorative street light standards) and Entegrus (distribution poles)", "mainStreet": "Talbot Street" },
+    "sections": [
+      {
+        "heading": "Pole ownership in St. Thomas",
+        "body": [
+          "Ownership in St. Thomas is usually split. The City owns most decorative street light standards, and Entegrus, the local distribution company, owns most distribution poles. Telecom carriers may share some poles. We confirm the owner of each pole and record it on the pole list for that block.",
+          "Organizing approvals by block keeps the paperwork readable. Each application covers a defined stretch, with its poles, photos, spec sheets, mounting details and windage data. If Entegrus or the City asks for an engineering letter, we arrange one from a licensed P.Eng., and the approval is filed with the block it covers."
+        ]
+      },
+      {
+        "heading": "Talbot Street, one block at a time",
+        "body": [
+          "On any main street, the hard decisions are where the display starts, where it ends and how it handles changes in between. Mark clear start and end points, such as an intersection or a gateway, so the program feels deliberate. Repeat one design at a steady spacing through the core, then thin it out toward the edges.",
+          "Where pole types change, from decorative standards to wood distribution poles for instance, keep the motif the same and change only the bracket. People notice a break in rhythm before they notice a different pole. Keep sidewalks and sightlines clear at every corner, with AODA in mind."
+        ]
+      },
+      {
+        "heading": "How the turnkey program runs",
+        "body": [
+          "City staff deal with one contact from survey to storage. We prepare the design and the applications, and licensed electrical contractors make the connections, with ESA notification filed where the Ontario Electrical Safety Code requires it. Circuits are GFCI-protected and switched by photocell or timer, and no streetlight circuit is tapped without the owner's approval.",
+          "Installation follows a traffic control plan based on Ontario Traffic Manual Book 7, block by block. Mid-season service calls go to the same contact. After the season, each motif is removed, labelled by pole number and stored indoors, then inspected, tested and repaired before it returns."
+        ]
+      },
+      {
+        "heading": "Partners and phasing",
+        "body": [
+          "If your downtown has a BIA or business association, the block map gives everyone a shared reference. Partners can see which blocks are funded this year and which come next. Agree in writing who pays for which blocks, who owns the products and who signs the applications.",
+          "Phasing by block also makes a multi-year plan easier to present to council. Each phase has its own pole list, approvals and cost, and the design stays consistent because it was set in the first year. Council can approve the first phase on its own and see the later phases as planned options."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can St. Thomas decorate Talbot Street in stages?",
+        "a": "Yes. A block-by-block plan is built for it. We survey the full length you might decorate, set the designs and brackets, and start with the blocks you choose. Later phases use the same pole list and designs, so new blocks match the earlier ones."
+      },
+      {
+        "q": "Who deals with Entegrus about the poles?",
+        "a": "We prepare the attachment application and submit it with the City or on its behalf, whichever the City prefers. Entegrus sets its own process and requirements, so we confirm them at the start rather than assume anything from past projects."
+      },
+      {
+        "q": "What happens if a motif fails mid-season?",
+        "a": "City staff call one contact and we send a crew. The problem is logged against the pole number, and if it cannot be fixed on site, the motif is repaired in the shop during the off-season. The record stays with the motif from year to year."
+      }
+    ],
+    "related": ["/turnkey-program", "/services/installation-and-removal", "/who-we-serve/bias-and-downtown-associations", "/locations/tillsonburg"]
+  },
+  {
+    "path": "/locations/stratford",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Stratford",
+    "title": "Municipal Holiday Decor, Stratford",
+    "metaDescription": "Municipal holiday decor in Stratford that suits the street: streetscape decor for Ontario Street, City and Festival Hydro approvals, install and storage.",
+    "eyebrow": "Stratford, Perth County",
+    "h1": "Holiday decor for Stratford",
+    "h1Accent": "that suits the street.",
+    "intro": "Municipal holiday decor in Stratford should look like it belongs on the street, not like it was added to it. We plan displays around the existing streetscape and handle the work from approvals to storage.",
+    "answer": "We provide municipal holiday decor in Stratford as a turnkey program focused on design fit. The City usually owns decorative street light standards and Festival Hydro usually owns distribution poles, confirmed pole by pole. We prepare drawings for review, secure approvals, arrange licensed electrical work, install, service, remove and store the displays.",
+    "summary": "Holiday decor for Stratford designed around the street, with drawings for review and full service.",
+    "photo": "downtown-snow",
+    "facts": [
+      { "label": "County", "value": "Perth County" },
+      { "label": "Pole owners", "value": "The City (decorative street light standards) and Festival Hydro (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Design review, approvals, electrical, install, service calls, removal, storage" },
+      { "label": "Documents", "value": "Design drawings, pole list, spec packages, approvals, insurance certificate" },
+      { "label": "Season", "value": "Timed with the City; dates confirmed each year" }
+    ],
+    "city": { "name": "Stratford", "region": "Perth County", "poleOwners": "The City (decorative street light standards) and Festival Hydro (distribution poles)", "mainStreet": "Ontario Street" },
+    "sections": [
+      {
+        "heading": "Who owns the poles in Stratford",
+        "body": [
+          "In Stratford, decorative street light standards are usually owned by the City, and distribution poles are usually owned by Festival Hydro. Joint-use poles may also carry telecom lines. We check the owner of every pole the design touches, because a drawing council likes still needs the pole owner's written approval before anything goes up.",
+          "Applications include the pole list, photos, spec sheets with each product's Canadian certification mark, mounting details and the manufacturer's windage data. If an owner asks for an engineering letter, we arrange one from a licensed P.Eng. Approvals are filed with the drawings, so the design and the permission stay together."
+        ]
+      },
+      {
+        "heading": "Streetscape decor for Ontario Street",
+        "body": [
+          "A main street with strong character needs streetscape decor that works with it. Choose designs and colours that suit the existing lamp standards, signs and building fronts, and favour warm white over saturated colour unless there is a reason not to. One design repeated well usually reads better than several competing ones.",
+          "Scale matters as much as style. Displays should be in proportion to the poles that carry them and leave storefronts, signs and sightlines clear. We prepare drawings that show the displays on the actual poles, so staff and council can judge the look before anything is ordered."
+        ]
+      },
+      {
+        "heading": "Protecting the poles themselves",
+        "body": [
+          "If your street has decorative lamp standards with painted or detailed finishes, the bracket matters. Use mounts with protective liners where the pole owner allows them, and avoid drilling unless the owner approves it. We note bracket type and position on the pole list, so each piece is mounted the same way every year.",
+          "Removal deserves the same care. Crews take displays down on a planned schedule, look over each pole for marks or loose hardware, and report anything to City staff. Every motif is labelled by pole number, stored indoors, then inspected, tested and repaired before it goes back up."
+        ]
+      },
+      {
+        "heading": "Working with downtown partners",
+        "body": [
+          "If your downtown has a BIA, it will likely want a voice in the design. We can present drawings to the BIA and City staff together, gather comments once and revise from there. Agree early who funds which pieces, who owns them and who signs the applications, so roles are clear before the first install."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can we see the design before council approves it?",
+        "a": "Yes. We prepare drawings showing the displays on Stratford's actual poles, along with a spec package for each product. Staff can share them with council and downtown partners, and revisions are made before anything is ordered."
+      },
+      {
+        "q": "Will brackets mark our decorative poles?",
+        "a": "Brackets are chosen to suit each pole type and the owner's conditions, with protective liners where they are allowed. Crews look over each pole at installation and removal and report any marks or loose hardware to City staff, so issues are caught early."
+      },
+      {
+        "q": "Do you work with Festival Hydro directly?",
+        "a": "We prepare the attachment application and submit it with the City or on its behalf. Festival Hydro sets its own process and requirements for its poles, so we confirm what it needs at the start of each program."
+      }
+    ],
+    "related": ["/holiday-displays", "/services/pole-survey-and-design", "/who-we-serve/bias-and-downtown-associations", "/locations/woodstock"]
+  },
+  {
+    "path": "/locations/strathroy",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Strathroy",
+    "title": "Strathroy Holiday Street Decor",
+    "metaDescription": "Strathroy holiday street decorations and lamp post displays for Front Street: Entegrus and municipal approvals, council-ready documents, install and storage.",
+    "eyebrow": "Strathroy-Caradoc, Middlesex County",
+    "h1": "Strathroy holiday street decorations",
+    "h1Accent": "ready for the council report.",
+    "intro": "Strathroy holiday street decorations usually begin with a staff report. We prepare the documents that report needs, then run the program from approvals to storage so the decision holds up.",
+    "answer": "We deliver Strathroy holiday street decorations as a turnkey program with council-ready paperwork. The Municipality of Strathroy-Caradoc usually owns decorative street light standards and Entegrus usually owns distribution poles, confirmed pole by pole. We handle approvals, licensed electrical work, installation, service calls, removal and storage.",
+    "summary": "Holiday street decorations for Strathroy, with the documents a staff report to council needs.",
+    "photo": "park-walk-families",
+    "facts": [
+      { "label": "County", "value": "Middlesex County (Municipality of Strathroy-Caradoc)" },
+      { "label": "Pole owners", "value": "The Municipality (decorative street light standards) and Entegrus (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Council documents, approvals, electrical, install, service, removal, storage" },
+      { "label": "Documents", "value": "Pole list, spec packages, wind data, approvals, insurance certificate, cost by season" },
+      { "label": "Season", "value": "Dates set with municipal staff each year" }
+    ],
+    "city": { "name": "Strathroy", "region": "Middlesex County", "poleOwners": "The Municipality of Strathroy-Caradoc (decorative street light standards) and Entegrus (distribution poles)", "mainStreet": "Front Street" },
+    "sections": [
+      {
+        "heading": "Who owns the poles in Strathroy",
+        "body": [
+          "Strathroy is part of the Municipality of Strathroy-Caradoc, which usually owns the decorative street light standards. Entegrus, the local distribution company, usually owns the distribution poles, and some poles may be joint-use with telecom carriers. We confirm the owner of every pole before the design is final.",
+          "Each owner sets its own approval process. We prepare the attachment application with the pole list, photos, spec sheets, mounting details and windage data, and submit it with the Municipality or on its behalf. When an owner asks for an engineering letter, we arrange one from a licensed P.Eng."
+        ]
+      },
+      {
+        "heading": "What the council report needs",
+        "body": [
+          "Staff taking holiday decor to council need more than a picture and a price. A sound report shows which poles are involved, which products and certification marks, what approvals are needed, who makes the electrical connections, what insurance is in place and where everything goes in the off-season. We assemble these as part of the program:"
+        ],
+        "bullets": [
+          "Pole list with confirmed owners",
+          "Spec package for each product",
+          "Approval plan, including any P.Eng. letter",
+          "Electrical plan: licensed contractors, ESA notification where required",
+          "Insurance certificate naming the Municipality as an additional insured",
+          "Cost to start and cost per season"
+        ]
+      },
+      {
+        "heading": "Lamp post displays on Front Street",
+        "body": [
+          "Front Street can carry pole motifs, lamp post displays or a mix. Lamp post displays such as garland, wraps and toppers suit decorative standards well, while motifs carry more visual weight at corners and gateways. Choose one family of designs so the street reads as a whole.",
+          "Open-country wind is a fair concern in Middlesex County. Ask for each product's windage data and let the pole owner check it against its own loading criteria. Keep displays clear of storefront signs, keep sidewalks and sightlines open, and mount everything with brackets matched to each pole type."
+        ]
+      },
+      {
+        "heading": "Partners and the wider municipality",
+        "body": [
+          "If your downtown has a BIA, it can join the design review and possibly share the cost. If the program later reaches other communities in Strathroy-Caradoc, the same designs, documents and storage labels carry over, with a separate pole list for each area. Each motif is stored indoors, labelled by pole number, and inspected, tested and repaired before it goes back up."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can you help us write the council report?",
+        "a": "We supply the documents a staff report usually needs: the pole list, spec packages, approval plan, electrical plan, insurance certificate and a cost breakdown by season. Staff write the report and make the recommendation, and we answer technical questions council may ask."
+      },
+      {
+        "q": "Is wind a concern for decorations in Strathroy?",
+        "a": "Wind deserves attention anywhere with open country nearby. Every product comes with the manufacturer's windage data, and pole owners check attachments against their own criteria. If an owner asks, we arrange a letter or calculation from a licensed professional engineer."
+      },
+      {
+        "q": "Who handles problems during the season?",
+        "a": "One contact. Municipal staff call us, we send a crew and the repair is logged against the pole number. Anything that needs shop work is fixed in the off-season, when each motif is inspected and tested in storage."
+      }
+    ],
+    "related": ["/who-we-serve/municipalities", "/services/wind-load-engineering", "/guides/holiday-decor-budget-for-small-towns", "/locations/sarnia"]
+  },
+  {
+    "path": "/locations/sarnia",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Sarnia",
+    "title": "Municipal Holiday Decor in Sarnia",
+    "metaDescription": "Municipal holiday decor in Sarnia: light pole motifs for the streets you choose, City and Bluewater Power approvals, wind data, install, service and storage.",
+    "eyebrow": "Sarnia, Lambton County",
+    "h1": "Sarnia holiday decor",
+    "h1Accent": "starting where it counts.",
+    "intro": "Sarnia has more than one street that could carry a holiday program. Municipal holiday decor in Sarnia starts with choosing where displays will do the most good, then documenting every pole.",
+    "answer": "We run municipal holiday decor in Sarnia as a turnkey program that starts with where to decorate. The City usually owns decorative street light standards and Bluewater Power usually owns distribution poles, confirmed pole by pole. We prepare approvals and wind data, arrange licensed electrical work, install, service, remove and store the displays.",
+    "summary": "Holiday decor for Sarnia, from choosing streets to Bluewater Power approvals and storage.",
+    "photo": "crew-blue-wrap",
+    "facts": [
+      { "label": "County", "value": "Lambton County" },
+      { "label": "Pole owners", "value": "The City (decorative street light standards) and Bluewater Power (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "Area selection, design, approvals, electrical, install, service, removal, storage" },
+      { "label": "Documents", "value": "Pole list by area, spec packages, wind data, approvals, insurance certificate" },
+      { "label": "Season", "value": "Confirmed with City staff before each install" }
+    ],
+    "city": { "name": "Sarnia", "region": "Lambton County", "poleOwners": "The City (decorative street light standards) and Bluewater Power (distribution poles)" },
+    "sections": [
+      {
+        "heading": "Choosing where to start",
+        "body": [
+          "A city with several commercial areas has a choice a small town does not: where to put the first displays. Look for streets with decorative standards already in place, good visibility and a clear start and end point. A short stretch done well makes a stronger case for the next phase than a thin spread across the city.",
+          "We survey the candidate areas and record each pole's type, owner, condition and access to power. Staff can then compare options on paper, with a pole list and a layout for each, before any design is chosen. The survey then becomes the working pole list for whichever area goes first."
+        ]
+      },
+      {
+        "heading": "Who owns the poles in Sarnia",
+        "body": [
+          "Pole ownership in Sarnia is usually split between the City, for decorative street light standards, and Bluewater Power, for distribution poles. Some poles may be joint-use with telecom carriers. We confirm the owner of every pole in the chosen area and list it on the application.",
+          "Bluewater Power and the City each set their own process. Applications include the pole list, photos, spec sheets with Canadian certification marks, mounting details and the manufacturer's windage data. Nothing goes on a pole until its owner approves it in writing."
+        ]
+      },
+      {
+        "heading": "Light pole motifs near the lake",
+        "body": [
+          "Sarnia sits where Lake Huron meets the St. Clair River, and streets near open water can see stronger wind and lake-effect snow. Light pole motifs for exposed locations deserve a careful look at their windage data: projected area, weight and the manufacturer's rated wind speed.",
+          "Pole owners check attachments against their own loading criteria, and when an owner asks, we arrange a letter or calculation from a licensed P.Eng. Brackets are matched to each pole type, and crews check hardware during mid-season service calls, which matters most on exposed streets."
+        ]
+      },
+      {
+        "heading": "The turnkey program in Sarnia",
+        "body": [
+          "City staff deal with one contact all season. Licensed electrical contractors make the connections, with ESA notification filed where the Ontario Electrical Safety Code requires it, and circuits are GFCI-protected and switched by photocell or timer. Installs follow a traffic control plan based on Ontario Traffic Manual Book 7.",
+          "If your downtown has a BIA, it can join the design review for its blocks while the City leads elsewhere. At the end of the season, every motif is removed, labelled by area and pole number, and stored indoors. Each one is inspected, tested and repaired before it goes back up."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Which Sarnia streets should we decorate first?",
+        "a": "That is the City's call, and the survey helps make it. We compare candidate areas by pole types, power access, exposure and visibility, and give staff a pole list and layout for each. Starting with one strong area and adding more later keeps the first year manageable."
+      },
+      {
+        "q": "How do you handle wind near the lake?",
+        "a": "We start with the manufacturer's windage data for each motif and share it with the pole owner, who checks it against its own loading criteria. If the owner asks, we arrange a P.Eng. letter or calculation. Crews also check brackets and hardware during mid-season service calls."
+      },
+      {
+        "q": "Can the City and a BIA share one program?",
+        "a": "Yes. One program can cover City-funded and BIA-funded areas, with separate pole lists and costs for each. Agree in writing who pays for which poles, who owns the products and who signs the applications, and we keep the records separate."
+      }
+    ],
+    "related": ["/services/wind-load-engineering", "/services/utility-pole-permits", "/locations/strathroy", "/locations/chatham-kent"]
+  },
+  {
+    "path": "/locations/chatham-kent",
+    "kind": "city",
+    "hub": "/locations",
+    "navLabel": "Chatham-Kent",
+    "title": "Chatham-Kent Holiday Street Decor",
+    "metaDescription": "Chatham-Kent holiday street decorations as one program across Chatham, Wallaceburg, Blenheim and more: municipal Christmas decorations, approvals, storage.",
+    "eyebrow": "Municipality of Chatham-Kent",
+    "h1": "Chatham-Kent holiday street decorations",
+    "h1Accent": "one program, many downtowns.",
+    "intro": "Chatham-Kent is one municipality with many downtowns. Chatham-Kent holiday street decorations work best as a single program with one set of documents, one contact and a pole list for each community.",
+    "answer": "We deliver municipal Christmas decorations across Chatham-Kent as one turnkey program covering several communities. The Municipality usually owns decorative street light standards and Entegrus usually owns distribution poles in its service area, confirmed pole by pole. We handle approvals, licensed electrical work, installation, service calls, removal and storage for each community.",
+    "summary": "One holiday decor program for Chatham-Kent's communities, with a pole list and schedule for each.",
+    "photo": "park-entrance-arch",
+    "facts": [
+      { "label": "County", "value": "Single-tier municipality, no county" },
+      { "label": "Pole owners", "value": "The Municipality (decorative street light standards) and Entegrus (distribution poles), confirmed pole by pole" },
+      { "label": "Program", "value": "One program, with a pole list, layout and schedule for each community" },
+      { "label": "Documents", "value": "Community pole lists, spec packages, approvals, insurance certificate" },
+      { "label": "Season", "value": "Install order across communities agreed with staff each year" }
+    ],
+    "city": { "name": "Chatham-Kent", "region": "Municipality of Chatham-Kent", "poleOwners": "The Municipality (decorative street light standards) and Entegrus (distribution poles)", "mainStreet": "King Street (Chatham)" },
+    "sections": [
+      {
+        "heading": "One municipality, many downtowns",
+        "body": [
+          "Chatham-Kent includes Chatham, Wallaceburg, Blenheim, Tilbury, Ridgetown and other communities, each with its own main street and its own sense of place. A holiday program has to respect that while staying manageable for one set of municipal staff, and it has to treat each downtown fairly when budgets are shared.",
+          "The answer is one program with community-level detail. We keep a single agreement, one set of product documents and one contact, with a separate pole list, layout and install schedule for each community. Staff can see the whole program at once or report on one community at a time."
+        ]
+      },
+      {
+        "heading": "Who owns the poles",
+        "body": [
+          "Across Chatham-Kent, decorative street light standards are usually owned by the Municipality, and distribution poles in Entegrus's service area are usually owned by Entegrus. Elsewhere, distribution poles may belong to another utility, and some poles are joint-use with telecom carriers. We confirm the owner of every pole, community by community.",
+          "Each owner sets its own process. Applications carry the pole list, photos, spec sheets, mounting details and windage data, and we arrange a P.Eng. letter when an owner asks. Filing approvals by community makes it easy to add or change poles in one place without reopening the rest."
+        ]
+      },
+      {
+        "heading": "King Street in Chatham",
+        "body": [
+          "King Street in Chatham can set the design language for the whole program. Choose a family of motifs and lamp post displays that scales down well, so smaller downtowns can share the look with fewer pieces. Keep spacing steady, keep sidewalks and sightlines clear at crossings, and match brackets to each pole type.",
+          "Each community can still carry a local touch, such as a colour accent or a custom crest motif, while sharing the same base designs. That keeps each downtown distinct without multiplying the number of products to store, repair and document."
+        ]
+      },
+      {
+        "heading": "Scheduling, partners and storage",
+        "body": [
+          "With several communities, install order matters. We agree a schedule with staff each year, plan traffic control for each street based on Ontario Traffic Manual Book 7, and route crews so communities are finished in a sensible sequence. Mid-season service calls go to one contact, wherever the problem is.",
+          "If a community's downtown has a BIA, it can join the design review for its own street and see the records for its poles. In storage, every motif is labelled by community and pole number, kept indoors and dry, and inspected, tested and repaired before it goes back up."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can one contract cover all of Chatham-Kent's communities?",
+        "a": "Yes. One program can cover as many communities as the Municipality chooses, with a pole list, layout, schedule and cost for each. Staff manage one agreement and one contact, and can report on each community separately."
+      },
+      {
+        "q": "Do smaller communities have to match Chatham?",
+        "a": "They can share the same base designs at a smaller scale, which keeps storage, repairs and documents simpler. A local accent, such as a colour or a crest motif, can give each downtown its own identity within the same program."
+      },
+      {
+        "q": "Who approves the poles outside Chatham?",
+        "a": "The owner of each pole, which may be the Municipality, Entegrus or another utility depending on the location. We confirm ownership pole by pole in every community and prepare each application to match that owner's requirements."
+      }
+    ],
+    "related": ["/turnkey-program", "/services/storage-and-maintenance", "/who-we-serve/municipalities", "/locations/sarnia"]
+  },
+  {
+    "path": "/locations",
+    "kind": "hub",
+    "navLabel": "Locations",
+    "title": "Southwestern Ontario Locations",
+    "metaDescription": "Municipal holiday decor across Southwestern Ontario: turnkey programs for towns and cities in Oxford, Elgin, Perth, Middlesex, Lambton and Chatham-Kent.",
+    "eyebrow": "Where our crews work",
+    "h1": "Towns we serve",
+    "h1Accent": "across Southwestern Ontario.",
+    "intro": "We run turnkey holiday decor programs for municipalities, BIAs and parks departments across Southwestern Ontario. Each town page covers who owns the poles there and how the program works locally.",
+    "answer": "Our installation crews work across Southwestern Ontario, including London and Middlesex, Oxford County, Elgin, Perth, Waterloo Region, Wellington, Hamilton, Brant, Lambton, Chatham-Kent, Essex and Windsor. The pages below cover several towns in detail. If yours is not listed but sits in one of those regions, we still work there, and supply-only orders can ship elsewhere in Ontario and Canada.",
+    "summary": "The Southwestern Ontario towns and cities where we run turnkey holiday decor programs.",
+    "photo": "downtown-street-warm",
+    "sections": [
+      {
+        "heading": "What changes from town to town",
+        "body": [
+          "The program is the same everywhere: survey, design, approvals, electrical, installation, service, removal and storage. What changes is local. Each town has its own mix of pole owners, its own main street and often a BIA or downtown group with its own budget. The town pages explain those differences.",
+          "Pole ownership is the biggest one. Decorative street light standards usually belong to the municipality, while distribution poles belong to the local distribution company or Hydro One. We confirm the owner of every pole before any design is final."
+        ]
+      },
+      {
+        "heading": "Not on the list?",
+        "body": [
+          "These pages are a starting point, not a boundary. Our crews work across the regions named above, and supply-only orders for other parts of Ontario and Canada are quoted case by case. Send us your street or pole list and we will tell you what applies."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do you work in towns not listed here?",
+        "a": "Yes. The town pages cover places we have written about in detail, but our crews work across Southwestern Ontario. Supply-only orders can ship elsewhere in Ontario and Canada, quoted case by case."
+      },
+      {
+        "q": "Is the program different in each town?",
+        "a": "The steps are the same, but the details are local: who owns the poles, which streets matter most, what each pole owner requires and who shares the cost. Each town page covers those points for that place."
+      }
+    ],
+    "related": ["/turnkey-program", "/services", "/who-we-serve/municipalities", "/contact"]
+  }
+]
