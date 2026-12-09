@@ -2,28 +2,64 @@
   {
     "group": "Ordering and quotes",
     "items": [
-      { "q": "Why are there no prices on the site?", "a": "Commercial site furnishings are priced by quantity, colour, mounting and freight to your site, and freight can be a large part of the cost. A quote lets us give you one delivered price with no surprises. We reply within one business day." },
-      { "q": "How do I request a quote?", "a": "Add products to your quote list with the Add to quote button, set the quantities, then send the list from the quote page with your delivery location. You can also call us or send a site plan by email." },
-      { "q": "Is there a minimum order?", "a": "No. We quote single benches as well as full park packages, although freight is more economical when several items ship together." },
-      { "q": "Do you work with tenders and purchase orders?", "a": "Yes. We quote municipalities, school boards, hospitals and contractors, accept purchase orders from public bodies and supply spec sheets for tender documents." }
+      {
+        "q": "What do the prices on the site include?",
+        "a": "Each product shows a starting price in Canadian dollars for its smallest size, before tax and freight. Larger sizes, some colours and mounting options cost more, and freight depends on where you are. Your quote confirms the exact price and adds freight to your site, and we reply within one business day."
+      },
+      {
+        "q": "How do I request a quote?",
+        "a": "Add products to your quote list with the Add to quote button, set the quantities, then send the list from the quote page with your delivery location. You can also call us or send a site plan by email."
+      },
+      {
+        "q": "Is there a minimum order?",
+        "a": "No. We quote single benches as well as full park packages, although freight is more economical when several items ship together."
+      },
+      {
+        "q": "Do you work with tenders and purchase orders?",
+        "a": "Yes. We quote municipalities, school boards, hospitals and contractors, accept purchase orders from public bodies and supply spec sheets for tender documents."
+      }
     ]
   },
   {
     "group": "Shipping and installation",
     "items": [
-      { "q": "Where do you ship?", "a": "Everywhere in Canada. Orders ship by LTL freight, with lift-gate delivery for sites without a dock." },
-      { "q": "How long does delivery take?", "a": "Lead times depend on the product, the colour and the quantity. Your quote states the expected ship date. Quick Ship items leave the factory soonest; made-to-order colours and large orders take longer." },
-      { "q": "Do you install?", "a": "Products ship ready to anchor with installation instructions. Most landscape and general contractors can install them with standard tools. Anchor kits can be added to your quote." },
-      { "q": "What anchors do I need?", "a": "Surface-mount products anchor to a concrete pad at least 4 inches thick with stainless wedge or sleeve anchors. Tell us your surface and we will include the right anchors with your quote." }
+      {
+        "q": "Where do you ship?",
+        "a": "Everywhere in Canada. Orders ship by LTL freight, with lift-gate delivery for sites without a dock."
+      },
+      {
+        "q": "How long does delivery take?",
+        "a": "Lead times depend on the product, the colour and the quantity. Your quote states the expected ship date. Quick Ship items leave the factory soonest; made-to-order colours and large orders take longer."
+      },
+      {
+        "q": "Do you install?",
+        "a": "Products ship ready to anchor with installation instructions. Most landscape and general contractors can install them with standard tools. Anchor kits can be added to your quote."
+      },
+      {
+        "q": "What anchors do I need?",
+        "a": "Surface-mount products anchor to a concrete pad at least 4 inches thick with stainless wedge or sleeve anchors. Tell us your surface and we will include the right anchors with your quote."
+      }
     ]
   },
   {
     "group": "Materials and care",
     "items": [
-      { "q": "What is the difference between recycled plastic and BarcoBoard?", "a": "Recycled plastic lumber is solid plastic made from recycled material, with colour all the way through. BarcoBoard is an injection-moulded polypropylene board with a wood-grain texture that is lighter to handle. Both resist rot, insects and splinters and never need staining." },
-      { "q": "What is thermoplastic-coated steel?", "a": "It is steel dipped in a thick plastic coating, far heavier than paint. The coating seals the steel against rust, resists chips and graffiti, and stays cooler to the touch than bare metal." },
-      { "q": "How do I clean the furniture?", "a": "Soap, water and a soft brush handle almost everything. Most graffiti comes off coated steel and recycled plastic with a citrus-based remover. Avoid pressure washers close to the surface." },
-      { "q": "What warranty comes with the products?", "a": "Products carry the manufacturer's guarantee, shown on each product page: up to 50 years against breakage on most recycled plastic and 10 or 20 years on thermoplastic-coated steel lines. The terms are confirmed on your quote." }
+      {
+        "q": "What is the difference between recycled plastic and BarcoBoard?",
+        "a": "Recycled plastic lumber is solid plastic made from recycled material, with colour all the way through. BarcoBoard is an injection-moulded polypropylene board with a wood-grain texture that is lighter to handle. Both resist rot, insects and splinters and never need staining."
+      },
+      {
+        "q": "What is thermoplastic-coated steel?",
+        "a": "It is steel dipped in a thick plastic coating, far heavier than paint. The coating seals the steel against rust, resists chips and graffiti, and stays cooler to the touch than bare metal."
+      },
+      {
+        "q": "How do I clean the furniture?",
+        "a": "Soap, water and a soft brush handle almost everything. Most graffiti comes off coated steel and recycled plastic with a citrus-based remover. Avoid pressure washers close to the surface."
+      },
+      {
+        "q": "What warranty comes with the products?",
+        "a": "Products carry the manufacturer's guarantee, shown on each product page: up to 50 years against breakage on most recycled plastic and 10 or 20 years on thermoplastic-coated steel lines. The terms are confirmed on your quote."
+      }
     ]
   }
 ]

@@ -28,7 +28,7 @@ const SECTIONS = [
 ];
 
 const FAQS = [
-  { q: "Is freight included in the price?", a: "Yes. Every quote shows the delivered price to your address, including freight, so there are no surprises at the border or the door." },
+  { q: "Is freight included in the price?", a: "The prices on product pages are starting prices before freight. Your quote adds freight to your address and shows one delivered total, so there are no surprises at the border or the door." },
   { q: "How long does delivery take?", a: "It depends on the product, colour and your location. Quick Ship items leave soonest; made-to-order items take longer. Your quote states the expected ship date." },
   { q: "Do I need a forklift?", a: "No. Tell us if the site has no dock or forklift and we will arrange a lift-gate delivery." },
 ];

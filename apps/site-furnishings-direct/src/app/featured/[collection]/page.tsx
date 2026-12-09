@@ -40,7 +40,7 @@ export default async function CollectionPage({ params }: { params: Promise<{ col
       </section>
       <section className="section">
         <div className="wrap">
-          <p className="mb-8 text-[0.9rem] text-[var(--muted)]">{list.length} products · prices quoted with delivery</p>
+          <p className="mb-8 text-[0.9rem] text-[var(--muted)]">{list.length} products · prices in Canadian dollars, freight quoted to your site</p>
           <ProductGrid items={list} />
           <ul className="mt-14 flex flex-wrap gap-2">
             {collections

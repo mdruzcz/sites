@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { categoryImages, hasTag, productImages, productPath, settingImage, type Category, type Faq, type Img, type Product, type Setting } from "@/lib/content";
+import { categoryImages, hasTag, money, productImages, productPath, settingImage, type Category, type Faq, type Img, type Product, type Setting } from "@/lib/content";
 import { phoneHref, site } from "@/lib/site";
 
 export function Headline({ title, accent, as = "h2", size = "h2", className = "" }: { title: string; accent?: string; as?: "h1" | "h2" | "h3"; size?: "h1" | "h2"; className?: string }) {
@@ -104,7 +104,10 @@ export function ProductCard({ p }: { p: Product }) {
         <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-[var(--muted)]">Model {p.sku}</p>
         <h3 className="h3 mt-1 group-hover:text-[var(--accent-ink)]">{p.name}</h3>
         <p className="mt-1.5 text-[0.88rem] leading-snug text-[var(--muted)]">{p.short}</p>
-        <span className="mt-3 text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink)] underline decoration-[var(--accent)] decoration-2 underline-offset-[6px]">View details</span>
+        <p className="mt-3 text-[0.95rem] text-[var(--ink)]">
+          <span className="text-[0.8rem] text-[var(--muted)]">From</span> <strong className="font-semibold">{money(p.priceFrom)}</strong> <span className="text-[0.75rem] text-[var(--muted)]">CAD</span>
+        </p>
+        <span className="mt-2 text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink)] underline decoration-[var(--accent)] decoration-2 underline-offset-[6px]">View details</span>
       </div>
     </Link>
   );

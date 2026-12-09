@@ -56,7 +56,7 @@ export function faqLd(items: readonly Faq[]) {
   };
 }
 
-/** Product schema without offers: prices are quoted, never shown. */
+/** Product schema with the starting price; the final price and freight are confirmed by quote. */
 export function productLd(p: Product, c: Category) {
   return {
     "@context": "https://schema.org",
@@ -70,6 +70,7 @@ export function productLd(p: Product, c: Category) {
     url: abs(productPath(p)),
     brand: { "@type": "Brand", name: "Barco Products" },
     material: p.material,
+    offers: { "@type": "AggregateOffer", priceCurrency: "CAD", lowPrice: p.priceFrom, url: abs(productPath(p)), seller: ORG },
     additionalProperty: [
       ...(p.sizes.length ? [{ "@type": "PropertyValue", name: "Sizes", value: p.sizes.join("; ") }] : []),
       ...(p.weight ? [{ "@type": "PropertyValue", name: "Weight", value: p.weight }] : []),

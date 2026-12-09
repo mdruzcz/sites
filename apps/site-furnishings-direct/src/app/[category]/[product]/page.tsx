@@ -4,7 +4,7 @@ import { notFound } from "next/navigation";
 import { Gallery } from "@/components/gallery";
 import { AddToQuote } from "@/components/quote-buttons";
 import { Badges, Breadcrumbs, Check, CtaBand, FaqList, ProductGrid } from "@/components/ui";
-import { getCategory, getProduct, productImages, productPath, products, productsIn, settings } from "@/lib/content";
+import { getCategory, getProduct, money, productImages, productPath, products, productsIn, settings } from "@/lib/content";
 import { breadcrumbLd, JsonLd, productLd } from "@/lib/jsonld";
 import { fitDescription, pageMeta } from "@/lib/seo";
 import { phoneHref, site } from "@/lib/site";
@@ -28,7 +28,7 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   if (!p) return {};
   return pageMeta({
     title: metaTitle(p.name),
-    description: fitDescription(`${p.name} (${p.sku}): ${p.short} Delivered quotes and spec sheets across Canada from an authorized Barco dealer.`),
+    description: fitDescription(`${p.name} (${p.sku}): ${p.short} From ${money(p.priceFrom)} CAD plus freight, from an authorized Barco dealer.`),
     path: productPath(p),
   });
 }
@@ -87,9 +87,10 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
             ))}
           </ul>
           <div className="mt-8 border-y border-[var(--line)] py-6">
-            <p className="mb-3 text-[0.9rem]">
-              <strong className="text-[var(--ink)]">Price on quote</strong> <span className="text-[var(--muted)]">· delivered pricing in Canadian dollars within {site.responseTime}</span>
+            <p className="text-[var(--ink)]">
+              <span className="text-[0.9rem] text-[var(--muted)]">From</span> <strong className="text-[1.7rem] font-semibold leading-none">{money(p.priceFrom)}</strong> <span className="text-[0.85rem] text-[var(--muted)]">CAD each</span>
             </p>
+            <p className="mb-4 mt-1.5 text-[0.85rem] text-[var(--muted)]">Starting price for the smallest size, before tax. Freight is quoted to your site, and your quote confirms the price for your size, colour and quantity within {site.responseTime}.</p>
             <AddToQuote item={{ sku: p.sku, name: p.name, path: productPath(p) }} large />
             {phoneHref && (
               <p className="mt-4 text-[0.9rem] text-[var(--muted)]">

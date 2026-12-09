@@ -48,6 +48,7 @@
         "best-seller",
         "eco"
       ],
+      "priceFrom": 1780,
       "sourceUrl": "https://www.barcoproducts.com/sterling-benches"
     },
     {
@@ -103,6 +104,7 @@
         "best-seller",
         "eco"
       ],
+      "priceFrom": 970,
       "sourceUrl": "https://www.barcoproducts.com/georgetown-benches"
     },
     {
@@ -151,6 +153,7 @@
         "best-seller",
         "quick-ship"
       ],
+      "priceFrom": 1640,
       "sourceUrl": "https://www.barcoproducts.com/cassidy-arched-back-bench"
     },
     {
@@ -206,6 +209,7 @@
         "best-seller",
         "quick-ship"
       ],
+      "priceFrom": 710,
       "sourceUrl": "https://www.barcoproducts.com/supersaver-outdoor-benches"
     },
     {
@@ -262,6 +266,7 @@
         "best-seller",
         "eco"
       ],
+      "priceFrom": 1175,
       "sourceUrl": "https://www.barcoproducts.com/silhouette-benches"
     },
     {
@@ -321,6 +326,7 @@
       "tags": [
         "quick-ship"
       ],
+      "priceFrom": 1040,
       "sourceUrl": "https://www.barcoproducts.com/the-city-series-benches"
     },
     {
@@ -369,6 +375,7 @@
         "value",
         "best-seller"
       ],
+      "priceFrom": 1425,
       "sourceUrl": "https://www.barcoproducts.com/supersaver-commercial-round-picnic-table"
     },
     {
@@ -423,6 +430,7 @@
         "best-seller",
         "eco"
       ],
+      "priceFrom": 1915,
       "sourceUrl": "https://www.barcoproducts.com/hex-table"
     },
     {
@@ -469,6 +477,7 @@
       ],
       "guarantee": "50-year manufacturer guarantee against breakage",
       "tags": [],
+      "priceFrom": 1690,
       "sourceUrl": "https://www.barcoproducts.com/barcoboard-square-picnic-tables"
     },
     {
@@ -518,6 +527,7 @@
       "tags": [
         "best-seller"
       ],
+      "priceFrom": 2060,
       "sourceUrl": "https://www.barcoproducts.com/barcoboard-walk-thru-tables"
     },
     {
@@ -567,6 +577,7 @@
         "value",
         "best-seller"
       ],
+      "priceFrom": 1425,
       "sourceUrl": "https://www.barcoproducts.com/supersaver-commercial-rectangular-picnic-tables"
     },
     {
@@ -616,6 +627,7 @@
       "tags": [
         "best-seller"
       ],
+      "priceFrom": 1685,
       "sourceUrl": "https://www.barcoproducts.com/cassidy-receptacles"
     },
     {
@@ -670,6 +682,7 @@
         "best-seller",
         "quick-ship"
       ],
+      "priceFrom": 890,
       "sourceUrl": "https://www.barcoproducts.com/supersaver-receptacles"
     },
     {
@@ -725,6 +738,7 @@
         "eco",
         "ships-assembled"
       ],
+      "priceFrom": 320,
       "sourceUrl": "https://www.barcoproducts.com/basic-square-receptacles"
     },
     {
@@ -780,6 +794,7 @@
         "eco",
         "ships-assembled"
       ],
+      "priceFrom": 2850,
       "sourceUrl": "https://www.barcoproducts.com/double-side-load-recycling-container-with-side-access-doors"
     },
     {
@@ -840,6 +855,7 @@
         "eco",
         "ships-assembled"
       ],
+      "priceFrom": 510,
       "sourceUrl": "https://www.barcoproducts.com/recycled-plastic-slat-design-round-receptacles"
     },
     {
@@ -890,6 +906,7 @@
         "best-seller",
         "ships-assembled"
       ],
+      "priceFrom": 420,
       "sourceUrl": "https://www.barcoproducts.com/park-it-bike-racks"
     },
     {
@@ -936,6 +953,7 @@
         "best-seller",
         "quick-ship"
       ],
+      "priceFrom": 345,
       "sourceUrl": "https://www.barcoproducts.com/curve-it-bike-racks"
     },
     {
@@ -984,6 +1002,7 @@
         "best-seller",
         "ships-assembled"
       ],
+      "priceFrom": 525,
       "sourceUrl": "https://www.barcoproducts.com/traditional-powder-coated-bike-racks"
     },
     {
@@ -1037,6 +1056,7 @@
       "tags": [
         "eco"
       ],
+      "priceFrom": 400,
       "sourceUrl": "https://www.barcoproducts.com/simple-recycled-plastic-bike-racks"
     }
   ]

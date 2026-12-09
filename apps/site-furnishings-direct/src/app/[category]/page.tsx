@@ -48,7 +48,7 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
       <section className="section">
         <div className="wrap">
           <p className="mb-8 text-[0.9rem] text-[var(--muted)]">
-            {list.length} products · ranked by popularity · prices quoted with delivery
+            {list.length} products · ranked by popularity · prices in Canadian dollars, freight quoted to your site
           </p>
           <ProductGrid items={list} />
         </div>

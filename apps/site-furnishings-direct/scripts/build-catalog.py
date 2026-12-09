@@ -10,6 +10,11 @@ SRC = sys.argv[1]
 APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(APP, "src", "content", "catalog.json")
 
+# Shown price = Barco "as low as" USD list price x Bank of Canada USD/CAD rate x markup, rounded to $5.
+# Rate is the 2026-12-08 daily average. Re-run this script after changing either number.
+USD_CAD = 1.4256
+MARKUP = 1.25
+
 CAT = {"park-benches": "benches", "picnic-tables": "picnic-tables", "trash-receptacles": "trash-receptacles", "bike-racks": "bike-racks"}
 
 # slug -> our name, short line, two description paragraphs, best-for list, extra tags
@@ -149,6 +154,11 @@ MATERIAL = {
 DROP = re.compile(r"3D configurator|page lists|leave fasteners|Made in USA|made in USA", re.I)
 
 
+def price_from(text):
+    usd = float(re.search(r"([0-9][0-9,]*\.[0-9][0-9])", text).group(1).replace(",", ""))
+    return int(round(usd * USD_CAD * MARKUP / 5) * 5)
+
+
 def clean(t):
     t = t.replace("™", "").replace("®", "").replace("aluminium", "aluminum")
     return re.sub(r"\s+", " ", t).strip()
@@ -209,6 +219,7 @@ for p in src["products"]:
         "features": [clean(f) for f in p["features"] if not DROP.search(f)][:6],
         "description": e["desc"], "bestFor": e["best"],
         "guarantee": guarantee(badges), "tags": tags,
+        "priceFrom": price_from(p["price_text"]),
         "sourceUrl": p["url"],
     })
 

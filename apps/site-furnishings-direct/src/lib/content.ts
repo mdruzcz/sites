@@ -40,6 +40,7 @@ export const productPath = (p: Product) => `/${p.category}/${p.slug}`;
 export const getLocation = (slug: string) => locations.find((l) => l.slug === slug);
 export const getSetting = (slug: string) => settings.find((s) => s.slug === slug);
 export const getResource = (slug: string) => resources.find((r) => r.slug === slug);
+export const money = (n: number) => "$" + n.toLocaleString("en-CA");
 export const hasTag = (p: Product, t: Tag) => p.tags.includes(t);
 
 /** Featured collections shown under "Featured & Deals". */
