@@ -1,0 +1,29 @@
+[
+  {
+    "group": "Ordering and quotes",
+    "items": [
+      { "q": "Why are there no prices on the site?", "a": "Commercial site furnishings are priced by quantity, colour, mounting and freight to your site, and freight can be a large part of the cost. A quote lets us give you one delivered price with no surprises. We reply within one business day." },
+      { "q": "How do I request a quote?", "a": "Add products to your quote list with the Add to quote button, set the quantities, then send the list from the quote page with your delivery location. You can also call us or send a site plan by email." },
+      { "q": "Is there a minimum order?", "a": "No. We quote single benches as well as full park packages, although freight is more economical when several items ship together." },
+      { "q": "Do you work with tenders and purchase orders?", "a": "Yes. We quote municipalities, school boards, hospitals and contractors, accept purchase orders from public bodies and supply spec sheets for tender documents." }
+    ]
+  },
+  {
+    "group": "Shipping and installation",
+    "items": [
+      { "q": "Where do you ship?", "a": "Everywhere in Canada. Most orders ship by LTL freight with a tail-gate truck. Ontario orders are usually the fastest and lowest-cost to deliver." },
+      { "q": "How long does delivery take?", "a": "Lead times depend on the product, the colour and the quantity. Your quote states the expected ship date. Custom colours and large orders take longer than stocked finishes." },
+      { "q": "Do you install?", "a": "Products ship ready to anchor with installation instructions. Most landscape and general contractors can install them with standard tools. We can also recommend an installer in Southwestern Ontario." },
+      { "q": "What anchors do I need?", "a": "Surface-mount products anchor to a concrete pad at least 4 inches thick with stainless wedge or sleeve anchors. Tell us your surface and we will include the right anchors with your quote." }
+    ]
+  },
+  {
+    "group": "Materials and care",
+    "items": [
+      { "q": "What is the difference between recycled plastic and composite?", "a": "Recycled plastic lumber is made from post-consumer HDPE and is solid colour all the way through. Wood-plastic composite blends wood fibre and plastic for a more wood-like grain. Both resist rot, insects and splinters and never need staining." },
+      { "q": "Why galvanize under the powder coat?", "a": "Hot-dip galvanizing coats the steel in zinc inside and out. If the powder coat is chipped, the zinc keeps rust from spreading, which matters with Canadian road salt." },
+      { "q": "How do I clean the furniture?", "a": "Soap, water and a soft brush handle almost everything. Most graffiti comes off powder coat and recycled plastic with a citrus-based remover. Avoid pressure washers close to the surface." },
+      { "q": "What warranty comes with the products?", "a": "Warranty terms depend on the product and manufacturer and are listed on your quote. Structural frames typically carry a longer warranty than finishes." }
+    ]
+  }
+]

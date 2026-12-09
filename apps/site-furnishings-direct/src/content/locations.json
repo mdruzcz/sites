@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "toronto",
+    "city": "Toronto",
+    "region": "Ontario",
+    "metaTitle": "Site Furnishings in Toronto",
+    "metaDescription": "Commercial site furnishings delivered in Toronto and the GTA: park benches, picnic tables, trash receptacles and bike racks for condos, schools and BIAs. Get a quote.",
+    "intro": "We supply commercial benches, picnic tables, receptacles and bike racks to property managers, condo boards, school boards, BIAs and landscape contractors across Toronto and the GTA, from Etobicoke to Scarborough and out to Mississauga, Vaughan and Markham.",
+    "local": [
+      "Toronto sites take a beating: road salt, freeze-thaw cycles and heavy daily use. That is why every steel frame we sell is hot-dip galvanized before it is powder coated, and why our slats are recycled plastic or composite rather than timber.",
+      "New buildings in Toronto must provide bicycle parking under the city's zoning bylaw, and many projects target Toronto Green Standard points. Our U-loop, post-and-ring and wave racks support bikes at two points, which is what the city's bicycle parking guidelines describe. Send us your required space count and we will lay out the racks."
+    ],
+    "uses": ["Condo courtyards and amenity decks", "TDSB and TCDSB school yards", "BIA streetscapes", "Office and retail plazas"],
+    "delivery": "Freight delivery by tail-gate truck across the GTA, typically 2 to 4 weeks after order for stocked colours."
+  },
+  {
+    "slug": "ottawa",
+    "city": "Ottawa",
+    "region": "Ontario",
+    "metaTitle": "Site Furnishings in Ottawa",
+    "metaDescription": "Commercial outdoor benches, picnic tables, trash receptacles and bike racks delivered in Ottawa for parks, campuses, schools and federal and private properties. Quote today.",
+    "intro": "Site Furnishings Direct delivers commercial outdoor furniture to Ottawa, Kanata, Orleans, Barrhaven and Gatineau: benches for parks and pathways, picnic tables for schools and employee areas, receptacles for busy sites and bike racks for offices and campuses.",
+    "local": [
+      "Ottawa winters are long and cold, and snow-clearing equipment is hard on anything near a path. Surface-mount furniture anchored to a pad, and removable bike racks that lift out for the season, make winter maintenance much easier.",
+      "Campuses and government buildings often need spec sheets for a tender or a design review. Every product we sell comes with a spec sheet listing dimensions, materials, finish and anchoring, ready to attach to your submission."
+    ],
+    "uses": ["University and college campuses", "Office parks", "Municipal parks and pathways", "Schools"],
+    "delivery": "Freight delivery across the Ottawa region, typically 2 to 4 weeks after order for stocked colours."
+  },
+  {
+    "slug": "hamilton",
+    "city": "Hamilton",
+    "region": "Ontario",
+    "metaTitle": "Site Furnishings in Hamilton",
+    "metaDescription": "Park benches, picnic tables, outdoor trash receptacles and bike racks delivered in Hamilton, Burlington and Niagara for parks, schools and commercial properties. Quote now.",
+    "intro": "We supply site furnishings to Hamilton, Stoney Creek, Ancaster, Burlington and the Niagara region, for municipal parks, schools, hospitals, plazas and industrial employee areas.",
+    "local": [
+      "Many Hamilton and Niagara projects mix heritage streets with new development. Our Heritage Park Bench and Classic Steel Park Bench suit older downtowns, while the Linear Modern and Metro ranges fit new buildings.",
+      "For employee break areas at plants and warehouses, our perforated steel picnic tables are the most durable choice: they wipe clean, drain fast and stand up to heavy use."
+    ],
+    "uses": ["Municipal parks and waterfront trails", "Hospital courtyards", "Industrial employee break areas", "Schools"],
+    "delivery": "Freight delivery across Hamilton and Niagara, typically 2 to 4 weeks after order for stocked colours."
+  },
+  {
+    "slug": "london",
+    "city": "London",
+    "region": "Ontario",
+    "metaTitle": "Site Furnishings in London, ON",
+    "metaDescription": "Commercial benches, picnic tables, trash receptacles and bike racks delivered in London, Ontario and Southwestern Ontario for parks, schools and businesses. Get a quote.",
+    "intro": "Based in Thamesford, just east of London, we supply commercial site furnishings to London, St. Thomas, Woodstock, Strathroy and all of Southwestern Ontario.",
+    "local": [
+      "Being close by means we can often deliver London orders on our own schedule and answer questions in person. Municipal parks, Western and Fanshawe area properties, schools and commercial plazas all use the same core range: park benches, picnic tables, receptacles and bike racks.",
+      "If you are building out a new park or subdivision amenity area, send us the site plan and we will put together a full furnishing package with quantities and spec sheets."
+    ],
+    "uses": ["Municipal parks", "Campus and student housing", "Schools", "Commercial plazas"],
+    "delivery": "Local delivery in London and area, typically 1 to 3 weeks after order for stocked colours."
+  },
+  {
+    "slug": "kitchener-waterloo",
+    "city": "Kitchener-Waterloo",
+    "region": "Ontario",
+    "metaTitle": "Site Furnishings in Kitchener",
+    "metaDescription": "Site furnishings delivered in Kitchener, Waterloo, Cambridge and Guelph: commercial park benches, picnic tables, trash receptacles and bike racks. Request a quote today.",
+    "intro": "We deliver commercial outdoor furniture to Kitchener, Waterloo, Cambridge and Guelph for tech campuses, universities, schools, parks and the ION transit corridor.",
+    "local": [
+      "Waterloo Region's tech and university campuses favour clean, modern lines. Our Linear Modern collection gives you a matching bench, picnic table, receptacle and bike rack so a whole campus looks consistent.",
+      "With high cycling rates, bike parking is often the first thing to run out. Our 9 Bike Wave Rack and Modular U-Loop Rack add capacity quickly, and both can be surface mounted to an existing pad."
+    ],
+    "uses": ["Tech and office campuses", "Universities and colleges", "Transit stops", "Parks and trails"],
+    "delivery": "Freight delivery across Waterloo Region and Guelph, typically 2 to 3 weeks after order for stocked colours."
+  }
+]
