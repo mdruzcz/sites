@@ -1,0 +1,56 @@
+[
+  {
+    "slug": "parks-recreation",
+    "name": "Parks & Recreation",
+    "metaTitle": "Park & Recreation Furnishings",
+    "metaDescription": "Site furnishings for municipal parks and recreation departments in Canada: park benches, picnic tables, trash receptacles and bike racks, with delivered quotes.",
+    "intro": "Benches along the trail, tables under the shelter, receptacles at the field and a rack at the splash pad. These are the furnishings municipal parks departments order most.",
+    "points": ["Recycled plastic benches for memorial programs", "Accessible tables for every picnic area", "Receptacles sized for weekend volume", "Wave racks at playgrounds and pools"],
+    "products": ["sterling-benches", "georgetown-benches", "hex-table", "barcoboard-walk-thru-tables", "recycled-plastic-slat-design-round-receptacles", "double-side-load-recycling-container-with-side-access-doors", "park-it-bike-racks", "simple-recycled-plastic-bike-racks"]
+  },
+  {
+    "slug": "schools-campuses",
+    "name": "Schools & Campuses",
+    "metaTitle": "School & Campus Site Furnishings",
+    "metaDescription": "Site furnishings for schools, colleges and universities in Canada: coated steel picnic tables, benches, receptacles and bike racks built for daily student use.",
+    "intro": "School furniture has to survive recess, lunch and everything in between. Thermoplastic-coated steel wipes clean and shrugs off abuse, and grid racks park the most bikes for the budget.",
+    "points": ["Coated steel tables for outdoor lunch areas", "Benches for pick-up zones and sports fields", "Grid and wave racks for bike-to-school programs", "Recycling stations with labelled streams"],
+    "products": ["supersaver-commercial-rectangular-picnic-tables", "supersaver-commercial-round-picnic-table", "supersaver-outdoor-benches", "the-city-series-benches", "supersaver-receptacles", "double-side-load-recycling-container-with-side-access-doors", "traditional-powder-coated-bike-racks", "park-it-bike-racks"]
+  },
+  {
+    "slug": "commercial-facilities",
+    "name": "Commercial Facilities",
+    "metaTitle": "Commercial Property Furnishings",
+    "metaDescription": "Site furnishings for offices, plazas, retail and industrial properties in Canada: steel benches, receptacles, break-area picnic tables and bike racks. Get a quote.",
+    "intro": "Entrances, plazas, employee break areas and bike parking for offices, retail centres and industrial sites. Coordinated steel benches and receptacles give a property a finished look.",
+    "points": ["Matching Cassidy bench and receptacle sets", "Break-area tables that seat a full crew", "Bike parking for tenants and staff", "Low-profile racks for indoor bike rooms"],
+    "products": ["cassidy-arched-back-bench", "cassidy-receptacles", "barcoboard-square-picnic-tables", "supersaver-commercial-round-picnic-table", "basic-square-receptacles", "curve-it-bike-racks", "park-it-bike-racks", "silhouette-benches"]
+  },
+  {
+    "slug": "condos-communities",
+    "name": "Condos & Communities",
+    "metaTitle": "Condo & Community Site Furnishings",
+    "metaDescription": "Site furnishings for condo corporations, townhome communities and property managers in Canada: benches, picnic tables, receptacles and bike racks for common areas.",
+    "intro": "Common areas that residents actually use: a bench by the pond, tables at the amenity area, tidy receptacles and enough bike parking. Low-maintenance materials keep reserve-fund costs down.",
+    "points": ["No painting or staining, ever", "Heritage-style benches for entrances and gardens", "Bike rooms and outdoor racks", "Receptacles that match the benches"],
+    "products": ["georgetown-benches", "silhouette-benches", "hex-table", "barcoboard-square-picnic-tables", "recycled-plastic-slat-design-round-receptacles", "cassidy-receptacles", "curve-it-bike-racks", "simple-recycled-plastic-bike-racks"]
+  },
+  {
+    "slug": "campgrounds-resorts",
+    "name": "Campgrounds & Resorts",
+    "metaTitle": "Campground & Resort Furnishings",
+    "metaDescription": "Site furnishings for campgrounds, RV parks, resorts and conservation areas in Canada: walk-through picnic tables, benches, receptacles and bike racks.",
+    "intro": "A picnic table on every site, benches at the beach and receptacles that stand up to a full season. Recycled plastic handles moisture and sun without annual maintenance.",
+    "points": ["Walk-through tables guests do not climb over", "Portable racks for grass and gravel", "Receptacles in sizes up to 55 gallons", "Boards that never need staining"],
+    "products": ["barcoboard-walk-thru-tables", "hex-table", "sterling-benches", "recycled-plastic-slat-design-round-receptacles", "basic-square-receptacles", "simple-recycled-plastic-bike-racks", "supersaver-commercial-rectangular-picnic-tables", "silhouette-benches"]
+  },
+  {
+    "slug": "outdoor-dining",
+    "name": "Outdoor Dining & Patios",
+    "metaTitle": "Patio & Outdoor Dining Furnishings",
+    "metaDescription": "Site furnishings for restaurant patios, food courts and outdoor dining areas in Canada: umbrella-ready picnic tables, benches and receptacles. Request a quote.",
+    "intro": "Patios, food courts, breweries and takeout windows. Umbrella-ready tables that wipe clean between guests, and receptacles that keep the area tidy.",
+    "points": ["Umbrella holes as standard", "Coated steel that wipes clean in seconds", "Square and round tables for groups", "Side-load receptacles that hide the contents"],
+    "products": ["supersaver-commercial-round-picnic-table", "barcoboard-square-picnic-tables", "hex-table", "supersaver-commercial-rectangular-picnic-tables", "basic-square-receptacles", "cassidy-receptacles", "cassidy-arched-back-bench", "park-it-bike-racks"]
+  }
+]

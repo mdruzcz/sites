@@ -4,8 +4,9 @@ import Link from "next/link";
 import { useEffect, useState } from "react";
 
 type L = { label: string; href: string };
+type M = L & { links: L[] };
 
-export function MobileMenu({ nav, phone, phoneHref }: { nav: L[]; phone: string | null; phoneHref: string | null }) {
+export function MobileMenu({ menus, phone, phoneHref }: { menus: M[]; phone: string | null; phoneHref: string | null }) {
   const [open, setOpen] = useState(false);
   const close = () => setOpen(false);
 
@@ -17,7 +18,7 @@ export function MobileMenu({ nav, phone, phoneHref }: { nav: L[]; phone: string 
   }, [open]);
 
   return (
-    <div className="lg:hidden">
+    <div className="xl:hidden">
       <button
         type="button"
         onClick={() => setOpen((o) => !o)}
@@ -32,8 +33,30 @@ export function MobileMenu({ nav, phone, phoneHref }: { nav: L[]; phone: string 
       </button>
       {open && (
         <div id="mobile-menu" className="fixed inset-x-0 bottom-0 top-[73px] z-40 overflow-y-auto border-t border-[var(--line)] bg-white md:top-[109px]">
-          <nav aria-label="Mobile" className="wrap flex flex-col py-4">
-            {[{ label: "Home", href: "/" }, ...nav].map((n) => (
+          <nav aria-label="Mobile" className="wrap flex flex-col py-2">
+            {menus.map((m) => (
+              <details key={m.href} className="faq-item border-b border-[var(--line)]">
+                <summary className="flex min-h-[54px] items-center justify-between text-[0.95rem] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]">
+                  {m.label}
+                  <span className="faq-plus text-2xl font-light text-[var(--accent)]" aria-hidden>
+                    +
+                  </span>
+                </summary>
+                <ul className="pb-3">
+                  {[...m.links, { label: "View all", href: m.href }].map((l) => (
+                    <li key={l.href}>
+                      <Link href={l.href} onClick={close} className="flex min-h-[44px] items-center pl-3 text-[0.95rem] text-[var(--muted)]">
+                        {l.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </details>
+            ))}
+            {[
+              { label: "About", href: "/about" },
+              { label: "Contact", href: "/contact" },
+            ].map((n) => (
               <Link key={n.href} href={n.href} onClick={close} className="flex min-h-[54px] items-center border-b border-[var(--line)] text-[0.95rem] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]">
                 {n.label}
               </Link>

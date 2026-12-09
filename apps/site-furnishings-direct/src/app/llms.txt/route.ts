@@ -1,4 +1,4 @@
-import { allFaqs, categories, locations, productPath, productsIn } from "@/lib/content";
+import { allFaqs, categories, collections, locations, productPath, productsIn, resources, settings } from "@/lib/content";
 import { site } from "@/lib/site";
 
 export const revalidate = 3600;
@@ -14,14 +14,24 @@ export function GET() {
     `- Office: ${site.address.street}, ${site.address.locality}, ${site.address.region} ${site.address.postalCode}, Canada.`,
     `- Phone: ${site.phone}. Email: ${site.email}. Hours: ${site.hours}.`,
     `- Prices are quoted with freight to the delivery site; replies within ${site.responseTime}.`,
-    "- Ships to every province and territory in Canada.",
+    "- Authorized Barco Products dealer. Ships to every province and territory in Canada.",
     "",
     ...categories.flatMap((c) => [
       `## ${c.title}`,
       c.intro,
-      ...productsIn(c.slug).map((p) => `- [${p.name} (${p.sku})](${site.url}${productPath(p)}): ${p.short} ${p.material}. ${p.dimensions}.`),
+      ...productsIn(c.slug).map((p) => `- [${p.name} (${p.sku})](${site.url}${productPath(p)}): ${p.short} ${p.material}.${p.capacity ? ` ${p.capacity}.` : ""}`),
       "",
     ]),
+    "## Shop by setting",
+    ...settings.map((s) => `- [${s.name}](${site.url}/settings/${s.slug}): ${s.intro}`),
+    "",
+    "## Featured collections",
+    ...collections.map((c) => `- [${c.name}](${site.url}/featured/${c.slug}): ${c.blurb}`),
+    "",
+    "## Resource center",
+    ...resources.map((r) => `- [${r.title}](${site.url}/resources/${r.slug}): ${r.summary}`),
+    `- [Shipping and warranty](${site.url}/resources/shipping-and-warranty)`,
+    "",
     "## Delivery areas",
     ...locations.map((l) => `- [${l.city}](${site.url}/locations/${l.slug})`),
     "",

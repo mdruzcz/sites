@@ -10,7 +10,7 @@ export const revalidate = 3600;
 export const metadata: Metadata = pageMeta({
   title: "All Site Furnishings Products",
   description:
-    "Browse all 20 commercial site furnishings: park and metro benches, picnic tables, outdoor trash receptacles and bike racks, with specs and delivered quotes across Canada.",
+    "Browse all 20 commercial site furnishings: park benches, picnic tables, outdoor trash receptacles and bike racks, with photos, specs and delivered quotes across Canada.",
   path: "/products",
 });
 
@@ -19,10 +19,10 @@ export default function ProductsPage() {
     <>
       <section className="bg-[var(--soft)]">
         <div className="wrap pt-2">
-          <Breadcrumbs items={[{ name: "Products", path: "/products" }]} />
+          <Breadcrumbs items={[{ name: "Shop by Category", path: "/products" }]} />
         </div>
         <div className="wrap pb-12 pt-4">
-          <Headline as="h1" size="h1" title="All products" accent={`${products.length} best sellers in four categories.`} />
+          <Headline as="h1" size="h1" title="Shop by category" accent={`${products.length} best sellers in four categories.`} />
           <nav aria-label="Categories" className="mt-8 flex flex-wrap gap-2">
             {categories.map((c) => (
               <a key={c.slug} href={`#${c.slug}`} className="inline-flex min-h-[44px] items-center border border-[var(--ink)] bg-white px-4 text-[0.78rem] font-semibold uppercase tracking-[0.1em] hover:bg-[var(--ink)] hover:text-white">
@@ -44,12 +44,12 @@ export default function ProductsPage() {
                 {c.name} buying guide →
               </Link>
             </div>
-            <ProductGrid items={productsIn(c.slug)} badgeFirst />
+            <ProductGrid items={productsIn(c.slug)} />
           </div>
         </section>
       ))}
       <CtaBand />
-      <JsonLd data={breadcrumbLd([{ name: "Products", path: "/products" }])} />
+      <JsonLd data={breadcrumbLd([{ name: "Shop by Category", path: "/products" }])} />
       <JsonLd data={itemListLd(products)} />
     </>
   );

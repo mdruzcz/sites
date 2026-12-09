@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { Breadcrumbs, CtaBand, FaqList, Headline, ProductGrid } from "@/components/ui";
-import { categories, getCategory, productsIn } from "@/lib/content";
+import { Breadcrumbs, CtaBand, FaqList, Headline, Photo, ProductGrid } from "@/components/ui";
+import { categories, categoryImages, getCategory, productsIn, resources } from "@/lib/content";
 import { breadcrumbLd, faqLd, itemListLd, JsonLd } from "@/lib/jsonld";
 import { pageMeta } from "@/lib/seo";
 
@@ -24,10 +24,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
   if (!c) notFound();
   const list = productsIn(c.slug);
   const crumbs = [
-    { name: "Products", path: "/products" },
+    { name: "Shop by Category", path: "/products" },
     { name: c.name, path: `/${c.slug}` },
   ];
   const others = categories.filter((x) => x.slug !== c.slug);
+  const guide = resources.find((r) => r.category === c.slug);
 
   return (
     <>
@@ -35,18 +36,21 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
         <div className="wrap pt-2">
           <Breadcrumbs items={crumbs} />
         </div>
-        <div className="wrap grid gap-6 pb-12 pt-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-end">
-          <Headline as="h1" size="h1" title={c.h1} accent={c.accent} />
-          <p className="lede">{c.intro}</p>
+        <div className="wrap grid items-center gap-8 pb-12 pt-4 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
+          <div>
+            <Headline as="h1" size="h1" title={c.h1} accent={c.accent} />
+            <p className="lede mt-6 max-w-2xl">{c.intro}</p>
+          </div>
+          <Photo img={categoryImages(c.slug).hero} alt={`${c.title} installed outdoors`} sizes="(min-width: 1024px) 40vw, 100vw" priority className="aspect-[3/2]" />
         </div>
       </section>
 
       <section className="section">
         <div className="wrap">
           <p className="mb-8 text-[0.9rem] text-[var(--muted)]">
-            {list.length} products · ranked by how often they are requested · prices quoted with delivery
+            {list.length} products · ranked by popularity · prices quoted with delivery
           </p>
-          <ProductGrid items={list} badgeFirst />
+          <ProductGrid items={list} />
         </div>
       </section>
 
@@ -63,6 +67,11 @@ export default async function CategoryPage({ params }: { params: Promise<{ categ
                 </div>
               ))}
             </div>
+            {guide && (
+              <Link href={`/resources/${guide.slug}`} className="text-link mt-8">
+                Read the full {guide.title.toLowerCase()} →
+              </Link>
+            )}
           </div>
           <div>
             <h2 className="display text-[1.5rem]">{c.name} FAQ</h2>

@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { ProductArt } from "@/components/product-art";
+import { Gallery } from "@/components/gallery";
 import { AddToQuote } from "@/components/quote-buttons";
-import { Breadcrumbs, Check, CtaBand, FaqList, ProductGrid } from "@/components/ui";
-import { getCategory, getProduct, productPath, products, productsIn } from "@/lib/content";
+import { Badges, Breadcrumbs, Check, CtaBand, FaqList, ProductGrid } from "@/components/ui";
+import { getCategory, getProduct, productImages, productPath, products, productsIn, settings } from "@/lib/content";
 import { breadcrumbLd, JsonLd, productLd } from "@/lib/jsonld";
 import { fitDescription, pageMeta } from "@/lib/seo";
 import { phoneHref, site } from "@/lib/site";
@@ -17,10 +17,9 @@ export function generateStaticParams() {
 }
 
 /** Keeps "Title | Site Furnishings Direct" within 60 characters. */
-function metaTitle(name: string, sku: string) {
-  if (name.length <= 32) return name;
-  const short = name.replace(/ with Rain Lid$/, "").replace(/Recycled Plastic/, "Recycled").replace(/Perforated /, "").replace(/ and Ring/, " & Ring");
-  return short.length <= 32 ? short : sku;
+function metaTitle(name: string) {
+  if (name.length <= 34) return name;
+  return name.replace(" Picnic Table", " Table").replace("Recycled Plastic", "Recycled");
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ category: string; product: string }> }): Promise<Metadata> {
@@ -28,11 +27,13 @@ export async function generateMetadata({ params }: { params: Promise<{ category:
   const p = getProduct(category, product);
   if (!p) return {};
   return pageMeta({
-    title: metaTitle(p.name, p.sku),
-    description: fitDescription(`${p.name} (${p.sku}): ${p.short} ${p.material}. Delivered quotes and spec sheets across Canada.`),
+    title: metaTitle(p.name),
+    description: fitDescription(`${p.name} (${p.sku}): ${p.short} Delivered quotes and spec sheets across Canada from an authorized Barco dealer.`),
     path: productPath(p),
   });
 }
+
+const H = "mt-10 text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink)]";
 
 export default async function ProductPage({ params }: { params: Promise<{ category: string; product: string }> }) {
   const { category, product } = await params;
@@ -41,22 +42,23 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
   if (!p || !c) notFound();
 
   const crumbs = [
-    { name: "Products", path: "/products" },
+    { name: "Shop by Category", path: "/products" },
     { name: c.name, path: `/${c.slug}` },
     { name: p.name, path: productPath(p) },
   ];
   const related = productsIn(c.slug).filter((x) => x.sku !== p.sku).slice(0, 4);
-  const specs: [string, string][] = [
-    ["Model", p.sku],
-    ["Materials", p.material],
-    ["Dimensions", p.dimensions],
-    ...(p.weight ? ([["Weight", p.weight]] as [string, string][]) : []),
-    ...(p.seats ? ([["Seating", p.seats]] as [string, string][]) : []),
-    ...(p.capacity ? ([["Capacity", p.capacity]] as [string, string][]) : []),
-    ["Mounting", p.mounting.join(", ")],
-    ["Options", p.options.join(", ")],
-    ["Accessible", p.ada ? "Yes, wheelchair-accessible seating" : "Ask about accessible layouts"],
-  ];
+  const usedIn = settings.filter((s) => s.products.includes(p.slug));
+  const specs = (
+    [
+      ["Model", p.sku],
+      ["Materials", p.material],
+      [c.slug === "benches" ? "Style" : "Capacity", p.capacity],
+      ["Weight", p.weight],
+      ["Mounting", p.mounting.join(", ")],
+      ["Colours", p.colours.join(", ")],
+      ["Guarantee", p.guarantee],
+    ] as [string, string | null][]
+  ).filter((r): r is [string, string] => Boolean(r[1]));
 
   return (
     <>
@@ -65,15 +67,17 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
       </div>
       <section className="wrap grid gap-10 pb-16 pt-4 lg:grid-cols-2 lg:gap-16">
         <div>
-          <div className="sticky top-32 grid aspect-square place-items-center bg-[var(--soft)]">
-            <ProductArt art={p.art} label={`${p.name}, ${c.single} drawing`} className="w-[88%]" />
-            <p className="absolute bottom-3 left-4 text-[0.7rem] uppercase tracking-[0.14em] text-[var(--muted)]">Illustration</p>
+          <div className="lg:sticky lg:top-32">
+            <Gallery images={productImages(p.slug)} name={p.name} />
           </div>
         </div>
         <div>
           <p className="eyebrow">{c.name}</p>
           <h1 className="display mt-3 text-[clamp(1.8rem,4vw,2.6rem)]">{p.name}</h1>
-          <p className="mt-2 text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--muted)]">Model {p.sku}</p>
+          <div className="mt-3 flex flex-wrap items-center gap-3">
+            <p className="text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--muted)]">Model {p.sku}</p>
+            <Badges p={p} max={3} />
+          </div>
           <p className="lede mt-5">{p.short}</p>
           <ul className="mt-6 space-y-2 text-[0.95rem]">
             {p.features.map((f) => (
@@ -84,7 +88,7 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
           </ul>
           <div className="mt-8 border-y border-[var(--line)] py-6">
             <p className="mb-3 text-[0.9rem]">
-              <strong className="text-[var(--ink)]">Price on quote</strong> <span className="text-[var(--muted)]">· delivered pricing within {site.responseTime}</span>
+              <strong className="text-[var(--ink)]">Price on quote</strong> <span className="text-[var(--muted)]">· delivered pricing in Canadian dollars within {site.responseTime}</span>
             </p>
             <AddToQuote item={{ sku: p.sku, name: p.name, path: productPath(p) }} large />
             {phoneHref && (
@@ -97,25 +101,48 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
             )}
           </div>
 
-          <h2 className="mt-10 text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink)]">Specifications</h2>
+          <h2 className={H}>Specifications</h2>
           <dl className="mt-3 divide-y divide-[var(--line)] border-y border-[var(--line)] text-[0.92rem]">
             {specs.map(([k, v]) => (
-              <div key={k} className="grid grid-cols-[8.5rem_1fr] gap-4 py-3">
+              <div key={k} className="grid grid-cols-[7.5rem_1fr] gap-4 py-3">
                 <dt className="font-semibold text-[var(--ink)]">{k}</dt>
                 <dd>{v}</dd>
               </div>
             ))}
           </dl>
-          <p className="mt-3 text-[0.8rem] text-[var(--muted)]">Dimensions are nominal. The spec sheet sent with your quote is the reference for construction and tenders.</p>
 
-          <h2 className="mt-10 text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink)]">Description</h2>
+          {p.sizes.length > 0 && (
+            <>
+              <h2 className={H}>Sizes</h2>
+              <ul className="mt-3 divide-y divide-[var(--line)] border-y border-[var(--line)] text-[0.92rem]">
+                {p.sizes.map((s) => (
+                  <li key={s} className="py-2.5">
+                    {s}
+                  </li>
+                ))}
+              </ul>
+            </>
+          )}
+          {p.options.length > 0 && (
+            <>
+              <h2 className={H}>Options</h2>
+              <ul className="mt-3 space-y-1.5 text-[0.92rem]">
+                {p.options.map((o) => (
+                  <li key={o}>{o}</li>
+                ))}
+              </ul>
+            </>
+          )}
+          <p className="mt-4 text-[0.8rem] text-[var(--muted)]">Dimensions and weights are the manufacturer&rsquo;s published figures. The spec sheet sent with your quote is the reference for construction and tenders.</p>
+
+          <h2 className={H}>Description</h2>
           <div className="prose-sfd mt-3">
             {p.description.map((d) => (
               <p key={d}>{d}</p>
             ))}
           </div>
 
-          <h2 className="mt-10 text-[0.8rem] font-semibold uppercase tracking-[0.16em] text-[var(--ink)]">Best for</h2>
+          <h2 className={H}>Best for</h2>
           <ul className="mt-3 flex flex-wrap gap-2">
             {p.bestFor.map((b) => (
               <li key={b} className="border border-[var(--line)] px-3 py-1.5 text-[0.85rem]">
@@ -123,6 +150,19 @@ export default async function ProductPage({ params }: { params: Promise<{ catego
               </li>
             ))}
           </ul>
+          {usedIn.length > 0 && (
+            <p className="mt-5 text-[0.9rem] text-[var(--muted)]">
+              Shop this setting:{" "}
+              {usedIn.map((s, i) => (
+                <span key={s.slug}>
+                  {i > 0 && ", "}
+                  <Link href={`/settings/${s.slug}`} className="font-medium text-[var(--ink)] underline underline-offset-4">
+                    {s.name}
+                  </Link>
+                </span>
+              ))}
+            </p>
+          )}
         </div>
       </section>
 

@@ -1,5 +1,5 @@
 import { site } from "./site";
-import { productPath, type Category, type Faq, type Location, type Product } from "./content";
+import { productImages, productPath, type Category, type Faq, type Location, type Product } from "./content";
 
 export function JsonLd({ data }: { data: unknown }) {
   return <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(data).replace(/</g, "\\u003c") }} />;
@@ -66,12 +66,12 @@ export function productLd(p: Product, c: Category) {
     mpn: p.sku,
     category: c.title,
     description: [p.short, ...p.description].join(" "),
-    image: `${site.url}/og.jpg`,
+    image: productImages(p.slug).map((i) => `${site.url}${i.src}`),
     url: abs(productPath(p)),
-    brand: { "@type": "Brand", name: site.name },
+    brand: { "@type": "Brand", name: "Barco Products" },
     material: p.material,
     additionalProperty: [
-      { "@type": "PropertyValue", name: "Dimensions", value: p.dimensions },
+      ...(p.sizes.length ? [{ "@type": "PropertyValue", name: "Sizes", value: p.sizes.join("; ") }] : []),
       ...(p.weight ? [{ "@type": "PropertyValue", name: "Weight", value: p.weight }] : []),
       { "@type": "PropertyValue", name: "Mounting", value: p.mounting.join(", ") },
     ],

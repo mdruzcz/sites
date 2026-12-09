@@ -8,15 +8,15 @@ import { site } from "@/lib/site";
 export const metadata: Metadata = pageMeta({
   title: "About Us",
   description:
-    "Site Furnishings Direct supplies commercial benches, picnic tables, receptacles and bike racks from Thamesford, Ontario, with delivered quotes and spec sheets across Canada.",
+    "Site Furnishings Direct is an authorized Barco Products dealer in Thamesford, Ontario, supplying benches, picnic tables, receptacles and bike racks across Canada.",
   path: "/about",
 });
 
 const MATERIALS = [
-  { name: "Hot-dip galvanized steel", body: "Zinc-coated inside and out before powder coating, so a chip in the paint does not start rust. Used for frames, perforated seats and tables, receptacles and bike racks." },
-  { name: "Recycled plastic lumber", body: "Solid HDPE made from post-consumer plastic. Colour runs all the way through, so scratches do not show, and it never needs paint." },
-  { name: "Wood-plastic composite", body: "A blend of wood fibre and plastic with a real wood-grain look. Warm to the touch, splinter-free and low maintenance." },
-  { name: "Stainless steel", body: "For bike racks and coastal or high-salt sites where you never want to touch up a finish." },
+  { name: "Recycled plastic lumber", body: "Solid plastic boards made from recycled material. Colour runs all the way through, so scratches do not show, and it never needs paint or stain." },
+  { name: "BarcoBoard", body: "Injection-moulded polypropylene boards with a wood-grain texture. Lighter than solid lumber and unaffected by moisture." },
+  { name: "Thermoplastic-coated steel", body: "Expanded or perforated steel under a thick plastic coating that seals out rust, resists graffiti and stays cooler than bare metal." },
+  { name: "Powder-coated and galvanized steel", body: "Steel slat benches, receptacles and bike racks with a baked-on powder coat or a galvanized finish for heavy public use." },
 ];
 
 export default function AboutPage() {
@@ -34,11 +34,11 @@ export default function AboutPage() {
         <div className="wrap grid gap-12 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:gap-16">
           <div className="prose-sfd">
             <p className="lede">
-              {site.name} is an Ontario supplier of commercial site furnishings, based in Thamesford near London. We focus on the products people actually order most: benches, picnic tables, trash receptacles and bike racks.
+              {site.name} is an authorized Barco Products dealer based in Thamesford, Ontario, near London. We focus on the products people actually order most: benches, picnic tables, trash receptacles and bike racks.
             </p>
             <h2>Why a short catalogue</h2>
             <p>
-              Most site furnishing catalogues run to hundreds of models. Ours is deliberately short: the 20 products that cover nearly every park, school yard, campus, streetscape and commercial property. A short list means we know every product well, keep popular colours moving and can quote you quickly.
+              Most site furnishing catalogues run to hundreds of models. Ours is deliberately short: the 20 products that cover nearly every park, school yard, campus, streetscape and commercial property. A short list means we know every product well and can quote you quickly.
             </p>
             <h2>Who we work with</h2>
             <p>Municipal parks and public works departments, school boards, colleges and universities, property managers and condo boards, landscape architects, and the landscape and general contractors who install their designs.</p>
@@ -50,7 +50,7 @@ export default function AboutPage() {
           <div className="bg-[var(--soft)] p-7">
             <h2 className="h3 text-[1.1rem]">What you can count on</h2>
             <ul className="mt-4 space-y-3">
-              {["Delivered pricing within one business day", "Spec sheets for every product", "Accessible table options in every range", "Custom colours on project orders", "Delivery anywhere in Canada"].map((t) => (
+              {["Delivered pricing within one business day", "Spec sheets for every product", "Wheelchair-accessible table options", "Manufacturer guarantees up to 50 years", "Delivery anywhere in Canada"].map((t) => (
                 <li key={t} className="flex gap-2.5">
                   <Check /> {t}
                 </li>

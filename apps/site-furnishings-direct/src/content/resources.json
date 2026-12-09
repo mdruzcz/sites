@@ -1,0 +1,62 @@
+[
+  {
+    "slug": "park-bench-selection-guide",
+    "kind": "Selection guide",
+    "category": "benches",
+    "title": "Park Bench Selection Guide",
+    "metaTitle": "Park Bench Selection Guide",
+    "metaDescription": "How to choose a commercial park bench: materials, lengths, backs and arms, mounting, memorial plaques and how many benches a park or path needs.",
+    "summary": "Materials, lengths, mounting and memorial options, with a side-by-side comparison of every bench.",
+    "sections": [
+      { "heading": "Start with where it is going", "body": "A bench on a quiet trail has a different job from a bench at a bus stop. For parks, trails and memorial programs, recycled plastic is the usual choice because it needs no upkeep. For schools and sports fields, thermoplastic-coated steel gives the most seating for the budget. For streetscapes and plazas, a heavy steel slat bench looks the part and resists vandalism." },
+      { "heading": "How many benches", "body": "A common planning guide for paths and trails is a place to sit every 100 to 200 metres, and closer together near seniors' residences and hospitals. At playgrounds and splash pads, plan seating for the adults watching, in sight of the play area and ideally in shade." },
+      { "heading": "Placement and accessibility", "body": "Set benches on a firm, level pad beside the path, not on it. Leave a clear space about 0.9 m wide beside at least some benches so a wheelchair or stroller can sit alongside. Benches with backs and armrests are easier for older visitors to use." },
+      { "heading": "Memorial and donor benches", "body": "Recycled plastic and cast-frame benches are the most common choices for memorial programs because they look the same decades later. Engraved boards and bronze plaques are available on several models. Decide on a standard bench and plaque size before launching a program so every donation matches." }
+    ]
+  },
+  {
+    "slug": "picnic-table-selection-guide",
+    "kind": "Selection guide",
+    "category": "picnic-tables",
+    "title": "Picnic Table Selection Guide",
+    "metaTitle": "Picnic Table Selection Guide",
+    "metaDescription": "How to choose a commercial picnic table: shapes and seating, coated steel versus recycled plastic, accessible tables, umbrella holes and anchoring.",
+    "summary": "Shapes, seating, accessible tables and anchoring, with a side-by-side comparison of every table.",
+    "sections": [
+      { "heading": "Count seats first", "body": "Work out how many people need to sit at peak time, then choose shapes. Rectangular tables seat the most per dollar. Round, square and hex tables suit smaller groups and encourage conversation, which is why patios and campuses favour them." },
+      { "heading": "Plan accessible seating", "body": "In any group of tables, at least one should be wheelchair accessible, and it should be on a firm, level surface connected to the path. Accessible versions are available for the hex, square and walk-through tables." },
+      { "heading": "Match the material to the mess", "body": "Where food is served, thermoplastic-coated steel is hard to beat: spills drain through and the surface wipes clean. In natural settings, recycled plastic and BarcoBoard blend in better and feel warmer in cool weather." },
+      { "heading": "Portable or anchored", "body": "Tables in unsupervised public spaces tend to wander. Surface mounting keeps them where you planned and stops them being dragged onto grass. In campgrounds and event spaces, portable tables are often preferred so staff can regroup them." }
+    ]
+  },
+  {
+    "slug": "trash-receptacle-selection-guide",
+    "kind": "Selection guide",
+    "category": "trash-receptacles",
+    "title": "Trash Receptacle Selection Guide",
+    "metaTitle": "Trash Receptacle Selection Guide",
+    "metaDescription": "How to choose commercial outdoor trash receptacles: capacity, lids, liners, anchoring, recycling streams and where to place bins so they get used.",
+    "summary": "Capacity, lids, recycling streams and placement, with a side-by-side comparison of every receptacle.",
+    "sections": [
+      { "heading": "Size for your pickup schedule", "body": "Capacity should match how often bins are emptied, not just foot traffic. If a 32 gallon bin overflows before the next pickup, moving to 45 or 55 gallons usually costs less over a season than adding service runs." },
+      { "heading": "Put bins where people already are", "body": "Receptacles get used when they are in the natural path: at entrances and exits, beside seating, next to food service and at trailheads. A bin that is twenty steps out of the way will be ignored." },
+      { "heading": "Keep water and wildlife out", "body": "A rain bonnet or dome lid keeps rain out of the liner, which makes bags lighter and reduces odour. Smaller openings and side-load lids discourage birds and raccoons." },
+      { "heading": "Pair trash with recycling", "body": "Recycling works best when the trash and recycling openings are side by side and clearly labelled. A two-stream station does this in one footprint. A lone recycling bin tends to fill with trash." }
+    ]
+  },
+  {
+    "slug": "bike-rack-selection-guide",
+    "kind": "Selection guide",
+    "category": "bike-racks",
+    "title": "Bike Rack Selection Guide",
+    "metaTitle": "Bike Rack Selection Guide",
+    "metaDescription": "How to choose a commercial bike rack: capacity, rack styles, spacing, mounting and what municipal bicycle parking guidelines usually ask for.",
+    "summary": "Capacity, styles, spacing and mounting, with a side-by-side comparison of every rack.",
+    "sections": [
+      { "heading": "Work out the number of spaces", "body": "For new buildings, your municipal zoning bylaw may set a minimum number of bicycle parking spaces. For existing sites, count the bikes locked to fences and signposts on a fine day and add a third." },
+      { "heading": "Choose a style", "body": "Wave racks support the bike frame and suit visible, short-term parking. Grid racks pack in the most bikes per dollar and are the school standard. Low-profile wheel-slot racks suit secure bike rooms. If the rack is for a development approval, check whether your municipality requires a frame-supporting style." },
+      { "heading": "Leave room around the rack", "body": "Allow about 1.8 m of depth for a parked bike and a 1.5 m aisle behind it. Keep racks at least 0.6 m from walls and curbs so both sides can be used, and place them within sight of the entrance." },
+      { "heading": "Anchor it", "body": "Surface-mount racks bolt to a concrete pad. In-ground racks are set in concrete for the most secure install. Portable racks suit events and sites where the rack needs to move for snow clearing." }
+    ]
+  }
+]

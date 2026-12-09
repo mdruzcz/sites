@@ -1,7 +1,7 @@
+import Image from "next/image";
 import Link from "next/link";
-import { productPath, productsIn, type Category, type Faq, type Product } from "@/lib/content";
+import { categoryImages, hasTag, productImages, productPath, settingImage, type Category, type Faq, type Img, type Product, type Setting } from "@/lib/content";
 import { phoneHref, site } from "@/lib/site";
-import { ProductArt } from "./product-art";
 
 export function Headline({ title, accent, as = "h2", size = "h2", className = "" }: { title: string; accent?: string; as?: "h1" | "h2" | "h3"; size?: "h1" | "h2"; className?: string }) {
   const Tag = as;
@@ -24,6 +24,15 @@ export function SectionHead({ eyebrow, title, accent, text, center = true }: { e
         </div>
       )}
       {text && <p className="lede mt-5">{text}</p>}
+    </div>
+  );
+}
+
+/** next/image with the blur-up placeholder and a shimmer behind it while loading. */
+export function Photo({ img, alt, sizes, priority = false, fit = "cover", className = "" }: { img: Img; alt: string; sizes: string; priority?: boolean; fit?: "cover" | "contain"; className?: string }) {
+  return (
+    <div className={`relative overflow-hidden ${fit === "cover" ? "shimmer" : ""} ${className}`}>
+      <Image src={img.src} alt={alt} fill sizes={sizes} priority={priority} quality={75} placeholder="blur" blurDataURL={img.blur} className={fit === "cover" ? "object-cover" : "object-contain"} />
     </div>
   );
 }
@@ -56,17 +65,43 @@ export function Breadcrumbs({ items }: { items: { name: string; path: string }[]
   );
 }
 
-/** Square catalogue tile with drawing, name and model number, like a product grid card. */
-export function ProductCard({ p, badge, onSoft = false }: { p: Product; badge?: string; onSoft?: boolean }) {
+const BADGES: { tag: Parameters<typeof hasTag>[1]; label: string; cls: string }[] = [
+  { tag: "best-seller", label: "Best seller", cls: "bg-[var(--accent)] text-white" },
+  { tag: "quick-ship", label: "Quick ship", cls: "bg-[var(--ink)] text-white" },
+  { tag: "value", label: "Value pick", cls: "bg-[#2f6b4f] text-white" },
+];
+
+export function Badges({ p, max = 2 }: { p: Product; max?: number }) {
+  const list = BADGES.filter((b) => hasTag(p, b.tag)).slice(0, max);
+  if (!list.length) return null;
+  return (
+    <span className="flex flex-wrap gap-1.5">
+      {list.map((b) => (
+        <span key={b.tag} className={`px-2 py-1 text-[0.62rem] font-semibold uppercase tracking-[0.12em] ${b.cls}`}>
+          {b.label}
+        </span>
+      ))}
+    </span>
+  );
+}
+
+/** Square catalogue card: product photo on white, model number, name and one line. */
+export function ProductCard({ p }: { p: Product }) {
+  const img = productImages(p.slug)[0];
   return (
     <Link href={productPath(p)} className="group flex h-full flex-col">
-      <div className={`relative grid aspect-square place-items-center transition-colors ${onSoft ? "bg-white group-hover:bg-[#fbfbfc]" : "bg-[var(--soft)] group-hover:bg-[#efeef2]"}`}>
-        <ProductArt art={p.art} label={`${p.name} drawing`} className="w-[86%] transition-transform duration-500 group-hover:scale-[1.04]" />
-        {badge && <span className="absolute left-3 top-3 bg-[var(--accent)] px-2 py-1 text-[0.65rem] font-semibold uppercase tracking-[0.12em] text-white">{badge}</span>}
-        {p.ada && <span className="absolute right-3 top-3 border border-[var(--ink)] bg-white px-2 py-1 text-[0.62rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink)]">Accessible</span>}
+      <div className="relative aspect-square border border-[var(--line)] bg-white transition-colors group-hover:border-[var(--ink)]">
+        {img && (
+          <div className="absolute inset-3">
+            <Photo img={img} alt={`${p.name} (${p.sku}), ${p.material.toLowerCase()}`} sizes="(min-width: 1280px) 290px, (min-width: 1024px) 31vw, (min-width: 480px) 46vw, 92vw" fit="contain" className="h-full w-full" />
+          </div>
+        )}
+        <span className="absolute left-3 top-3">
+          <Badges p={p} />
+        </span>
       </div>
       <div className="flex flex-1 flex-col pt-4">
-        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-[var(--muted)]">{p.sku}</p>
+        <p className="text-[0.7rem] font-semibold uppercase tracking-[0.16em] text-[var(--muted)]">Model {p.sku}</p>
         <h3 className="h3 mt-1 group-hover:text-[var(--accent-ink)]">{p.name}</h3>
         <p className="mt-1.5 text-[0.88rem] leading-snug text-[var(--muted)]">{p.short}</p>
         <span className="mt-3 text-[0.75rem] font-semibold uppercase tracking-[0.12em] text-[var(--ink)] underline decoration-[var(--accent)] decoration-2 underline-offset-[6px]">View details</span>
@@ -75,25 +110,25 @@ export function ProductCard({ p, badge, onSoft = false }: { p: Product; badge?: 
   );
 }
 
-export function ProductGrid({ items, badgeFirst = false, onSoft = false }: { items: Product[]; badgeFirst?: boolean; onSoft?: boolean }) {
+export function ProductGrid({ items }: { items: Product[] }) {
   return (
     <ul className="grid grid-cols-1 gap-x-6 gap-y-10 min-[480px]:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4">
       {items.map((p) => (
         <li key={p.sku}>
-          <ProductCard p={p} onSoft={onSoft} badge={badgeFirst && p.rank === 1 ? "Best seller" : undefined} />
+          <ProductCard p={p} />
         </li>
       ))}
     </ul>
   );
 }
 
-/** Category tile: the lead product drawing over a name band. */
+/** Shop by Category tile: cut-out product photo over the category name. */
 export function CategoryTile({ c }: { c: Category }) {
-  const lead = productsIn(c.slug)[0];
+  const img = categoryImages(c.slug).tile;
   return (
     <Link href={`/${c.slug}`} className="group block">
-      <div className="grid aspect-[3/2] place-items-center bg-[var(--soft)] transition-colors group-hover:bg-[#efeef2]">
-        {lead && <ProductArt art={lead.art} label={`${c.name} category`} className="w-[78%] transition-transform duration-500 group-hover:scale-[1.05]" />}
+      <div className="bg-[var(--soft)] p-4 transition-colors group-hover:bg-[#ececf0]">
+        <Photo img={img} alt={`${c.title} category`} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" fit="contain" className="aspect-[2/1] mix-blend-multiply" />
       </div>
       <div className="flex items-center justify-between gap-3 border-b-2 border-transparent py-3 group-hover:border-[var(--accent)]">
         <h3 className="text-[1.05rem] font-semibold uppercase tracking-[0.08em] text-[var(--ink)]">{c.name}</h3>
@@ -102,6 +137,22 @@ export function CategoryTile({ c }: { c: Category }) {
         </span>
       </div>
       <p className="text-[0.88rem] text-[var(--muted)]">{c.card}</p>
+    </Link>
+  );
+}
+
+/** Shop by Setting tile: lifestyle photo with the setting name over a dark gradient. */
+export function SettingTile({ s }: { s: Setting }) {
+  return (
+    <Link href={`/settings/${s.slug}`} className="group relative block overflow-hidden">
+      <Photo img={settingImage(s.slug)} alt={`Site furnishings for ${s.name.toLowerCase()}`} sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="aspect-[4/3] transition-transform duration-700 group-hover:scale-[1.04]" />
+      <span className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent" aria-hidden />
+      <span className="absolute inset-x-0 bottom-0 flex items-end justify-between gap-3 p-5">
+        <span className="text-[1.15rem] font-medium leading-tight text-white">{s.name}</span>
+        <span className="grid h-9 w-9 shrink-0 place-items-center rounded-full bg-white text-[var(--ink)] transition-colors group-hover:bg-[var(--accent)] group-hover:text-white" aria-hidden>
+          →
+        </span>
+      </span>
     </Link>
   );
 }

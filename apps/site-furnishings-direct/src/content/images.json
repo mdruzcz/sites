@@ -1,0 +1,488 @@
+{
+ "products": {
+  "sterling-benches": [
+   {
+    "src": "/images/products/sterling-benches-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAoAA4BaJZwAAvyQ+eZhrQAA/vdcGIYh3+VqBOa5ySSAGf7+4VFs0WEUg3w+Nu1Iw/rBDsV4DWc8RwAAAA=="
+   },
+   {
+    "src": "/images/products/sterling-benches-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAoAA4BaJYgCdADGlJ6YAAD7tV84Ie25Gv4fk9MU4RWF9AT5dqHYAIwdAEoLlHVUkHHOnMRJCZxl4RAMZtQWaVQ1pjCLBqUYxJ3H/SUAAA=="
+   },
+   {
+    "src": "/images/products/sterling-benches-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAACwAQCdASoQAAoAA4BaJZwAAueJIfnAAP72S7pUrg0LyHJbhsrO2h5KkNnxWAXlhoxscfYbEIAAAA=="
+   }
+  ],
+  "georgetown-benches": [
+   {
+    "src": "/images/products/georgetown-benches-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAoAA4BaJQBOgB8w9aj4WKwAAP72aDUJXmF1ZD1FCxMCq8B44wOIXa9sDxvofEJAtSQTv6D7+C3ra5Rc2boa9v1hQA2B1cl9lSccAAA="
+   },
+   {
+    "src": "/images/products/georgetown-benches-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJaACdAEG9hgKUwAA+gqAIMDuUB8rpOjTwr/H+VO1FWUwm2I6xV09UbWBnJBowj7eDsNtxb6uDZG1kgpZkAAA"
+   },
+   {
+    "src": "/images/products/georgetown-benches-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAACQAgCdASoQAAoAA4BaJQBOiP/xa3PBG/Imn6xxQAD++LoWK/dk1bAnihtgnYD8qrdO+2ptu3147sGGk1gsnZjFBcN0QVNKJ5OlRgc/ki+t5IjkSId7rqHNG1jWgh9GZbRk65jIgAA="
+   }
+  ],
+  "cassidy-arched-back-bench": [
+   {
+    "src": "/images/products/cassidy-arched-back-bench-1.webp",
+    "w": 340,
+    "h": 295,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAA4AA4BaJaQAAuSD2B49iAAA/vgZ54APcFP8luugIo7A/MqogPkojv4QH8AOkfZH1tQyFwv8yw0dODhmbJFF2AAAAA=="
+   },
+   {
+    "src": "/images/products/cassidy-arched-back-bench-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAoAA4BaJaACdADcTx1VYEIAAM4pc/QkVjECFjtH1PPHFf3uL5vE+4fbTl42eoP8ZntBWt9wNVI1CEO/XnTxfBYzs4Uhrsno8UE8Gx3gAA=="
+   },
+   {
+    "src": "/images/products/cassidy-arched-back-bench-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAoAA4BaJZQCdAELTxvkYHUAAPlbZudfaiNnxWF1f7IYSPN0cfJ/yM7h85Y74PLavkkUXZ6uh/lEPowEQcBkZRfaAAAA"
+   }
+  ],
+  "supersaver-outdoor-benches": [
+   {
+    "src": "/images/products/supersaver-outdoor-benches-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAwAgCdASoQAAoAA4BaJYwCdH8AGObQcyJNAAD+914QjS9TMQpJIhlsT/XT92x6ukk/UrtPz2XcurfTP3FDBxIo/ZglLeKDvihG65COhkZs6VAA"
+   },
+   {
+    "src": "/images/products/supersaver-outdoor-benches-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAoAA4BaJQBWAB6WV8+1nAAA/tq7Q8De6oIW31ws6g24oXBBr8dBiPyrspPEBMbbQ5ZNAylbTmL9bC1YsGV4JW+AAA=="
+   },
+   {
+    "src": "/images/products/supersaver-outdoor-benches-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAABQAgCdASoQAAoAA4BaJbACdDiMwTuflWdXR9QA/puzDuKLtdmYpZRKuMB7iW4jTkhnTpL6zyK0FfXQaVLTxWmYmLC8Fwqvzkw6F5kWO9RbW/lqYQ+v5fpOdG3PhwmRhyK4ZI3Pj8ddcRl3c2AAAA=="
+   }
+  ],
+  "silhouette-benches": [
+   {
+    "src": "/images/products/silhouette-benches-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAwAgCdASoQABAAA4BaJZwAD5LQbD7CIeoQAAD++LBbteAMDaAIEucakBWxMfFs9YklxaQgA2xxK1ldzWMBg8nABrPRAWuux23hvbLUgbgkFj6Xo8AAAA=="
+   },
+   {
+    "src": "/images/products/silhouette-benches-2.webp",
+    "w": 630,
+    "h": 376,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACwAQCdASoQAAoAA4BaJbAC7AEHMU4AAP6o48WCwDtYLMlm0XXSrbhZrkkzZzNZDYaZCHdubZnQECjzc8gr0gq+2z7tXjX7uAIfOtIZTcqRwAAA"
+   },
+   {
+    "src": "/images/products/silhouette-benches-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAADQAQCdASoQAAoAA4BaJZQAAu0KFt4GQAD+9VmyBmqXnz+T02Hk8CvpKrJwqKl0bW8Db5pkvVa+0YeGNoVnwAAA"
+   }
+  ],
+  "the-city-series-benches": [
+   {
+    "src": "/images/products/the-city-series-benches-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAoAA4BaJQBYdh8mzBRTzAAA/vc+oAzAPzojGXSxQ07nE3u4jjpufy99uK949EnTzgW7jrgHpzPMkigqmyU+z1ZNCypP4c/v4AAA"
+   },
+   {
+    "src": "/images/products/the-city-series-benches-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAoAA4BaJYgCdAELY+LXnZDgAMs9hmVLJddWz3XaMCupSsQRhtL5GlxpuDlXpCXSDc8wXc3Nz5B/Edw3a8F6OnCZdBVfxBChlZAA"
+   },
+   {
+    "src": "/images/products/the-city-series-benches-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAAAQAgCdASoQAAoAA4BaJbACdADR6u721/wAAP7g2zldfBfPVgKlZ+VC9EKOkbtKXCVOpqZvn1o5K2xoQuCOmx7Y6BmXwNxrh8w/GL6UaalbldR/pVMCXusdA537FH5p/dEFGGDMm4SjKyd3dHIkTAAA"
+   }
+  ],
+  "supersaver-commercial-round-picnic-table": [
+   {
+    "src": "/images/products/supersaver-commercial-round-picnic-table-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnwAAABXRUJQVlA4IHAAAABQAgCdASoQAAoAA4BaJZACdAYq1gKmMH+qLsAA/vVZsgXiN4eUuNftNW5c3jfPyq9Ut8c0kESjKZTFdkf1rVlpGfsYofqh7znmT/tyLjsTglYrVQKWnZXG4u6qrF0IIqqaXFTuzJpf0jYHH48CqAAA"
+   },
+   {
+    "src": "/images/products/supersaver-commercial-round-picnic-table-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAoAA4BaJbACdAD1cUVWvcgA2/+y7nuZLmqcz95/u7lSzruP+/mxFnedSC8fyuLuBlXR0u5MFxcXr3qz9eaD6pn/zO3dsiOY8s9YJbnM/c86T7TV6AAA"
+   },
+   {
+    "src": "/images/products/supersaver-commercial-round-picnic-table-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAwAgCdASoQAAoAA4BaJaQAD42OnOuAC+gToADOJWf/q5iu0Nj8v+N8N3+ATzpfgafEzvd9WuQmB1e4uVyUeOiIH+clR3VwdDOlYuBT75myjXAAAAA="
+   }
+  ],
+  "hex-table": [
+   {
+    "src": "/images/products/hex-table-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAoAA4BaJYgCdAYuHlVlmJMAAP7374dztDFGQxWSbLeu5XV6nsBBclxBH1H4ZetV7J3aO3ZT++2K2c1sPhj/fgZ0mOqeScr5eIZrElnouDlhC55wAA=="
+   },
+   {
+    "src": "/images/products/hex-table-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAAAQAgCdASoQAAoAA4BaJbAC7AYtVVsX63gAAP55JBJ3mJcjoyxJcntpFecQ5pk5zbZamgZPKwUcjwTZbjh+ieiUboEtFfGF5fXFzeTyrUhQAA=="
+   },
+   {
+    "src": "/images/products/hex-table-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwAgCdASoQAAoAA4BaJagCdAYsjjTJbFpSAAD94v8x3YqN5Ne47/PaKH8Uq6NcKD2uFeI1K1PVsn+33KK7kh7XDm6FQhJqDPaAILUBywwgBTRH1sCuxUvdomGit/lelGaBwXhAl9VEWOFcE7JxKHcKUuCcAAAA"
+   }
+  ],
+  "barcoboard-square-picnic-tables": [
+   {
+    "src": "/images/products/barcoboard-square-picnic-tables-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAoAA4BaJZgCdAD0lJ4WwgFgAP71WTAjxuaJtN/GQmcOafBt9ZOt8BV4ZacROgtIatz1xYEAXAo5TzfWS5iALPHuVxR3OudA+S2kTwRQMANCJECHAAAA"
+   },
+   {
+    "src": "/images/products/barcoboard-square-picnic-tables-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAoAA4BaJaACdAEOJCK+AAD33GhT6Yl1L1Le4go8SebnHCEtqYDZcv8IQ4zeM4dchjkzsr7+5aB5cYAAAA=="
+   },
+   {
+    "src": "/images/products/barcoboard-square-picnic-tables-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAwAgCdASoQAAoAA4BaJZACdAYvrS//kyf+gAD++Bnhfd1FgLxcoMnK7Ae+Ww3nNgyuNQNzsskTJOBLSvgGsjbzNQGiqb1jP9m+yecRkal9GO1EK7MtnXo2fGvVwwHjHf6cpnHYC1MG2CpyyKgfgLYt+PXSgAAA"
+   }
+  ],
+  "barcoboard-walk-thru-tables": [
+   {
+    "src": "/images/products/barcoboard-walk-thru-tables-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAADwAQCdASoQAAoAA4BaJQBOgMVzoCTR9AAA/vc+laAYJYF8ZUYmLy+kqaphPqmMlp3nuXy8xVN8IdcY1hmNecMCjjdNC5tfrALllWQpc94crmMJ9AtTgk0ySgAcIANgUAaUxsPCYAAAAA=="
+   },
+   {
+    "src": "/images/products/barcoboard-walk-thru-tables-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoQAAoAA4BaJQBOj+AQUpjKsr9Dz5AA+wXkwGqaRhzLmrni2TBXavCpTKkeMdKNC1SPB3PxAklcxWyex/OqePbLHQS+EG6E55/gAAAA"
+   },
+   {
+    "src": "/images/products/barcoboard-walk-thru-tables-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwAgCdASoQAAoAA4BaJQBOgMXcuaICY9r4AAD+9VhjS+R3/xsXLby3lwdO2e92E1BHpHn+5IZg+cdMi4TzVPhV3wG/czrZSZ4VtjiqI9KKRJefjefJWkjbhXQlLUG5vOH8U8O1C3EVhb2CNmgK5K0t0vDAAA=="
+   }
+  ],
+  "supersaver-commercial-rectangular-picnic-tables": [
+   {
+    "src": "/images/products/supersaver-commercial-rectangular-picnic-tables-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwAgCdASoQAAoAA4BaJQBOiP/xa6+LdzBpp+oAAP72SrQzlfGekQr8SClAYxTqJPGOWpt97AcD/47Jw3wsIB4/jg8AgKPcTRB5+Kt2hz+YZZ2w3MBczG1lQPOcZImjaNgWNyG14AA="
+   },
+   {
+    "src": "/images/products/supersaver-commercial-rectangular-picnic-tables-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAQCdASoQAAoAA4BaJbACdAD1cUVWvcgA2/+y7nuZLmqcz95/u7lSzruP+/mxFnedSC8fyuLuBlXR0u5MFxcXr3qz9eaD6pn/zO3dsiOY8s9YJbnM/c86T7TV6AAA"
+   },
+   {
+    "src": "/images/products/supersaver-commercial-rectangular-picnic-tables-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAABwAgCdASoQAAoAA4BaJZgCdH8AgqiyifKXUVMAAP74ujbv7qA/d1L6NbQGKG/GgPCWrWPmgyK5Guky37RNjlbpWHU9R3g+GypT/QS0o1r6cyX+qeM7GtTnRLI4AAAA"
+   }
+  ],
+  "cassidy-receptacles": [
+   {
+    "src": "/images/products/cassidy-receptacles-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAADwAQCdASoQABAAA4BaJZwAAxbIp5vXkgAA/vKQMSfgZW2vvQRoac9+dl0gyB8Gu8o1Gtr3ledHIbNjiK31kZrbYfnq24fZypyj4siN7fTb45RlJoIhYndQIAA="
+   },
+   {
+    "src": "/images/products/cassidy-receptacles-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAADwAQCdASoQAAoAA4BaJZwAAsZM9Y+3mAAA/vi6ciBJa/Vh+376BFp/QimrhSLz1+vzBOqcj91HMQvRkt2fnma20AA="
+   },
+   {
+    "src": "/images/products/cassidy-receptacles-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAACwAQCdASoQAAoAA4BaJYwAAh+hm/+QAP74unKvJ0LpkGEe1eeYXPRymJaLM11CLW+TyS0u1xlxSHZMjVZCZyfpgVwKoYoAAAA="
+   }
+  ],
+  "supersaver-receptacles": [
+   {
+    "src": "/images/products/supersaver-receptacles-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAAAwAgCdASoQAAoAA4BaJYwCdH8AFN7RBaG6AAD++LnDc8JdT4iGf8iaURPuojKMnHyBBYVZqoBZRabtLUeAcNsoS1vNohAA"
+   },
+   {
+    "src": "/images/products/supersaver-receptacles-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADwAQCdASoQAAoAA4BaJQBWAB6WV8+1nAAA/tq7Q8De6oIW31ws6g24oXBBr8dBiPyrspPEBMbbQ5ZNAylbTmL9bC1YsGV4JW+AAA=="
+   },
+   {
+    "src": "/images/products/supersaver-receptacles-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAoAA4BaJYgCdH8AFXL5osAAAP74uK5gW80foICVQXhX+/NR0MF1FUQqwygKBFWNig/HttZtVJbcUtWMsMETzKwRhdl7oyT54RkgAAA="
+   }
+  ],
+  "basic-square-receptacles": [
+   {
+    "src": "/images/products/basic-square-receptacles-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAABQAgCdASoQABAAA4BaJZwAD5LQgCv/ggv60kAA/vJzSOyvHeKysvsOWgaHFcMAc/h1Aaz8tibh2wPpePtV3dQQaF49OmDI3W2ubBQyL5aTD1PHaRz/yA/Ho36OuBi1p9J72VYb72A4AA=="
+   },
+   {
+    "src": "/images/products/basic-square-receptacles-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAAAwAgCdASoQAAoAA4BaJQBOgMXc3kJEV7AAAAD++BnhP4vKqMUVmWZM1PliCW9R+H4FO8qvbPVUhHXrr2JgXfGzbzxrqBtx+FhlyRHqER7h/5M0HunzB//7+LtsRkzhTGZqqeAA"
+   },
+   {
+    "src": "/images/products/basic-square-receptacles-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADwAQCdASoQAAoAA4BaJZQCdADdAXKmTgAA9r95q95fI30Ah1Hq7e4Zy7KFkZsParPNJTyOQxqR89iGNhCg4Tvd4d0AAA=="
+   }
+  ],
+  "double-side-load-recycling-container-with-side-access-doors": [
+   {
+    "src": "/images/products/double-side-load-recycling-container-with-side-access-doors-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQAAoAA4BaJYgCdAD1eO/dAM1AAP5rYFesMJj9fkUtFUGAnvlUO0P70dbNHf4BGdVu3j8wINAixBQ3djRCtxb5kzbBbSNXlDAKDFcvpKAAAA=="
+   }
+  ],
+  "recycled-plastic-slat-design-round-receptacles": [
+   {
+    "src": "/images/products/recycled-plastic-slat-design-round-receptacles-1.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAoAA4BaJQBOj+ACNWKNSBYwAP74uiqvHuWoAHKoWeQqbo2i/1Vq6aHFfiTq+kcRxmot8CbR07d8VSQ0DD50SDA2gAAA"
+   },
+   {
+    "src": "/images/products/recycled-plastic-slat-design-round-receptacles-2.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAoAA4BaJQBdgCKVIBHnJmGAAP5J+QmOm+p8qOJpvdALli5jvvWjXfVt+DpRDLu8suDmW+468Zuipy5J2x248eimXVbxvFwjNAAA"
+   },
+   {
+    "src": "/images/products/recycled-plastic-slat-design-round-receptacles-3.webp",
+    "w": 1400,
+    "h": 834,
+    "blur": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAAAQAgCdASoQAAoAA4BaJYgAD5LOL0duc+wAAP70FPh/vEMiMLr/r6F/GWGyPudmNtWNL8PDFawKrJvmMBM1ZIDKih/yamWN8zdvpXxBo/nX6b6QwRne2EViwPfjUwnZGngT+mtA3M6/IM6g2AA="
+   }
+  ],
+  "park-it-bike-racks": [
+   {
+    "src": "/images/products/park-it-bike-racks-1.webp",
+    "w": 1400,
+    "h": 1400,
+    "blur": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAQCdASoQABAAA4BaJaQAAuTs5RwAAP74sVMHctGPpgWCtYUKdT9Tp62L/W/8Ddf/Y/4En4qJSQh+rLqdWuV+OuQcfeRV/MgdT4Fj4AAAAA=="
+   },
+   {
+    "src": "/images/products/park-it-bike-racks-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRk4AAABXRUJQVlA4IEIAAAAQAgCdASoQAAoAA4BaJaQAD4iwcCVb2yoAAP73IJnSRYAHeBpv2ig6TX0CbxxZujslrrapA1lb6YlGSriL7Q8IAAA="
+   },
+   {
+    "src": "/images/products/park-it-bike-racks-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADwAQCdASoQAAoAA4BaJZgCdAEQ9oGrVAAA/uoA9kHynos7yJkqTtg3ZqHMeIBC3a2KUreUqy0L6E++lvQ595AS+6vUc0AA"
+   }
+  ],
+  "curve-it-bike-racks": [
+   {
+    "src": "/images/products/curve-it-bike-racks-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlYAAABXRUJQVlA4IEoAAADQAQCdASoQABAAA4BaJaQAAupywZBuAAD++LG4o40TpLbZGCF2GABwsSulywzYwOnOGtGVRf22tIIsz8WX17AeYQbQuCsICLAAAA=="
+   },
+   {
+    "src": "/images/products/curve-it-bike-racks-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlQAAABXRUJQVlA4IEgAAADwAQCdASoQAAoAA4BaJaQAD4uw3H+jzAAA/vc+lMro3RNdIQE+IQ33TUDTnj4nmTe99XhhQAL5DLJbORQXEvlLT8etViAIAAA="
+   },
+   {
+    "src": "/images/products/curve-it-bike-racks-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAADwAQCdASoQAAoAA4BaJZQAAjeQPJFNRQAA/rXqscbJde4fk698GfhKKPxfIbhnbBvGGrlafxYFPohLvl2Go1c7veDUp5NkGEXSzAAA"
+   }
+  ],
+  "traditional-powder-coated-bike-racks": [
+   {
+    "src": "/images/products/traditional-powder-coated-bike-racks-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQABAAA4BaJaQAD5GwZoaErpQAAP74sFgMWSvdq4I/OjVRnVBecbv/cWcKS1gy5sj/lOgmLMH4fNOeP08g9u4UoMHEAAAA"
+   },
+   {
+    "src": "/images/products/traditional-powder-coated-bike-racks-2.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACwAQCdASoQAAoAA4BaJaQAAudcL0AAAP71BxqHNRKXpM+v77UhdWNDoFJl937UOFhCFHN599VIAAAA"
+   },
+   {
+    "src": "/images/products/traditional-powder-coated-bike-racks-3.webp",
+    "w": 630,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAoAA4BaJaQAAxZG+GMIAAD+8Bt4U9OLUbD4UKgrT5ArNbRRl/gZvKHCSji30Yl9aci/nH8kMbnIR9gdMADWD+TztYAAAAA="
+   }
+  ],
+  "simple-recycled-plastic-bike-racks": [
+   {
+    "src": "/images/products/simple-recycled-plastic-bike-racks-1.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQAgCdASoQABAAA4BaJaQAAudN6bmcosAAAP73XiIJUyEkMB7CZmGRrTg7NujDMo0xgFliMfbFad6HIXmUbSPSjTw5JwtSnJ+EAcm7RvjRlgt4w+1EZlL7FffcKG5iAAA="
+   },
+   {
+    "src": "/images/products/simple-recycled-plastic-bike-racks-2.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAADwAQCdASoQABAAA4BaJaQAD5SwcDs8WRgA/vZrc0VVdhknsG1V6ndrj1MHKzUACkvgnsJ+lUG96frCs/CrjAbOlkQfiO0kev68wcWy101TMxnF9rme08ezrHntYS6yEMATE6g4AAA="
+   },
+   {
+    "src": "/images/products/simple-recycled-plastic-bike-racks-3.webp",
+    "w": 375,
+    "h": 375,
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAABQAgCdASoQABAAA4BaJaQAEQAKPBZ9qI4vzAAA/vi6U47qv5dc7X/j0+icvK8B5UqC7oOXfvvq+3rvw03s6xSjTVmRnR/H9wMguxRfTbTrH59G+OXhW0Cw5u5T+DeR9aQAUgn/mHYa96qy16Lhgce2YAAAAA=="
+   }
+  ]
+ },
+ "settings": {
+  "parks-recreation": {
+   "src": "/images/settings/parks-recreation.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAACQAQCdASoQAAwAA4BaJagCdABwaMAA+DBTnF8yl2fhoq/jiM25gRN2YcvtBlRq6SA9n+8yT93AWkEDZz7WFv8Mhba3DbemGBJtcbRsvhtbgFgA"
+  },
+  "schools-campuses": {
+   "src": "/images/settings/schools-campuses.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAAAQAgCdASoQAAwAA4BaJYgCdAEDGE32k6QAAP7aKQJijYZW3ZYbSdekq6c1AMisCgha0Hbk3qXcZbV9QXJRVIk38sQw0lP+X1JCuGZeaVDVPET7hvdUdagER74AAA=="
+  },
+  "commercial-facilities": {
+   "src": "/images/settings/commercial-facilities.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADQAQCdASoQAAwAA4BaJbACsAELPjyWAAD+v8fWjbQ6QHpjnIQ0AUA9QRBG4BExbKueJhqwi08TJpqnjNJNh2xLMYSyysUpqiVeNaGgAAA="
+  },
+  "condos-communities": {
+   "src": "/images/settings/condos-communities.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAQCdASoQAAwAA4BaJQBOgCB9PCQvVoAA/ieekvCB7esHocmIBzZFXGYBLuJv41WTBz42/8K2Wif+igR01zbK3mcaLPcSfCeCubGaz/CESRBC593ZTAnfIyaFdAVoGiAAAA=="
+  },
+  "campgrounds-resorts": {
+   "src": "/images/settings/campgrounds-resorts.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJaACdADp/OqP4AAA/r5ZVdx86PNO/gP9syFXNBf5daUqeF81tK67uEt6q0PpJtsFXMiN5Dap4hGXlu+Dy2jVS/QjsoAA"
+  },
+  "outdoor-dining": {
+   "src": "/images/settings/outdoor-dining.webp",
+   "w": 800,
+   "h": 600,
+   "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAwAA4BaJbACdAYuvitJgSfbuAD4Lufibs1YL5bAL54KuMdSu9sGS8/ilxUwCv0gRmWakK7zvppCPb0bTWDKuXQObHIIeYOZOak60d/qy7CMYOsyL0fYAAA="
+  }
+ },
+ "categories": {
+  "benches": {
+   "hero": {
+    "src": "/images/categories/benches-hero.webp",
+    "w": 900,
+    "h": 600,
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAAAQAgCdASoQAAsAA4BaJZACdADjYuk+EVQAAPWXwwEoMAswlko4+yj6jofW1TY2HK4ALZU8CdHuE3BPJ7bdmCMTEyp0EJAGfffdzQdvXDXMsKGiAAA="
+   },
+   "tile": {
+    "src": "/images/categories/benches-tile.webp",
+    "w": 480,
+    "h": 240,
+    "blur": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAADQAQCdASoQAAgAA4BaJZwAD4ruwhMPYAD+9mgKyoW6YXjOky+YD3H9ni8VOttvTST5Od3J3X5+rOEEAWkT7KQHNsCAAA=="
+   }
+  },
+  "picnic-tables": {
+   "hero": {
+    "src": "/images/categories/picnic-tables-hero.webp",
+    "w": 800,
+    "h": 600,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJZACdAYvru9LBqVIAP1ON8QNFO0qkC9lgRSFWatbJ/gcp8cJFGSXtXLNnIQC5NiPVigqJcg/cHFvs3/uKpd6iq8JIUYeQHKhcW/Wnaz3VAAA"
+   },
+   "tile": {
+    "src": "/images/categories/picnic-tables-tile.webp",
+    "w": 480,
+    "h": 240,
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAwAgCdASoQAAgAA4BaJQBOgMW55b1zIfFwAAD+9mppcoxW0P2Sz9eXqDodJUjize+QI0/K3gKtJym0/GXl8bvLmSLBThewhvb+/qc7ovtWDJGRrdKUcZ4kEVcYHezx4AA="
+   }
+  },
+  "trash-receptacles": {
+   "hero": {
+    "src": "/images/categories/trash-receptacles-hero.webp",
+    "w": 800,
+    "h": 600,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoQAAwAA4BaJbACdAYuvWc1XokAAP6jcNFYwqWTkYDCLgiizlSK+9yvlbDEG0KHFFUL5aozhGqNiB8XdsnXxyavw/G3yl2hUBJHk300u0SPYZ5Z066BxGT6e7FD/QqC6evIva5jOxAAAA=="
+   },
+   "tile": {
+    "src": "/images/categories/trash-receptacles-tile.webp",
+    "w": 480,
+    "h": 240,
+    "blur": "data:image/webp;base64,UklGRkYAAABXRUJQVlA4IDoAAACQAQCdASoQAAgAA4BaJaQAAh+inbAA/vi5w803vQNbUhn6Cd4UDbs2ML+6vDpvFTwz/4R1RvwXLQAA"
+   }
+  },
+  "bike-racks": {
+   "hero": {
+    "src": "/images/categories/bike-racks-hero.webp",
+    "w": 800,
+    "h": 600,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAQCdASoQAAwAA4BaJZgCdADGHF4wQQAA/KSZatkPovcEDjUoTkw/ALgjU/166ePlJMmb2lHZeSC1Q0HR0UHlpe0vXF3N+LttS6USZb6cAAAA"
+   },
+   "tile": {
+    "src": "/images/categories/bike-racks-tile.webp",
+    "w": 480,
+    "h": 240,
+    "blur": "data:image/webp;base64,UklGRlIAAABXRUJQVlA4IEYAAADQAQCdASoQAAgAA4BaJaQAAvem3m8JAAD+6I2ph6ePdA7HE8NgcUnZTz51ejwvAj+iVKqYB26qhklN/8aPYFkKfKnmAAAA"
+   }
+  }
+ }
+}
