@@ -28,8 +28,10 @@ function toE164(phone: string): string | undefined {
 
 export function pushConversion(event: string, value?: string, user?: UserData) {
   if (typeof window === 'undefined') return;
-  const w = window as unknown as { dataLayer?: unknown[]; gtag?: Gtag };
+  const w = window as unknown as { dataLayer?: unknown[]; gtag?: Gtag; umami?: { track?: (e: string, d?: object) => void } };
   if (Array.isArray(w.dataLayer)) w.dataLayer.push({ event, value });
+  // Umami (already loaded site-wide) gets the same named event for the dashboard.
+  try { w.umami?.track?.(event, value ? { value } : undefined); } catch { /* analytics blocked */ }
 
   const conv = CONVERSIONS[event];
   if (!conv || typeof w.gtag !== 'function') return;
@@ -104,4 +106,17 @@ export function getAttribution(): Attribution | undefined {
   } catch {
     return undefined;
   }
+}
+
+// ── Lead memory ─────────────────────────────────────────────────────────
+// Set after any successful lead so the seasonal popup never nags someone who
+// has already asked for a quote or joined the list.
+const LEAD_KEY = 'fl_lead_submitted';
+
+export function markLeadSubmitted() {
+  try { localStorage.setItem(LEAD_KEY, String(Date.now())); } catch { /* storage blocked */ }
+}
+
+export function hasSubmittedLead(): boolean {
+  try { return !!localStorage.getItem(LEAD_KEY); } catch { return false; }
 }

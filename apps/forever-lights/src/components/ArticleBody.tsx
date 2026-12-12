@@ -1,4 +1,5 @@
 import { Icon } from './icons';
+import { PhoneText } from './PhoneText';
 
 export type ArticleBlock =
   | { type: 'h2'; text: string }
@@ -21,14 +22,14 @@ function Block({ block }: { block: ArticleBlock }) {
     case 'h3':
       return <h3 className="text-xl font-bold text-ink mt-8 mb-3">{block.text}</h3>;
     case 'p':
-      return <p className="text-ink-soft leading-relaxed mb-5 text-[1.05rem]">{block.text}</p>;
+      return <p className="text-ink-soft leading-relaxed mb-5 text-[1.05rem]"><PhoneText text={block.text} /></p>;
     case 'ul':
       return (
         <ul className="space-y-2.5 mb-6">
           {block.items.map((item, i) => (
             <li key={i} className="flex items-start gap-3 text-ink-soft leading-relaxed">
               <span className="mt-1 w-5 h-5 rounded-full bg-accent/20 text-ink flex items-center justify-center shrink-0"><Icon.check size={12} strokeWidth={2.5} /></span>
-              <span>{item}</span>
+              <span><PhoneText text={item} /></span>
             </li>
           ))}
         </ul>
@@ -39,7 +40,7 @@ function Block({ block }: { block: ArticleBlock }) {
           {block.items.map((item, i) => (
             <li key={i} className="flex items-start gap-3 text-ink-soft leading-relaxed">
               <span className="mt-0.5 w-6 h-6 rounded-full bg-ink text-white text-xs font-bold flex items-center justify-center shrink-0">{i + 1}</span>
-              <span>{item}</span>
+              <span><PhoneText text={item} /></span>
             </li>
           ))}
         </ol>
@@ -52,7 +53,7 @@ function Block({ block }: { block: ArticleBlock }) {
               <span className="w-9 h-9 rounded-full bg-accent text-ink font-heading font-bold flex items-center justify-center shrink-0">{i + 1}</span>
               <div>
                 <h4 className="font-bold text-ink">{s.title}</h4>
-                <p className="text-ink-soft leading-relaxed mt-1 text-[15px]">{s.text}</p>
+                <p className="text-ink-soft leading-relaxed mt-1 text-[15px]"><PhoneText text={s.text} /></p>
               </div>
             </li>
           ))}
@@ -68,7 +69,7 @@ function Block({ block }: { block: ArticleBlock }) {
             <tbody>
               {block.rows.map((r, i) => (
                 <tr key={i} className="border-t border-line align-top">
-                  {r.map((c, j) => <td key={j} className={`px-4 py-3 ${j === 0 ? 'font-medium text-ink' : 'text-ink-soft'}`}>{c}</td>)}
+                  {r.map((c, j) => <td key={j} className={`px-4 py-3 ${j === 0 ? 'font-medium text-ink' : 'text-ink-soft'}`}><PhoneText text={c} /></td>)}
                 </tr>
               ))}
             </tbody>
@@ -79,7 +80,7 @@ function Block({ block }: { block: ArticleBlock }) {
       return (
         <aside className="my-8 rounded-2xl border border-accent/40 bg-tint px-6 py-5 flex gap-3">
           <span className="text-ink mt-0.5 shrink-0"><Icon.sparkles size={20} /></span>
-          <p className="text-ink leading-relaxed">{block.text}</p>
+          <p className="text-ink leading-relaxed"><PhoneText text={block.text} /></p>
         </aside>
       );
     default:

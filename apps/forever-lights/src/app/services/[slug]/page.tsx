@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { services, getService, getPhoto, serviceAreas, site, phoneHref, type Photo } from '@/lib/site';
 import { FinancingCallout } from '@/components/FinancingCallout';
 import { QuoteForm } from '@/components/QuoteForm';
+import { CostEstimator } from '@/components/CostEstimator';
 import { Breadcrumbs, PhotoImg, CheckList, CtaBand, SectionHeading } from '@/components/ui';
 import { ServiceIcon } from '@/components/ServiceIcon';
 import { Icon } from '@/components/icons';
@@ -69,6 +70,8 @@ export default async function ServiceDetailPage({ params }: Props) {
   const url = `https://${site.domain}/services/${service.slug}`;
   const heroPhoto = heroFor(service.slug);
   const related = (relatedKeys[service.slug] ?? ['bungalow-warm', 'red-white-night', 'blue-bungalow']).map(getPhoto);
+  // Residential roofline services can be priced by footage; commercial and repair jobs cannot.
+  const priceable = !['commercial-permanent-lighting', 'repairs-maintenance'].includes(service.slug);
 
   const jsonLd = [
     {
@@ -122,7 +125,7 @@ export default async function ServiceDetailPage({ params }: Props) {
             </div>
             <p className="mt-6 text-lg md:text-xl text-white/80 leading-relaxed max-w-2xl">{service.intro ?? service.description}</p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <a href="#quote" className="btn btn-primary btn-lg">Get a Free Quote</a>
+              <a href="#quote" className="btn btn-primary btn-lg">{priceable ? 'See My Price' : 'Get a Free Quote'}</a>
               <a href={phoneHref} className="btn btn-outline-light btn-lg"><Icon.phone size={20} /> {site.phone}</a>
             </div>
           </div>
@@ -165,13 +168,26 @@ export default async function ServiceDetailPage({ params }: Props) {
 
           {/* Sticky quote card */}
           <aside className="lg:col-span-5">
-            <div id="quote" className="lg:sticky lg:top-24 scroll-mt-24 card p-6 md:p-8 shadow-xl shadow-black/5">
+            {/* Home services lead with the instant price; commercial and repair jobs go straight to the short form. */}
+            <div id="quote" className={`${priceable ? '' : 'lg:sticky lg:top-24 '}scroll-mt-24 card p-6 md:p-8 shadow-xl shadow-black/5`}>
               <span className="eyebrow">Free site visit</span>
-              <h2 className="mt-3 text-xl md:text-2xl font-bold text-ink">Get your free quote</h2>
-              <p className="text-muted text-sm mt-1 mb-5">
-                We visit your property, measure the roofline and send a written quote. Usually within 24 hours.
-              </p>
-              <QuoteForm compact />
+              {priceable ? (
+                <>
+                  <h2 className="mt-3 text-xl md:text-2xl font-bold text-ink">See your price</h2>
+                  <p className="text-muted text-sm mt-1 mb-4">
+                    An installed price range for your home now, then a free site visit and written quote. Usually within 24 hours.
+                  </p>
+                  <CostEstimator variant="compact" source={`service-${service.slug}`} />
+                </>
+              ) : (
+                <>
+                  <h2 className="mt-3 text-xl md:text-2xl font-bold text-ink">Get your free quote</h2>
+                  <p className="text-muted text-sm mt-1 mb-5">
+                    We visit your property, measure the roofline and send a written quote. Usually within 24 hours.
+                  </p>
+                  <QuoteForm compact source={`service-${service.slug}`} />
+                </>
+              )}
               <p className="mt-4 text-xs text-muted text-center">{site.warranty} · Serving {site.region}</p>
             </div>
           </aside>

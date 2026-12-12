@@ -3,68 +3,29 @@
 import { useMemo, useState } from 'react';
 import Link from 'next/link';
 import { Icon } from './icons';
+import { QuoteForm } from './QuoteForm';
+import {
+  estimateFor,
+  formatCad,
+  FIN_TERM_LABEL,
+  MAX_FEET,
+  MIN_FEET,
+  MINIMUM_JOB_CAD,
+  priceAnchors,
+} from '@/lib/estimate';
 
-// ─── Pricing model (client-side, honest, shown as a range) ───────────────────
-//
-// PRICE ANCHORS supplied by Matt 2026-09-04, installed price in CAD. The high
-// end is exactly 1.2x the low end at every length, and the effective per-foot
-// rate falls as the roofline gets longer (fixed setup costs spread further).
-// We interpolate BETWEEN these anchors rather than fit a formula, so the
-// estimator reproduces the quoting sheet exactly at 50/75/100/150/200/250 ft.
-//
-//   ft     low        high
-//   50   1,831.50   2,197.80
-//   75   1,963.50   2,356.20
-//  100   2,342.12   2,810.54
-//  150   3,124.77   3,749.72
-//  200   3,793.68   4,552.42
-//  250   4,572.70   5,487.24
-//
-// Below 50 ft the 50 ft price is the floor (minimum job). Above 250 ft we
-// continue at the final segment's slope (about $15.58 per foot).
-const priceAnchors = [
-  { feet: 50, low: 1831.5 },
-  { feet: 75, low: 1963.5 },
-  { feet: 100, low: 2342.12 },
-  { feet: 150, low: 3124.77 },
-  { feet: 200, low: 3793.68 },
-  { feet: 250, low: 4572.7 },
-] as const;
-
-const HIGH_MULTIPLIER = 1.2;
-
-/** Installed base price (low end) for a given roofline length, in CAD. */
-function baseLowForFeet(feet: number): number {
-  const first = priceAnchors[0];
-  const last = priceAnchors[priceAnchors.length - 1];
-  if (feet <= first.feet) return first.low;
-  if (feet >= last.feet) {
-    const prev = priceAnchors[priceAnchors.length - 2];
-    const slope = (last.low - prev.low) / (last.feet - prev.feet);
-    return last.low + (feet - last.feet) * slope;
-  }
-  for (let i = 1; i < priceAnchors.length; i++) {
-    const a = priceAnchors[i - 1];
-    const b = priceAnchors[i];
-    if (feet <= b.feet) {
-      const t = (feet - a.feet) / (b.feet - a.feet);
-      return a.low + t * (b.low - a.low);
-    }
-  }
-  return last.low;
-}
-
+// ─── Pricing model ───────────────────────────────────────────────────────────
+// The installed-price anchors and the financing factor live in lib/estimate.ts
+// so the lead form can write the exact same numbers into the lead.
 const pricing = {
-  currency: 'CAD',
-  minimumJobCad: priceAnchors[0].low,
   resultDisclaimer:
     'This is a ballpark estimate based on typical rooflines, not a binding quote — a free on-site measurement confirms your exact linear footage and final pricing.',
   homeSizePresets: [
-    { label: 'Bungalow / small single-storey', approxLinearFeet: 110 },
-    { label: 'Storey-and-a-half / mid-size home', approxLinearFeet: 150 },
-    { label: 'Two-storey detached', approxLinearFeet: 200 },
-    { label: 'Large two-storey / complex roofline', approxLinearFeet: 280 },
-    { label: 'Estate / multi-peak with detached garage', approxLinearFeet: 360 },
+    { label: 'Bungalow / small single-storey', short: 'Bungalow', approxLinearFeet: 110 },
+    { label: 'Storey-and-a-half / mid-size home', short: 'Storey-and-a-half', approxLinearFeet: 150 },
+    { label: 'Two-storey detached', short: 'Two-storey', approxLinearFeet: 200 },
+    { label: 'Large two-storey / complex roofline', short: 'Large two-storey', approxLinearFeet: 280 },
+    { label: 'Estate / multi-peak with detached garage', short: 'Estate / multi-peak', approxLinearFeet: 360 },
   ],
   featureModifiers: [
     {
@@ -88,17 +49,6 @@ const pricing = {
   ],
 } as const;
 
-const MIN_FEET = 50;
-const MAX_FEET = 500;
-
-function formatCad(n: number): string {
-  return new Intl.NumberFormat('en-CA', {
-    style: 'currency',
-    currency: 'CAD',
-    maximumFractionDigits: 0,
-  }).format(n);
-}
-
 // Numbered step label used for each fieldset legend.
 function StepLegend({ n, children }: { n: number; children: React.ReactNode }) {
   return (
@@ -111,10 +61,9 @@ function StepLegend({ n, children }: { n: number; children: React.ReactNode }) {
   );
 }
 
-export function CostEstimator() {
-  // Default to the two-storey preset (index 2).
-  const [presetIndex, setPresetIndex] = useState(2);
-  const [feet, setFeet] = useState<number>(pricing.homeSizePresets[2].approxLinearFeet);
+function useEstimator(defaultPreset = 2) {
+  const [presetIndex, setPresetIndex] = useState(defaultPreset);
+  const [feet, setFeet] = useState<number>(pricing.homeSizePresets[defaultPreset].approxLinearFeet);
   const [active, setActive] = useState<Record<string, boolean>>({});
 
   // Selecting a preset sets the linear-foot value; editing feet directly
@@ -123,41 +72,114 @@ export function CostEstimator() {
     setPresetIndex(i);
     setFeet(pricing.homeSizePresets[i].approxLinearFeet);
   }
-
   function setCustomFeet(value: number) {
     const clamped = Math.min(MAX_FEET, Math.max(MIN_FEET, Math.round(value)));
     setFeet(clamped);
     setPresetIndex(-1);
   }
-
   function toggleModifier(key: string) {
     setActive(prev => ({ ...prev, [key]: !prev[key] }));
   }
 
-  const { low, high, addPerFoot, perFootLow, perFootHigh } = useMemo(() => {
-    const extraPerFoot = pricing.featureModifiers.reduce(
-      (sum, m) => (active[m.key] ? sum + m.addPerFootCad : sum),
-      0,
-    );
-    const baseLow = baseLowForFeet(feet);
-    const rawLow = baseLow + feet * extraPerFoot;
-    const rawHigh = baseLow * HIGH_MULTIPLIER + feet * extraPerFoot;
-    return {
-      addPerFoot: extraPerFoot,
-      low: rawLow,
-      high: rawHigh,
-      perFootLow: rawLow / feet,
-      perFootHigh: rawHigh / feet,
-    };
+  const estimate = useMemo(() => {
+    const on = pricing.featureModifiers.filter(m => active[m.key]);
+    const extraPerFoot = on.reduce((sum, m) => sum + m.addPerFootCad, 0);
+    return { ...estimateFor(feet, extraPerFoot, on.map(m => m.label)), addPerFoot: extraPerFoot };
   }, [feet, active]);
 
+  return { presetIndex, feet, active, selectPreset, setCustomFeet, toggleModifier, estimate };
+}
+
+/**
+ * Cost estimator.
+ *  - variant "full" (the /cost-estimator page): presets, slider, add-on options,
+ *    result card with the lead form attached.
+ *  - variant "compact" (homepage + city page heroes): presets and slider only,
+ *    the price range with the monthly payment beside it, then the short form.
+ */
+export function CostEstimator({
+  variant = 'full',
+  city,
+  source,
+}: {
+  variant?: 'full' | 'compact';
+  city?: string;
+  source?: string;
+}) {
+  const { presetIndex, feet, active, selectPreset, setCustomFeet, toggleModifier, estimate } = useEstimator();
+  const { low, high, monthlyLow, monthlyHigh, addPerFoot } = estimate;
+  const perFootLow = low / feet;
+  const perFootHigh = high / feet;
   const atMinimum = feet <= priceAnchors[0].feet;
 
-  // Financing: 10% APR over a 24-month term. Standard amortized monthly payment
-  // per dollar financed = r / (1 - (1 + r)^-24), r = 0.10/12 ≈ 0.046145.
-  const FIN_MONTHLY_FACTOR = 0.046145;
-  const monthlyLow = Math.round(low * FIN_MONTHLY_FACTOR);
-  const monthlyHigh = Math.round(high * FIN_MONTHLY_FACTOR);
+  if (variant === 'compact') {
+    return (
+      <div>
+        <fieldset>
+          <legend className="text-sm font-semibold text-ink mb-2">1. Pick the closest home size</legend>
+          <div className="grid grid-cols-2 gap-2">
+            {pricing.homeSizePresets.slice(0, 4).map((p, i) => {
+              const selected = presetIndex === i;
+              return (
+                <button
+                  key={p.label}
+                  type="button"
+                  onClick={() => selectPreset(i)}
+                  aria-pressed={selected}
+                  className={`rounded-xl border-[1.5px] px-3 py-2 min-h-[52px] text-left transition-colors ${
+                    selected ? 'border-ink bg-tint' : 'border-line hover:border-ink/40'
+                  }`}
+                >
+                  <span className="block text-sm font-semibold text-ink leading-tight">{p.short}</span>
+                  <span className="block text-xs text-muted">about {p.approxLinearFeet} ft</span>
+                </button>
+              );
+            })}
+          </div>
+        </fieldset>
+
+        <div className="mt-4">
+          <div className="flex items-baseline justify-between gap-3">
+            <label htmlFor={`feet-range-${source ?? 'c'}`} className="text-sm font-semibold text-ink">2. Or slide to your roofline length</label>
+            <span className="font-heading font-bold text-ink tabular-nums">{feet} ft</span>
+          </div>
+          <input
+            id={`feet-range-${source ?? 'c'}`}
+            type="range"
+            min={MIN_FEET}
+            max={MAX_FEET}
+            step={5}
+            value={feet}
+            onChange={e => setCustomFeet(Number(e.target.value))}
+            aria-valuetext={`${feet} linear feet`}
+            className="w-full min-h-[44px] accent-[var(--accent)] cursor-pointer"
+          />
+        </div>
+
+        <div className="mt-2 rounded-2xl bg-dark text-white px-4 py-4 sm:px-5" aria-live="polite">
+          <p className="text-xs font-semibold uppercase tracking-[0.14em] text-white/70">Your installed price range</p>
+          <div className="mt-1.5 flex flex-wrap items-end justify-between gap-x-4 gap-y-2">
+            <p className="font-heading text-[1.75rem] sm:text-3xl font-bold leading-none tabular-nums">
+              {formatCad(low)}<span className="text-white/60 font-normal px-1">–</span>{formatCad(high)}
+            </p>
+            <p className="leading-tight">
+              <span className="block text-xs text-white/70">or about</span>
+              <span className="font-heading text-lg font-bold text-accent tabular-nums">{formatCad(monthlyLow)}–{formatCad(monthlyHigh)}</span>
+              <span className="text-sm text-white/80">/mo</span>
+            </p>
+          </div>
+          <p className="mt-2 text-xs text-white/70 leading-relaxed">
+            Monthly: {FIN_TERM_LABEL}. Ballpark only; a free site visit measures your roofline and confirms the exact price.
+          </p>
+        </div>
+
+        <div className="mt-5">
+          <p className="text-sm font-semibold text-ink mb-3">3. Get your exact price and a free site visit</p>
+          <QuoteForm city={city} compact estimate={estimate} source={source ?? 'estimator-compact'} submitLabel="Send My Free Quote" />
+        </div>
+      </div>
+    );
+  }
 
   return (
     <div className="grid lg:grid-cols-5 gap-8 lg:gap-10">
@@ -277,58 +299,60 @@ export function CostEstimator() {
         </fieldset>
       </div>
 
-      {/* ─── Result ─── */}
-      <div className="lg:col-span-2">
-        <div className="card p-7 lg:sticky lg:top-24">
+      {/* ─── Result + lead form ─── */}
+      <div className="lg:col-span-2 space-y-5">
+        <div id="quote" className="card p-6 md:p-7 scroll-mt-24">
           <span className="eyebrow">Estimated installed cost</span>
-          <p className="mt-4 flex flex-wrap items-baseline gap-x-2 font-heading text-4xl font-bold text-ink leading-none" aria-live="polite">
-            <span>{formatCad(low)}</span>
-            <span className="text-muted font-normal">–</span>
-            <span>{formatCad(high)}</span>
-          </p>
-          <p className="text-xs text-muted mt-3">
-            {feet} linear ft · about ${perFootLow.toFixed(2)}–${perFootHigh.toFixed(2)} per ft
-            {addPerFoot > 0 && <> (incl. +${addPerFoot}/ft options)</>}
-          </p>
+          <div aria-live="polite">
+            <p className="mt-4 flex flex-wrap items-baseline gap-x-2 font-heading text-4xl font-bold text-ink leading-none">
+              <span>{formatCad(low)}</span>
+              <span className="text-muted font-normal">–</span>
+              <span>{formatCad(high)}</span>
+            </p>
+            <p className="text-xs text-muted mt-3">
+              {feet} linear ft · about ${perFootLow.toFixed(2)}–${perFootHigh.toFixed(2)} per ft
+              {addPerFoot > 0 && <> (incl. +${addPerFoot}/ft options)</>}
+            </p>
 
-          <div className="mt-5 rounded-xl bg-tint px-4 py-3">
-            <p className="flex flex-wrap items-baseline gap-1.5">
-              <span className="font-heading text-2xl font-bold text-ink">{formatCad(monthlyLow)}–{formatCad(monthlyHigh)}</span>
-              <span className="text-sm font-semibold text-ink-soft">/month</span>
-            </p>
-            <p className="text-xs text-muted mt-1 leading-relaxed">
-              with financing: 24 months at 10% APR (on approved credit).
-            </p>
+            <div className="mt-5 rounded-xl bg-tint px-4 py-3">
+              <p className="flex flex-wrap items-baseline gap-1.5">
+                <span className="font-heading text-2xl font-bold text-ink">{formatCad(monthlyLow)}–{formatCad(monthlyHigh)}</span>
+                <span className="text-sm font-semibold text-ink-soft">/month</span>
+              </p>
+              <p className="text-xs text-muted mt-1 leading-relaxed">with financing: {FIN_TERM_LABEL}.</p>
+            </div>
           </div>
 
           {atMinimum && (
             <p className="mt-3 text-xs text-ink-soft rounded-xl border border-accent/40 bg-accent/10 px-3 py-2 leading-relaxed">
-              This lands at our {formatCad(pricing.minimumJobCad)} minimum job. Small runs cost more per foot because
+              This lands at our {formatCad(MINIMUM_JOB_CAD)} minimum job. Small runs cost more per foot because
               setup, travel, power and commissioning apply whatever the length.
             </p>
           )}
 
-          <div className="my-5 h-px bg-line" aria-hidden="true" />
+          <p className="mt-4 text-xs text-muted leading-relaxed">{pricing.resultDisclaimer}</p>
 
-          <p className="text-xs text-muted leading-relaxed">{pricing.resultDisclaimer}</p>
+          <div className="my-6 h-px bg-line" aria-hidden="true" />
 
-          <Link href="/contact" className="btn btn-primary btn-lg w-full mt-5">
-            Get my free exact quote
+          <h2 className="font-heading text-xl font-bold text-ink">Get your exact price</h2>
+          <p className="mt-1 mb-5 text-sm text-muted">
+            Three quick fields. We send this estimate with your request and book a free site visit to measure.
+          </p>
+          <QuoteForm city={city} estimate={estimate} source={source ?? 'cost-estimator'} submitLabel="Send My Estimate & Book a Visit" />
+        </div>
+
+        {/* Compact financing note */}
+        <div className="card-soft p-5">
+          <p className="text-sm font-semibold text-ink flex items-center gap-2">
+            <Icon.card size={18} /> Prefer to spread the cost?
+          </p>
+          <p className="text-xs text-muted leading-relaxed mt-1.5">
+            Monthly financing over a 24-month term at 10% APR, on approved credit. We show the monthly option
+            alongside your written estimate.
+          </p>
+          <Link href="/financing" className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink min-h-[44px]">
+            Ask about financing <Icon.arrow size={16} />
           </Link>
-
-          {/* Compact financing note */}
-          <div className="mt-4 card-soft p-4">
-            <p className="text-sm font-semibold text-ink flex items-center gap-2">
-              <Icon.card size={18} /> Prefer to spread the cost?
-            </p>
-            <p className="text-xs text-muted leading-relaxed mt-1.5">
-              Monthly financing over a 24-month term at 10% APR, on approved credit. We show the monthly option
-              alongside your written estimate.
-            </p>
-            <Link href="/financing" className="inline-flex items-center gap-1.5 text-sm font-semibold text-ink min-h-[44px]">
-              Ask about financing <Icon.arrow size={16} />
-            </Link>
-          </div>
         </div>
       </div>
     </div>

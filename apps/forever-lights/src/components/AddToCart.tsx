@@ -72,7 +72,7 @@ export function AddToCart({
 
   const showBar = !buttonInView && !footerInView;
 
-  // Tell the floating Call button to move clear of the bar (see FloatingCTA).
+  // Tell the mobile action bar to step aside while this bar shows (see MobileActionBar).
   useEffect(() => {
     document.documentElement.toggleAttribute('data-buybar', showBar);
     return () => document.documentElement.removeAttribute('data-buybar');

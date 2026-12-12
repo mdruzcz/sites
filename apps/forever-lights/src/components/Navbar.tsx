@@ -7,7 +7,7 @@ import { Logo } from './Logo';
 import { Icon } from './icons';
 import { useCart } from './CartProvider';
 
-// Two ways to buy: have us install it (Free Quote) or buy a kit online (Shop
+// Two ways to buy: have us install it (Get My Price -> estimate -> quote) or buy a kit online (Shop
 // DIY Kits). Both sit in the header as buttons; the links below are the rest.
 const links = [
   { href: '/services', label: 'Services' },
@@ -113,7 +113,7 @@ export function Navbar() {
             <Link href="/kits" className="btn btn-dark btn-sm" aria-current={pathname === '/kits' ? 'page' : undefined}>
               <span>Shop <span className="xl:hidden 2xl:inline">DIY </span>Kits</span>
             </Link>
-            <Link href="/contact" className="btn btn-primary btn-sm">Free Quote</Link>
+            <Link href="/cost-estimator" className="btn btn-primary btn-sm">Get My Price</Link>
             {menuButton}
           </div>
 
@@ -137,7 +137,7 @@ export function Navbar() {
           <nav className="wrap pt-5 pb-24 flex flex-col" aria-label="Mobile">
             <div className="grid grid-cols-2 gap-3 pb-3">
               <Link href="/kits" onClick={() => setOpen(false)} className="btn btn-dark w-full px-3">Shop DIY Kits</Link>
-              <Link href="/contact" onClick={() => setOpen(false)} className="btn btn-primary w-full px-3">Free Quote</Link>
+              <Link href="/cost-estimator" onClick={() => setOpen(false)} className="btn btn-primary w-full px-3">Get My Price</Link>
             </div>
             <p className="pb-2 text-center text-xs text-muted">Kits ship across Canada. Installation in London and area.</p>
             {[{ href: '/', label: 'Home' }, ...links].map(l => (

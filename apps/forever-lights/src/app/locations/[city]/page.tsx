@@ -2,7 +2,7 @@ import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { serviceAreas, getArea, getNearbyAreas, getPhoto, getPhotosByTag, testimonials, site, phoneHref } from '@/lib/site';
-import { QuoteForm } from '@/components/QuoteForm';
+import { CostEstimator } from '@/components/CostEstimator';
 import { AdHeadline } from '@/components/AdHeadline';
 import { Breadcrumbs, PhotoImg, FeatureCard, SectionHeading, CtaBand } from '@/components/ui';
 import { Icon } from '@/components/icons';
@@ -124,8 +124,8 @@ export default async function CityPage({ params }: Props) {
 
         <div className="relative wrap pt-8 pb-16 md:pt-10 md:pb-24">
           <Breadcrumbs light items={[{ href: '/locations', label: 'Service Areas' }, { label: area.city }]} />
-          <div className="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-            <div className="lg:col-span-7">
+          <div className="mt-8 grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+            <div className="lg:col-span-7 lg:pt-12">
               <span className="eyebrow eyebrow-light">Serving {area.label} · Pop. {area.population}</span>
               <h1 className="mt-5 text-4xl sm:text-5xl lg:text-[3.6rem] font-bold leading-[1.04] text-white">
                 <AdHeadline city={area.city}>
@@ -136,7 +136,7 @@ export default async function CityPage({ params }: Props) {
                 {area.description} Installed once on your soffit, then controlled forever from your phone. Every holiday, every colour, zero ladders.
               </p>
               <div className="mt-8 flex flex-col sm:flex-row gap-3">
-                <a href="#quote" className="btn btn-primary btn-lg">Get a Free {area.city} Quote</a>
+                <a href="#quote" className="btn btn-primary btn-lg">See My {area.city} Price</a>
                 <a href={phoneHref} className="btn btn-outline-light btn-lg"><Icon.phone size={20} /> {site.phone}</a>
               </div>
               <ul className="mt-9 flex flex-wrap gap-x-6 gap-y-3 text-sm text-white/80">
@@ -152,11 +152,11 @@ export default async function CityPage({ params }: Props) {
 
             <div id="quote" className="lg:col-span-5 scroll-mt-24">
               <div className="bg-white text-ink rounded-3xl p-6 md:p-8 shadow-2xl shadow-black/40">
-                <h2 className="text-xl md:text-2xl font-bold">Free quote for {area.city} homes</h2>
-                <p className="text-muted text-sm mt-1 mb-5">
-                  We visit your {area.city} property, measure the roofline and send a written quote. Usually within 24 hours.
+                <h2 className="text-xl md:text-2xl font-bold">Price your {area.city} home</h2>
+                <p className="text-muted text-sm mt-1 mb-4">
+                  See an installed price range now. We then visit your {area.city} property, measure the roofline and send a written quote, usually within 24 hours.
                 </p>
-                <QuoteForm city={area.city} compact />
+                <CostEstimator variant="compact" city={area.city} source={`location-${area.slug}`} />
               </div>
             </div>
           </div>

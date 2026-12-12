@@ -125,7 +125,7 @@ export default function ContactPage() {
               <p className="mt-1 mb-6 text-sm text-muted">
                 Tell us a little about your home and we will be in touch within 24 hours.
               </p>
-              <QuoteForm />
+              <QuoteForm source="contact" />
             </div>
           </div>
         </div>

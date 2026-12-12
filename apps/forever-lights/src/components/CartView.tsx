@@ -13,6 +13,7 @@ import { pushConversion } from '@/lib/gtm';
 import { site } from '@/lib/site-config';
 import { TrackColourConfirm, needsTrackColourCheck } from '@/components/TrackColourConfirm';
 import { Icon } from './icons';
+import { PhoneText } from './PhoneText';
 
 const money = (n: number) => new Intl.NumberFormat('en-CA', { style: 'currency', currency: 'CAD' }).format(n);
 
@@ -232,7 +233,7 @@ export function CartView({ kits, addons, colours, stockNote }: { kits: CatalogKi
           <button type="submit" disabled={pending || mismatch} className="btn btn-primary btn-lg w-full mt-6 disabled:opacity-60">
             <Icon.lock size={18} /> {pending ? 'Processing…' : 'Continue to secure payment'}
           </button>
-          {error && <p ref={errorRef} role="alert" className="mt-3 rounded-xl bg-[#fdecea] px-4 py-3 text-sm text-[#9b1c10]">{error}</p>}
+          {error && <p ref={errorRef} role="alert" className="mt-3 rounded-xl bg-[#fdecea] px-4 py-3 text-sm text-[#9b1c10]"><PhoneText text={error} /></p>}
           <p className="mt-4 text-xs text-muted leading-relaxed">
             You pay on Stripe&rsquo;s secure page by credit card, debit, Apple Pay or Google Pay. Forever Lights kits are invoiced
             by our billing company, Master Decker Inc.; your card statement shows MASTER DECKER and your invoice is emailed the

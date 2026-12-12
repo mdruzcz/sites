@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { site, services, faqs, testimonials, serviceAreas, getPhoto, phoneHref } from '@/lib/site';
-import { QuoteForm } from './QuoteForm';
+import { CostEstimator } from './CostEstimator';
+import { DayNightSlider } from './DayNightSlider';
 import { FinancingCallout } from './FinancingCallout';
 import { Icon } from './icons';
 import { PhotoImg, SectionHeading, FeatureCard, CtaBand } from './ui';
@@ -43,8 +44,8 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
           <div className="absolute inset-x-0 bottom-0 h-24 bg-gradient-to-t from-dark/80 to-transparent" />
         </div>
 
-        <div className="relative wrap pt-12 pb-16 md:pt-20 md:pb-24 grid lg:grid-cols-12 gap-10 lg:gap-14 items-center">
-          <div className="lg:col-span-7">
+        <div className="relative wrap pt-12 pb-16 md:pt-20 md:pb-24 grid lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+          <div className="lg:col-span-7 lg:pt-12">
             <span className="eyebrow eyebrow-light">Permanent roofline lighting · {cityLabel}</span>
             <h1 className="mt-5 text-4xl sm:text-5xl lg:text-[3.9rem] font-bold leading-[1.02] text-white">
               Never hang Christmas lights again.
@@ -54,7 +55,7 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
               Every holiday, every colour, a warm glow every night. All from your phone.
             </p>
             <div className="mt-8 flex flex-col sm:flex-row gap-3">
-              <a href="#quote" className="btn btn-primary btn-lg">Get a Free Quote</a>
+              <a href="#quote" className="btn btn-primary btn-lg">See My Price</a>
               <a href={phoneHref} className="btn btn-outline-light btn-lg"><Icon.phone size={20} /> {site.phone}</a>
             </div>
             <Link
@@ -80,12 +81,12 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
           </div>
 
           <div id="quote" className="lg:col-span-5 scroll-mt-24">
-            <div className="bg-white text-ink rounded-3xl p-6 md:p-8 shadow-2xl shadow-black/40">
-              <h2 className="text-xl md:text-2xl font-bold">Get your free quote</h2>
-              <p className="text-muted text-sm mt-1 mb-5">
-                We visit your {city} home, measure the roofline and send a written quote. Usually within 24 hours.
+            <div className="bg-white text-ink rounded-3xl p-5 sm:p-6 md:p-8 shadow-2xl shadow-black/40">
+              <h2 className="text-xl md:text-2xl font-bold">What would it cost for your home?</h2>
+              <p className="text-muted text-sm mt-1 mb-4">
+                See an installed price range for your {city} home right now, then book a free site visit for the exact number.
               </p>
-              <QuoteForm city={city} compact />
+              <CostEstimator variant="compact" city={city} source="home-hero" />
             </div>
           </div>
         </div>
@@ -104,6 +105,77 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
         </div>
       </section>
 
+      {/* ─── REVIEWS (real customer quotes from content/testimonials.json) ─── */}
+      {testimonials.length > 0 && (
+        <section className="section-tight bg-soft border-b border-line" aria-labelledby="reviews-heading">
+          <div className="wrap">
+            <div className="flex flex-col sm:flex-row sm:items-end sm:justify-between gap-3">
+              <div>
+                <span className="eyebrow">Reviews</span>
+                <h2 id="reviews-heading" className="mt-3 text-2xl md:text-3xl font-bold text-ink leading-tight">What {city}-area homeowners say</h2>
+              </div>
+              <p className="text-sm text-muted sm:hidden">Swipe for more</p>
+            </div>
+            <ul className="mt-6 -mx-5 px-5 md:mx-0 md:px-0 flex gap-4 overflow-x-auto snap-x snap-mandatory pb-2 [scrollbar-width:thin]">
+              {testimonials.map(t => (
+                <li key={t.name} className="snap-start shrink-0 w-[85%] sm:w-[46%] lg:w-[calc((100%-2rem)/3)]">
+                  <figure className="card h-full p-6 flex flex-col">
+                    <div className="flex gap-0.5 text-accent mb-3" role="img" aria-label={`${t.rating} out of 5 stars`}>
+                      {Array.from({ length: t.rating }).map((_, j) => <Icon.star key={j} size={16} />)}
+                    </div>
+                    <blockquote className="text-ink-soft leading-relaxed flex-1">&ldquo;{t.text}&rdquo;</blockquote>
+                    <figcaption className="mt-4 flex items-center gap-3">
+                      <span className="w-9 h-9 rounded-full bg-ink text-white font-bold text-sm flex items-center justify-center" aria-hidden="true">{t.name[0]}</span>
+                      <span>
+                        <span className="block text-sm font-semibold text-ink">{t.name}</span>
+                        <span className="block text-xs text-muted">{t.location}</span>
+                      </span>
+                    </figcaption>
+                  </figure>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
+
+      {/* ─── DAY / NIGHT (same house, drag to compare) ─── */}
+      <section className="section bg-white">
+        <div className="wrap grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+          <DayNightSlider day={day} night={night} className="w-full max-w-md mx-auto lg:max-w-none" />
+          <div>
+            <SectionHeading
+              align="left"
+              eyebrow="Invisible by day"
+              title="A track so discreet your neighbours will ask where the lights come from."
+              sub="During your free site visit we colour-match the aluminum channel to your soffit and fascia in white, black, brown or custom. From the street it reads as trim, not lighting."
+            />
+            <div className="mt-8 grid sm:grid-cols-2 gap-5">
+              {[
+                { icon: <Icon.ruler size={22} />, t: 'Measured & colour-matched', d: 'Every run is cut to your roofline and matched to your trim.' },
+                { icon: <Icon.eyeOff size={22} />, t: 'Sealed, recessed LEDs', d: 'Each puck sits inside a rigid channel, angled down for an even line of light.' },
+                { icon: <Icon.snowflake size={22} />, t: 'Built for Ontario winters', d: 'IP67 sealed, UV-stable and tested to −40°C. Snow and ice are not a problem.' },
+                { icon: <Icon.bolt size={22} />, t: '0.3 W per point', d: 'A whole house draws about as much as a few bulbs, all night, all year.' },
+              ].map(f => (
+                <div key={f.t} className="flex gap-4">
+                  <span className="w-11 h-11 rounded-xl bg-soft text-ink flex items-center justify-center shrink-0">{f.icon}</span>
+                  <div>
+                    <h3 className="font-bold text-ink">{f.t}</h3>
+                    <p className="text-sm text-muted leading-relaxed mt-1">{f.d}</p>
+                  </div>
+                </div>
+              ))}
+            </div>
+            <div className="mt-8 flex flex-col sm:flex-row sm:items-center gap-3">
+              <a href="#quote" className="btn btn-primary">See my price</a>
+              <Link href="/services/soffit-roofline-track-lighting" className="inline-flex items-center gap-2 font-semibold text-ink hover:text-ink-soft min-h-[44px] sm:px-3">
+                How the track works <Icon.arrow size={18} />
+              </Link>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* ─── TWO WAYS TO BUY ─── */}
       <section className="section-tight bg-soft border-b border-line">
         <div className="wrap">
@@ -119,7 +191,7 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
                 We measure your roofline, colour-match the track to your soffit, mount it, wire it, commission every zone and hand
                 you a working system in a day. Backed by the workmanship warranty.
               </p>
-              <Link href="/contact" className="btn btn-primary mt-6 self-start">Get a free quote</Link>
+              <a href="#quote" className="btn btn-primary mt-6 self-start">See my installed price</a>
             </div>
             <div className="card p-6 md:p-8 flex flex-col">
               <div className="flex items-center justify-between gap-3 mb-5">
@@ -173,49 +245,6 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* ─── DAY / NIGHT ─── */}
-      <section className="section bg-soft">
-        <div className="wrap grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div className="grid grid-cols-2 gap-4">
-            <figure className="relative rounded-2xl overflow-hidden aspect-[3/4]">
-              <PhotoImg photo={day} sizes="(max-width: 1024px) 50vw, 25vw" className="object-[center_35%]" />
-              <figcaption className="absolute top-3 left-3 rounded-full bg-white/90 text-ink text-xs font-semibold px-3 py-1.5">By day</figcaption>
-            </figure>
-            <figure className="relative rounded-2xl overflow-hidden aspect-[3/4] translate-y-6">
-              <PhotoImg photo={night} sizes="(max-width: 1024px) 50vw, 25vw" />
-              <figcaption className="absolute top-3 left-3 rounded-full bg-ink text-white text-xs font-semibold px-3 py-1.5">By night</figcaption>
-            </figure>
-          </div>
-          <div>
-            <SectionHeading
-              align="left"
-              eyebrow="Invisible by day"
-              title="A track so discreet your neighbours will ask where the lights come from."
-              sub="During your free site visit we colour-match the aluminum channel to your soffit and fascia in white, black, brown or custom. From the street it reads as trim, not lighting."
-            />
-            <div className="mt-8 grid sm:grid-cols-2 gap-5">
-              {[
-                { icon: <Icon.ruler size={22} />, t: 'Measured & colour-matched', d: 'Every run is cut to your roofline and matched to your trim.' },
-                { icon: <Icon.eyeOff size={22} />, t: 'Sealed, recessed LEDs', d: 'Each puck sits inside a rigid channel, angled down for an even line of light.' },
-                { icon: <Icon.snowflake size={22} />, t: 'Built for Ontario winters', d: 'IP67 sealed, UV-stable and tested to −40°C. Snow and ice are not a problem.' },
-                { icon: <Icon.bolt size={22} />, t: '0.3 W per point', d: 'A whole house draws about as much as a few bulbs, all night, all year.' },
-              ].map(f => (
-                <div key={f.t} className="flex gap-4">
-                  <span className="w-11 h-11 rounded-xl bg-white text-ink flex items-center justify-center shrink-0">{f.icon}</span>
-                  <div>
-                    <h3 className="font-bold text-ink">{f.t}</h3>
-                    <p className="text-sm text-muted leading-relaxed mt-1">{f.d}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-            <Link href="/services/soffit-roofline-track-lighting" className="mt-8 inline-flex items-center gap-2 font-semibold text-ink hover:text-ink-soft min-h-[44px]">
-              How the track works <Icon.arrow size={18} />
-            </Link>
-          </div>
         </div>
       </section>
 
@@ -313,30 +342,6 @@ export function HomePage({ city = 'London', cityLabel = 'London, Ontario' }: Hom
               <figure key={p.key} className={`relative rounded-2xl overflow-hidden group ${i === 0 ? 'col-span-2 md:col-span-2 aspect-[16/9]' : 'aspect-[4/3]'}`}>
                 <PhotoImg photo={p} sizes={i === 0 ? '(max-width: 768px) 100vw, 66vw' : '(max-width: 768px) 50vw, 33vw'} className="group-hover:scale-[1.03] transition-transform duration-700" />
                 {p.caption && <figcaption className="absolute bottom-3 left-3 rounded-full bg-white/90 text-ink text-xs font-semibold px-3 py-1.5">{p.caption}</figcaption>}
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* ─── TESTIMONIALS ─── */}
-      <section className="section bg-soft">
-        <div className="wrap">
-          <SectionHeading eyebrow="Reviews" title={`What ${city}-area homeowners say`} />
-          <div className="mt-12 grid md:grid-cols-3 gap-5">
-            {testimonials.slice(0, 3).map(t => (
-              <figure key={t.name} className="card p-6 md:p-7 flex flex-col">
-                <div className="flex gap-0.5 text-accent mb-4" aria-label={`${t.rating} out of 5 stars`}>
-                  {Array.from({ length: t.rating }).map((_, j) => <Icon.star key={j} size={16} />)}
-                </div>
-                <blockquote className="text-ink-soft leading-relaxed flex-1">&ldquo;{t.text}&rdquo;</blockquote>
-                <figcaption className="mt-5 flex items-center gap-3">
-                  <span className="w-9 h-9 rounded-full bg-ink text-white font-bold text-sm flex items-center justify-center">{t.name[0]}</span>
-                  <span>
-                    <span className="block text-sm font-semibold text-ink">{t.name}</span>
-                    <span className="block text-xs text-muted">{t.location}</span>
-                  </span>
-                </figcaption>
               </figure>
             ))}
           </div>

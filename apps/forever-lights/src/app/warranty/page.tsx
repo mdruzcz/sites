@@ -5,6 +5,7 @@ import warranty from '@/content/warranty.json';
 import { PageHeader, CheckList, CtaBand } from '@/components/ui';
 import { Icon } from '@/components/icons';
 import { PrintButton } from '@/components/PrintButton';
+import { PhoneText } from '@/components/PhoneText';
 
 export const revalidate = 3600;
 
@@ -101,7 +102,7 @@ export default function WarrantyPage() {
                 {warranty.claim.map((step, i) => (
                   <li key={i} className="flex items-start gap-4">
                     <span className="w-9 h-9 rounded-full bg-accent text-ink font-heading font-bold flex items-center justify-center shrink-0">{i + 1}</span>
-                    <p className="text-ink-soft leading-relaxed pt-1.5">{step}</p>
+                    <p className="text-ink-soft leading-relaxed pt-1.5"><PhoneText text={step} /></p>
                   </li>
                 ))}
               </ol>

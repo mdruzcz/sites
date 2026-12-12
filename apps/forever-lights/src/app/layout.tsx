@@ -1,10 +1,11 @@
 import Script from "next/script";
-import type { Metadata } from 'next';
+import type { Metadata, Viewport } from 'next';
 import { Inter, Archivo } from 'next/font/google';
 import './globals.css';
 import { Navbar } from '@/components/Navbar';
 import { Footer } from '@/components/Footer';
-import { FloatingCTA } from '@/components/FloatingCTA';
+import { MobileActionBar } from '@/components/MobileActionBar';
+import { SeasonalPopup } from '@/components/SeasonalPopup';
 import { CartProvider } from '@/components/CartProvider';
 import { AdsTracking } from '@/components/AdsTracking';
 import { GOOGLE_ADS_ID } from '@/lib/gtm';
@@ -14,6 +15,14 @@ const inter = Inter({ subsets: ['latin'], display: 'swap', variable: '--font-int
 const archivo = Archivo({ subsets: ['latin'], display: 'swap', variable: '--font-archivo', weight: ['500', '600', '700', '800'] });
 
 const BASE = `https://${site.domain}`;
+
+// viewport-fit=cover lets the mobile action bar read env(safe-area-inset-bottom)
+// and sit above the iPhone home indicator.
+export const viewport: Viewport = {
+  width: 'device-width',
+  initialScale: 1,
+  viewportFit: 'cover',
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL(BASE),
@@ -81,7 +90,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Navbar />
           <main id="main">{children}</main>
           <Footer />
-          <FloatingCTA />
+          <MobileActionBar />
+          <SeasonalPopup />
         </CartProvider>
         <AdsTracking />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`} strategy="afterInteractive" />
