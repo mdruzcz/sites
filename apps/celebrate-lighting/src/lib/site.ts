@@ -40,6 +40,12 @@ export const site = {
   regionLabel: "Southwestern Ontario",
   url: "https://celebratelighting.ca",
   instagram: "https://www.instagram.com/celebratelighting/",
+
+  /* Click-to-call number. Deliberately EMPTY until Matt confirms which
+     number to publish. The header, footer and mobile action bar only
+     render a Call button when this is set (display format, e.g.
+     "519-555-0123"; tel: links are built from the digits). */
+  phone: "" as string,
   responseTime: "24 hours",
   yearsExperience: 5,
 
@@ -91,6 +97,31 @@ export const site = {
     href: "/ai-preview",
   },
 
+  /* ---------------------------------------------------------------
+     Instant price estimator (homepage, AI preview form, popup modal).
+     Installed price ranges in CAD by linear feet of roofline.
+     STARTING POINT for Matt to adjust: change the numbers here and the
+     estimator, the lead message and the homepage FAQ all follow.
+     Between tiers the range is interpolated; above the last tier it
+     extends at perFtAbove dollars per foot.
+     --------------------------------------------------------------- */
+  pricing: {
+    tiers: [
+      { ft: 50, low: 1665, high: 1998 },
+      { ft: 75, low: 1785, high: 2142 },
+      { ft: 100, low: 2129, high: 2555 },
+      { ft: 150, low: 2841, high: 3409 },
+      { ft: 200, low: 3449, high: 4139 },
+      { ft: 250, low: 4157, high: 4988 },
+    ],
+    perFtAbove: 15.58,
+    /* Slider range on the form; typed values outside it are still priced. */
+    sliderMin: 50,
+    sliderMax: 400,
+    defaultFt: 100,
+    note: "Ballpark for permanent roofline lighting, installed. Your exact itemized price comes from measuring at the free on-site demo.",
+  },
+
   trustBadges: [
     { label: "Licensed & Insured", value: "Fully Certified" },
     { label: "Lifetime Warranty", value: "All Installations" },
@@ -122,3 +153,9 @@ export const site = {
     ],
   },
 } as const;
+
+/** tel: href for a display phone number ("519-555-0123" -> "tel:+15195550123"). */
+export function telHref(phone: string): string {
+  const digits = phone.replace(/\D/g, "");
+  return `tel:${digits.length === 10 ? `+1${digits}` : digits.length === 11 && digits.startsWith("1") ? `+${digits}` : digits}`;
+}

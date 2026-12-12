@@ -4,7 +4,7 @@ import { Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
+import { MobileActionBar } from "@/components/MobileActionBar";
 import { AnnouncementBar } from "@/components/AnnouncementBar";
 import { AiPreviewProvider } from "@/components/AiPreviewProvider";
 import { AdsTracking } from "@/components/AdsTracking";
@@ -45,7 +45,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <Header />
           <main>{children}</main>
           <Footer />
-          <CallNowFab />
+          <MobileActionBar />
         </AiPreviewProvider>
         <AdsTracking />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`} strategy="afterInteractive" />

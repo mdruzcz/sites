@@ -7,6 +7,9 @@ import { JsonLd, faqSchema, localBusinessSchema } from "@/lib/jsonld";
 import { Icon } from "@/components/Icons";
 import { SectionHeading, FeatureGrid, FaqList, CityChips, IconTile } from "@/components/ui";
 import { AiPreviewButton } from "@/components/AiPreviewProvider";
+import { AiPreviewForm } from "@/components/AiPreviewForm";
+import { SceneSwitcher, type Scene } from "@/components/SceneSwitcher";
+import { cad, estimateFor, rangeText } from "@/lib/estimate";
 import { ProcessTimeline, Testimonials, ClosingForm, SplitFeature } from "@/components/sections";
 
 export const revalidate = 3600;
@@ -27,7 +30,7 @@ export const metadata: Metadata = {
 
 const homeFaqs = [
   { question: "What is permanent outdoor lighting?", answer: "A colour-matched aluminum track with individually controlled LEDs, fitted into your soffit and fascia once and left up year-round. You control colours, scenes and schedules from an app. Warm white on a normal night, holiday colours when you want them, with nothing to hang or take down." },
-  { question: "How much does permanent lighting cost in Ontario?", answer: "Most homes land between $2,500 and $8,000 as a one-time cost, depending on how many linear feet of roofline you light and how many peaks and storeys are involved. You get an itemized quote at your free on-site demo before you commit to anything." },
+  { question: "How much does permanent lighting cost in Ontario?", answer: `Roofline footage drives the price. As a starting point, 50 ft of roofline runs about ${rangeText(estimateFor(50))} installed, 100 ft about ${rangeText(estimateFor(100))} and 200 ft about ${rangeText(estimateFor(200))}, with peaks and storeys also playing a part. Use the instant estimator on this page for your footage; you get an itemized quote at your free on-site demo before you commit to anything.` },
   { question: "What happens at the free on-site demo?", answer: site.demo.detail },
   { question: "What is the free AI home preview?", answer: `${site.aiPreview.detail} It arrives by email ${site.aiPreview.turnaround}.` },
   { question: "Do you still install traditional Christmas lights?", answer: "Yes. Our seasonal C9 service installs classic big-bulb Christmas lights in October and November, services them through the season and takes them down in January. You can rent the lights or buy them. Book before September 30 for the best dates and pricing." },
@@ -35,7 +38,18 @@ const homeFaqs = [
 ];
 
 export default function HomePage() {
-  const hero = getPhoto("rainbow-permanent-roofline-lights-two-storey-stone-and-siding-home");
+  // One real house, four scenes shot from the same spot (see SceneSwitcher).
+  const scenes: Scene[] = [
+    { label: "Every night", sub: "Warm white", swatch: "linear-gradient(135deg, #ffe2b0, #f2b35c)", photo: getPhoto("warm-white-permanent-roofline-lights-brick-home-garage-gable") },
+    { label: "Holidays", sub: "Rainbow", swatch: "conic-gradient(#ef4444, #f97316, #f2b705, #22c55e, #14b3a2, #3b82f6, #8b5cf6, #ec4899, #ef4444)", photo: getPhoto("rainbow-permanent-roofline-lights-brick-home-garage-gable") },
+    { label: "Party", sub: "Purple & teal", swatch: "linear-gradient(135deg, #8b5cf6, #14b3a2)", photo: getPhoto("purple-and-teal-permanent-roofline-lights-brick-home-garage-gable") },
+    { label: "Crisp", sub: "Cool white", swatch: "linear-gradient(135deg, #ffffff, #cfe1ff)", photo: getPhoto("cool-white-permanent-roofline-lights-brick-home-garage-gable") },
+  ];
+  // Real testimonials from src/content/testimonials.json only: featured ones
+  // up top, the rest further down. Both sections hide when empty.
+  const allReviews = getTestimonials();
+  const topReviews = allReviews.filter((t) => t.featured).slice(0, 3);
+  const moreReviews = allReviews.filter((t) => !topReviews.includes(t)).slice(0, 4);
   const cities = getCities();
   const occasions = getOccasions();
   const photos = getPhotos();
@@ -57,22 +71,26 @@ export default function HomePage() {
     <>
       <JsonLd data={[localBusinessSchema(getTestimonials()), faqSchema(faqForSchema)]} />
 
-      {/* ---------- Hero (light, photo right) ---------- */}
+      {/* ---------- Hero: same house, every scene ---------- */}
       <section className="relative overflow-hidden" style={{ background: "linear-gradient(180deg, var(--surface) 0%, #fff 100%)" }}>
-        <div className="wrap relative py-14 md:py-20 lg:py-24 grid lg:grid-cols-[1.05fr_0.95fr] gap-12 lg:gap-16 items-center">
+        <div className="party-strip h-1" aria-hidden="true" />
+        <div className="wrap relative py-10 md:py-16 lg:py-20 grid lg:grid-cols-2 gap-8 lg:gap-14 items-center">
           <div className="max-w-xl">
-            <span className="pill pill-gold mb-5">{site.bookingBanner}</span>
-            <h1 className="font-display text-[2.5rem] sm:text-5xl lg:text-[3.5rem] leading-[1.05] text-ink text-balance">
-              Permanent roofline lighting that <span className="text-[var(--accent-ink)]">disappears by day</span> and glows every night.
+            <span className="pill pill-party mb-4"><Icon.Sparkle width={14} height={14} /> Your house, every celebration</span>
+            <h1 className="font-display text-[2.35rem] sm:text-5xl lg:text-[3.4rem] leading-[1.05] text-ink text-balance">
+              Permanent roofline lighting for <span className="party-text">every celebration</span> on your calendar.
             </h1>
-            <p className="mt-5 text-lg text-body leading-relaxed">
-              Colour-matched LED track installed in your soffit once. Warm white for everyday, any colour for every holiday, all from your phone. We light it up on your own house before you pay a cent.
+            <p className="mt-4 text-lg text-body leading-relaxed">
+              Halloween, Christmas, Canada Day, game nights and birthdays, then warm white every other night of the year. One colour-matched track hidden in your soffit, every scene from your phone.
             </p>
-            <div className="mt-7 flex flex-col sm:flex-row gap-3">
-              <Link href="/contact" className="btn btn-primary btn-lg">{site.demo.cta} <Icon.Arrow width={18} height={18} /></Link>
-              <AiPreviewButton className="btn btn-outline btn-lg" />
+            <div className="mt-6 flex flex-col sm:flex-row gap-3">
+              <a href="#instant-price" className="btn btn-primary btn-lg"><Icon.Ruler width={18} height={18} /> Get my instant price</a>
+              <AiPreviewButton className="btn btn-outline btn-lg">See my house lit up, free</AiPreviewButton>
             </div>
-            <ul className="mt-7 grid grid-cols-2 gap-x-6 gap-y-2 text-sm font-semibold text-body">
+            <p className="mt-3 text-sm text-[var(--muted-2)]">
+              Prefer to see it for real? <Link href="/contact" className="font-bold text-[var(--accent-ink)] underline underline-offset-2">{site.demo.cta}</Link> and we light up a sample on your house.
+            </p>
+            <ul className="mt-6 grid grid-cols-2 gap-x-6 gap-y-2 text-sm font-semibold text-body">
               {[
                 [<Icon.Shield key="s" width={16} height={16} />, "Lifetime warranty"],
                 [<Icon.Snow key="w" width={16} height={16} />, "Rated to −40°C"],
@@ -83,17 +101,72 @@ export default function HomePage() {
               ))}
             </ul>
           </div>
-          <div className="relative lg:pb-10">
-            <div className="relative aspect-[4/3] rounded-3xl overflow-hidden" style={{ boxShadow: "var(--shadow-lift)" }}>
-              <Image src={hero.src} alt={hero.alt} fill priority sizes="(max-width: 1024px) 100vw, 50vw" placeholder="blur" blurDataURL={hero.blurDataURL} className="object-cover" />
+          <SceneSwitcher scenes={scenes} />
+        </div>
+      </section>
+
+      {/* ---------- Real reviews, right under the hero ---------- */}
+      {topReviews.length > 0 && (
+        <section aria-labelledby="home-reviews" className="py-8 md:py-10 border-b" style={{ background: "#fff", borderColor: "var(--border)" }}>
+          <div className="wrap">
+            <div className="flex items-end justify-between gap-4 mb-4">
+              <h2 id="home-reviews" className="font-bold text-ink text-lg md:text-xl">From homeowners we’ve lit up</h2>
+              <Link href="/reviews" className="shrink-0 inline-flex items-center gap-1 text-sm font-bold text-[var(--accent-ink)] min-h-[44px]">All reviews <Icon.Arrow width={14} height={14} /></Link>
             </div>
-            <div className="card-light mt-4 lg:mt-0 lg:absolute lg:-bottom-0 lg:-left-8 lg:w-[22rem] p-5 flex items-start gap-4">
-              <IconTile className="shrink-0"><Icon.Home /></IconTile>
-              <div>
-                <p className="font-bold text-slate-900 leading-tight">{site.demo.short}</p>
-                <p className="text-sm text-slate-600 mt-1">{site.demo.promise}</p>
-                <Link href="/contact" className="mt-2 inline-flex items-center gap-1 text-sm font-bold text-[var(--accent-ink)] hover:underline">Book a time <Icon.Arrow width={14} height={14} /></Link>
-              </div>
+            <div className="review-rail">
+              {topReviews.map((t) => (
+                <figure key={t.author + t.location} className="card card-static p-5 flex flex-col">
+                  <div className="flex gap-0.5 text-[var(--gold-ink)] mb-2" role="img" aria-label={`${t.rating} out of 5 stars`}>
+                    {Array.from({ length: t.rating }).map((_, i) => <Icon.Star key={i} width={15} height={15} />)}
+                  </div>
+                  <blockquote className="text-body leading-relaxed text-[0.93rem] flex-1">“{t.quote}”</blockquote>
+                  <figcaption className="mt-3 text-sm"><span className="font-bold text-ink">{t.author}</span> <span className="text-[var(--muted)]">· {t.location}</span></figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {/* ---------- Price + picture ---------- */}
+      <section id="instant-price" className="section scroll-mt-24 lg:scroll-mt-36" style={{ background: "var(--surface)" }}>
+        <div className="wrap grid lg:grid-cols-[0.9fr_1.1fr] lg:grid-rows-[auto_1fr] gap-x-14 gap-y-8 items-start">
+          <div>
+            <span className="pill mb-4"><Icon.Ruler width={14} height={14} /> Instant price + free AI preview</span>
+            <h2 className="font-display text-3xl md:text-[2.4rem] leading-[1.1] text-ink text-balance">Your price in seconds. Your own house, lit up, by email.</h2>
+            <p className="mt-4 text-[var(--muted-2)] leading-relaxed">
+              Slide to your roofline length for an installed price range. Add a photo of your home and we’ll email back an AI preview of it lit up {site.aiPreview.turnaround}. All we need is your name and a phone number or email.
+            </p>
+          </div>
+          <div className="card-light p-5 sm:p-7 lg:col-start-2 lg:row-start-1 lg:row-span-2">
+            <AiPreviewForm formId="home_price" lead="price" />
+          </div>
+          <div>
+            <ol className="space-y-3">
+              {[
+                ["Slide to your footage", "Roughly the length of eaves and peaks you want lit. A best guess is fine."],
+                ["Add a photo (optional)", "Front of the house from the street. We send it back lit up in the colours you pick."],
+                ["See it for real", "At the free on-site demo we measure, confirm the exact price and light a live sample on your house."],
+              ].map(([t, b], i) => (
+                <li key={t} className="flex gap-4">
+                  <span className="timeline-dot !w-9 !h-9 text-sm shrink-0 !shadow-none">{i + 1}</span>
+                  <div><p className="font-bold text-ink">{t}</p><p className="text-sm text-[var(--muted-2)]">{b}</p></div>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-6 card card-static overflow-hidden">
+              <table className="w-full text-sm">
+                <caption className="text-left px-4 pt-3 pb-1 text-xs font-bold uppercase tracking-[0.12em] text-[var(--muted-2)]">Typical installed ranges (CAD)</caption>
+                <tbody>
+                  {site.pricing.tiers.map((t) => (
+                    <tr key={t.ft} className="border-t" style={{ borderColor: "var(--border)" }}>
+                      <th scope="row" className="text-left font-semibold text-ink px-4 py-2">{t.ft} ft of roofline</th>
+                      <td className="text-right font-bold text-ink px-4 py-2">{cad(t.low)}–{cad(t.high)}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              <p className="px-4 pb-3 pt-1 text-xs text-[var(--muted-2)]">Longer rooflines add about {cad(site.pricing.perFtAbove)}/ft. {site.pricing.note}</p>
             </div>
           </div>
         </div>
@@ -184,42 +257,6 @@ export default function HomePage() {
         cta={{ label: "How permanent lighting works", href: "/permanent-lighting" }}
       />
 
-      {/* ---------- AI preview ---------- */}
-      <section className="section" style={{ background: "var(--bg)" }}>
-        <div className="wrap grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
-          <div>
-            <span className="pill mb-4"><Icon.Sparkle width={14} height={14} /> New · Free AI Home Preview</span>
-            <h2 className="font-display text-3xl md:text-[2.4rem] leading-[1.1] text-ink text-balance">Curious How It Would Look on Your House?</h2>
-            <p className="mt-4 text-[var(--muted)] leading-relaxed">{site.aiPreview.detail}</p>
-            <ol className="mt-6 space-y-3">
-              {[
-                ["Snap a photo", "Stand across the street and get the whole roofline in frame. Day or dusk both work."],
-                ["Upload it", "Takes 30 seconds. Tell us the colour you're picturing, or let us choose."],
-                ["Get your preview", `We email your AI preview ${site.aiPreview.turnaround}. Then book a demo to see it for real.`],
-              ].map(([t, b], i) => (
-                <li key={t} className="flex gap-4">
-                  <span className="timeline-dot !w-9 !h-9 text-sm shrink-0 !shadow-none">{i + 1}</span>
-                  <div><p className="font-bold text-ink">{t}</p><p className="text-sm text-[var(--muted)]">{b}</p></div>
-                </li>
-              ))}
-            </ol>
-            <div className="mt-7 flex flex-wrap gap-3">
-              <AiPreviewButton className="btn btn-primary btn-lg" />
-              <Link href="/ai-preview" className="btn btn-outline btn-lg">How it works</Link>
-            </div>
-          </div>
-          <div className="grid grid-cols-2 gap-3">
-            {[getPhoto("warm-white-permanent-roofline-lights-brick-home-garage-gable"), getPhoto("rainbow-permanent-roofline-lights-brick-home-garage-gable"), getPhoto("cool-white-permanent-roofline-lights-brick-home-garage-gable"), getPhoto("purple-and-teal-permanent-roofline-lights-brick-home-garage-gable")].map((p, i) => (
-              <div key={p.src} className={`relative aspect-[4/3] rounded-2xl overflow-hidden border border-[var(--border)] ${i % 3 === 0 ? "" : ""}`}>
-                <Image src={p.src} alt={p.alt} fill sizes="(max-width: 1024px) 50vw, 25vw" placeholder="blur" blurDataURL={p.blurDataURL} className="object-cover" />
-                <span className="absolute left-3 bottom-3 pill pill-white !text-[0.62rem] !py-1">{p.colour}</span>
-              </div>
-            ))}
-            <p className="col-span-2 text-center text-xs text-[var(--muted)]">The same house, four scenes. One system does all of it.</p>
-          </div>
-        </div>
-      </section>
-
       {/* ---------- Gallery teaser ---------- */}
       <section className="section" style={{ background: "var(--surface)" }}>
         <div className="wrap grid lg:grid-cols-[0.8fr_1.6fr] gap-10 items-center">
@@ -238,7 +275,7 @@ export default function HomePage() {
         </div>
       </section>
 
-      <Testimonials />
+      {moreReviews.length > 0 && <Testimonials items={moreReviews} />}
 
       {/* ---------- Occasions ---------- */}
       <section className="section" style={{ background: "var(--bg)" }}>

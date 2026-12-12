@@ -58,8 +58,8 @@ export default function AiPreviewPage() {
               </ol>
             </div>
             <div className="card-light p-5 sm:p-7">
-              <h2 className="text-xl font-bold text-ink">Upload your photo</h2>
-              <p className="text-sm text-[var(--muted)] mt-1 mb-5">We’ll email your preview {site.aiPreview.turnaround}.</p>
+              <h2 className="text-xl font-bold text-ink">Upload your photo, see your price</h2>
+              <p className="text-sm text-[var(--muted)] mt-1 mb-5">Your price range shows instantly. We’ll email your preview {site.aiPreview.turnaround}.</p>
               <AiPreviewForm formId="page" />
             </div>
           </div>

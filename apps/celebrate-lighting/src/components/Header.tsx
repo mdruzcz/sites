@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { usePathname } from "next/navigation";
-import { site } from "@/lib/site";
+import { site, telHref } from "@/lib/site";
 import { Icon } from "./Icons";
 import { useAiPreview } from "./AiPreviewProvider";
 
@@ -13,7 +13,8 @@ import { useAiPreview } from "./AiPreviewProvider";
  *
  * Desktop: row 1 = phone/hours (left) · logo (centre) · CTAs (right);
  * row 2 = the full nav, centred, with a Services dropdown.
- * Mobile: hamburger (left) · logo (centre) · call button (right).
+ * Mobile: hamburger (left) · logo (centre) · call (when site.phone is
+ * set) or AI preview button (right). Phone renders only when configured.
  *
  * Note the mobile drawer is a sibling of the blurred bar, not a child —
  * backdrop-filter turns the bar into a containing block for fixed
@@ -64,11 +65,17 @@ export function Header() {
                 <Icon.Menu />
               </button>
               <div className="hidden lg:flex items-center gap-5 text-sm">
+                {site.phone && (
+                  <a href={telHref(site.phone)} className="inline-flex items-center gap-2 min-h-[44px] font-bold text-ink hover:text-[var(--accent-ink)]">
+                    <span className="icon-tile !w-9 !h-9"><Icon.Phone width={16} height={16} /></span>
+                    {site.phone}
+                  </a>
+                )}
                 <span className="inline-flex items-center gap-2 min-h-[44px] font-semibold text-ink">
                   <span className="icon-tile !w-9 !h-9"><Icon.Pin width={16} height={16} /></span>
                   Woodstock, ON
                 </span>
-                <span className="hidden xl:inline text-[var(--muted)]">Serving Southwestern Ontario</span>
+                {!site.phone && <span className="hidden xl:inline text-[var(--muted)]">Serving Southwestern Ontario</span>}
               </div>
             </div>
 
@@ -86,15 +93,25 @@ export function Header() {
 
             {/* Right: mobile call / desktop CTAs */}
             <div className="flex items-center justify-end gap-2">
-              <button
-                type="button"
-                onClick={openPreview}
-                className="lg:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 rounded-xl text-[var(--accent-ink)] hover:bg-[var(--surface-2)]"
-                aria-label={site.aiPreview.cta}
-              >
-                <Icon.Sparkle />
-              </button>
-              <button type="button" onClick={openPreview} className="hidden lg:inline-flex btn btn-outline btn-sm">
+              {site.phone ? (
+                <a
+                  href={telHref(site.phone)}
+                  className="lg:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 rounded-xl text-[var(--accent-ink)] hover:bg-[var(--surface-2)]"
+                  aria-label={`Call ${site.name} at ${site.phone}`}
+                >
+                  <Icon.Phone />
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => openPreview("photo")}
+                  className="lg:hidden inline-flex items-center justify-center w-11 h-11 -mr-2 rounded-xl text-[var(--accent-ink)] hover:bg-[var(--surface-2)]"
+                  aria-label={site.aiPreview.cta}
+                >
+                  <Icon.Sparkle />
+                </button>
+              )}
+              <button type="button" onClick={() => openPreview("photo")} className="hidden lg:inline-flex btn btn-outline btn-sm">
                 <Icon.Sparkle width={16} height={16} />
                 {site.aiPreview.ctaShort}
               </button>
@@ -192,11 +209,16 @@ export function Header() {
                 </ul>
               </div>
               <div className="space-y-2 pt-2">
-                <button type="button" onClick={() => { setOpen(false); openPreview(); }} className="btn btn-outline w-full">
+                {site.phone && (
+                  <a href={telHref(site.phone)} className="btn btn-dark w-full"><Icon.Phone width={18} height={18} /> Call {site.phone}</a>
+                )}
+                <button type="button" onClick={() => { setOpen(false); openPreview("price"); }} className="btn btn-outline w-full">
+                  <Icon.Ruler width={16} height={16} /> Get my instant price
+                </button>
+                <button type="button" onClick={() => { setOpen(false); openPreview("photo"); }} className="btn btn-outline w-full">
                   <Icon.Sparkle width={16} height={16} /> {site.aiPreview.cta}
                 </button>
                 <Link href="/contact" className="btn btn-primary w-full">{site.demo.ctaLong}</Link>
-                <Link href="/ai-preview" className="btn btn-gold w-full"><Icon.Sparkle width={18} height={18} /> Free AI Preview</Link>
               </div>
               <p className="text-xs text-[var(--muted)] text-center">{site.hours}</p>
             </div>

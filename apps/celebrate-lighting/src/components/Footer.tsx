@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import { site } from "@/lib/site";
+import { site, telHref } from "@/lib/site";
 import { getCities } from "@/lib/content";
 import { Icon } from "./Icons";
 
@@ -72,6 +72,13 @@ export function Footer() {
           <div>
             <h3 className="text-xs font-bold uppercase tracking-[0.14em] text-[var(--muted)] mb-4">Contact</h3>
             <ul className="space-y-3 text-sm">
+              {site.phone && (
+                <li>
+                  <a href={telHref(site.phone)} className="flex items-center gap-3 text-white font-semibold hover:text-[var(--accent)] min-h-[44px]">
+                    <span className="icon-tile !w-9 !h-9"><Icon.Phone width={16} height={16} /></span>{site.phone}
+                  </a>
+                </li>
+              )}
               <li>
                 <Link href="/contact" className="flex items-center gap-3 text-white font-semibold hover:text-[var(--accent)] min-h-[44px]">
                   <span className="icon-tile !w-9 !h-9"><Icon.Mail width={16} height={16} /></span>Send us a request

@@ -21,18 +21,31 @@ export async function POST(req: Request) {
   const phone = String(body.phone ?? "").trim();
   const email = String(body.email ?? "").trim();
   const service = String(body.service ?? "").trim();
-  if (!name || !phone || !email || !service) {
+  // The full forms send name + phone + email; the AI preview popup sends an
+  // email (and optional first name) only. A way to reach them is the minimum.
+  if (!service || (!phone && !email)) {
     return Response.json({ error: "All required fields must be filled." }, { status: 400 });
+  }
+  if (email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    return Response.json({ error: "That email address doesn't look right." }, { status: 400 });
   }
 
   const extras: string[] = [];
   if (body.preferredContact) extras.push(`Preferred contact: ${body.preferredContact}`);
   if (body.formId) extras.push(`Source: ${body.formId}`);
+  // CASL: record exactly what was (or wasn't) agreed to, and when.
+  if (typeof body.consent === "boolean") {
+    extras.push(
+      body.consent
+        ? `Marketing email consent (CASL): YES, checkbox ticked ${new Date().toISOString()}${body.consentText ? ` - "${String(body.consentText).slice(0, 300)}"` : ""}`
+        : "Marketing email consent (CASL): no (only reply about this request)"
+    );
+  }
   const message = [String(body.message ?? "").trim(), ...extras].filter(Boolean).join("\n") || null;
   const attribution = formatAttribution(body.attribution);
 
   const row = {
-    name,
+    name: name || "Website visitor",
     phone,
     email,
     address: body.address ? String(body.address) : null,
@@ -43,11 +56,11 @@ export async function POST(req: Request) {
   // Email is the critical path; the DB row is the backup.
   const emailed = await sendEmail({
     to: NOTIFY_TO(),
-    replyTo: email,
-    subject: `New Lead: ${service} - ${name}${attribution.adSource ? ` [${attribution.adSource}]` : ""}`,
+    replyTo: email || undefined,
+    subject: `New Lead: ${service} - ${name || email || phone}${attribution.adSource ? ` [${attribution.adSource}]` : ""}`,
     html: `
       <h2>New Lead — Celebrate Lighting</h2>
-      <p><strong>Name:</strong> ${escapeHtml(name)}</p>
+      <p><strong>Name:</strong> ${escapeHtml(name || "not given")}</p>
       <p><strong>Phone:</strong> <a href="tel:${escapeHtml(phone)}">${escapeHtml(phone)}</a></p>
       <p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
       <p><strong>Address:</strong> ${escapeHtml(row.address ?? "Not provided")}</p>

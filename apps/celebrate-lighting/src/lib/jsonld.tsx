@@ -1,4 +1,4 @@
-import { site } from "./site";
+import { site, telHref } from "./site";
 import type { Service, Testimonial } from "./content";
 
 const OG_IMAGE = `${site.url}/images/gallery/rainbow-permanent-roofline-lights-two-storey-stone-and-siding-home.jpg`;
@@ -24,6 +24,7 @@ export function localBusinessSchema(testimonials?: Testimonial[]) {
     },
     geo: { "@type": "GeoCoordinates", latitude: site.geo.lat, longitude: site.geo.lng },
     url: site.url,
+    ...(site.phone ? { telephone: telHref(site.phone).replace("tel:", "") } : {}),
     sameAs: [site.instagram],
     areaServed: site.serviceAreas.map((city) => ({ "@type": "City", name: city })),
     hasOfferCatalog: {
