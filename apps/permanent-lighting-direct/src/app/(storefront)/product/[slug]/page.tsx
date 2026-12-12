@@ -8,7 +8,7 @@ import { ScratchCard } from "@/components/scratch-card";
 import { ProductCard } from "@/components/product-card";
 import { Photo } from "@/components/photo";
 import { relatedProducts } from "@/lib/related";
-import { getKit, kitBom, kitLightCount, kitTrackFeet, kitSaving } from "@/lib/kits";
+import { getKit, kitBom, kitLightCount, kitTrackFeet, kitSaving, kitDescription } from "@/lib/kits";
 import { SITE_URL, formatCad } from "@/lib/utils";
 
 export const revalidate = 3600;
@@ -23,9 +23,17 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   if (!product) return { title: "Product not found" };
   const img = primaryImage(product)?.public_url;
   const url = `${SITE_URL}/product/${product.slug}`;
+  // Kit meta descriptions stored in Supabase quote a price ("$1,729.20 CAD") that went stale when
+  // kit prices changed; swap in the live variant price so search snippets match checkout.
+  const prices = (product.ecom_variants ?? []).filter((v) => v.is_active).map((v) => Number(v.price_cad));
+  const storedDescription = product.meta_description ?? product.short_description ?? undefined;
+  const description =
+    getKit(product.slug) && storedDescription && prices.length
+      ? storedDescription.replace(/\$[\d,]+\.\d{2} CAD/, `${formatCad(Math.min(...prices), 2)} CAD`)
+      : storedDescription;
   return {
     title: (product.meta_title ?? product.name).replace(/\s*\|\s*Permanent Lighting Direct\s*$/i, ""),
-    description: product.meta_description ?? product.short_description ?? undefined,
+    description,
     alternates: { canonical: url },
     openGraph: { type: "website", url, title: product.name, description: product.short_description ?? undefined, images: img ? [img] : [] },
     twitter: { card: "summary_large_image", title: product.name, description: product.short_description ?? undefined }
@@ -73,6 +81,9 @@ export default async function ProductPage({ params }: PageProps) {
   const min = prices.length ? Math.min(...prices) : 0;
   const max = prices.length ? Math.max(...prices) : 0;
   const kit = getKit(product.slug);
+  // Kits render their body from kits.json (kitDescription) so copy changes there go live without
+  // re-syncing the Supabase product record, whose copy still said "free shipping over $500".
+  const longDescription = kit ? kitDescription(kit) : product.long_description;
   const [related, categories] = await Promise.all([relatedProducts(product, 5), getCategories()]);
   const catIds = new Set((product.ecom_product_categories ?? []).map((j) => j.category_id));
   const category = categories.find((c) => catIds.has(c.id)) ?? null;
@@ -211,13 +222,13 @@ export default async function ProductPage({ params }: PageProps) {
         </section>
       )}
 
-      {product.long_description && (
+      {longDescription && (
         <section className="mt-16 grid gap-10 lg:grid-cols-[1fr_1.1fr]">
           <div>
             <p className="eyebrow eyebrow-rule text-[var(--color-accent-dark)]">Details</p>
             <h2 className="font-display h3-fluid mt-5">Specifications and notes.</h2>
           </div>
-          <article className="prose-clean max-w-none text-[0.98rem] text-[var(--color-text-soft)]">{renderMarkdown(product.long_description)}</article>
+          <article className="prose-clean max-w-none text-[0.98rem] text-[var(--color-text-soft)]">{renderMarkdown(longDescription)}</article>
         </section>
       )}
 

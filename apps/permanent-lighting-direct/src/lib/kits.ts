@@ -47,6 +47,11 @@ export const kitLightCount = (kit: Kit) => (kit.bom.strand ?? 0) * LIGHTS_PER_ST
 export const kitTrackFeet = (kit: Kit) => Math.round((kit.bom.track ?? 0) * TRACK_PIECE_FEET);
 export const kitSaving = (kit: Kit) => kit.installedLow - kit.price;
 export const kitPerFoot = (kit: Kit) => kit.price / kit.feet;
+/** Cheapest to dearest kit price per foot, e.g. "$14.52–29.10". Derived from kits.json so copy never goes stale. */
+export function kitPerFootLabel(): string {
+  const perFoot = kits.map(kitPerFoot);
+  return `$${Math.min(...perFoot).toFixed(2)}–${Math.max(...perFoot).toFixed(2)}`;
+}
 export const kitTitle = (kit: Kit) => `Permanent Lighting Kit – ${kit.feet} ft`;
 
 /** Markdown body used for the kit product records in Supabase and the kit page. */

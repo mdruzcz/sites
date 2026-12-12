@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Photo } from "@/components/photo";
-import { kits, kitLightCount, kitTrackFeet, kitBom, getKitByFeet } from "@/lib/kits";
+import { kits, kitLightCount, kitTrackFeet, kitBom, getKitByFeet, kitPerFootLabel } from "@/lib/kits";
 import { articles, articlePhoto } from "@/lib/resources";
 import { formatCad } from "@/lib/utils";
 import { ScratchCard } from "@/components/scratch-card";
@@ -229,9 +229,10 @@ export function Occasions() {
 
 /* ------------------------------------------------------------ Compare */
 export function CompareBand() {
+  const kit100 = getKitByFeet(100);
   const rows = [
     ["Professional install (Trimlight, Jellyfish, local)", "$25–40 / ft", "Contractor crew", "Pro-grade track & pucks", "Service contract"],
-    ["Permanent Lighting Direct kit", "$12.60–25 / ft", "You, in a weekend", "Same pro-grade track & pucks", "Email support, 5-year warranty"],
+    ["Permanent Lighting Direct kit", `${kitPerFootLabel()} / ft`, "You, in a weekend", "Same pro-grade track & pucks", "Email support, 5-year warranty"],
     ["Consumer strip kits (Govee, Eufy)", "$2–4 / ft", "Adhesive strip", "Visible strip and wire", "Boilerplate, short life"]
   ];
   return (
@@ -240,7 +241,7 @@ export function CompareBand() {
         <div className="max-w-2xl">
           <p className="eyebrow eyebrow-rule text-[var(--color-accent-dark)]">Honest comparison</p>
           <h2 className="font-display h2-fluid mt-5">Pro hardware without the pro invoice.</h2>
-          <p className="lead mt-4 text-[var(--color-text-soft)]">A 100 ft kit is {formatCad(1729.2, 2)}. The same 100 ft installed by a crew typically runs {formatCad(2129.2, 2)} to {formatCad(2555.04, 2)} with us, and far more with the national brands.</p>
+          <p className="lead mt-4 text-[var(--color-text-soft)]">A 100 ft kit is {formatCad(kit100?.price ?? 0, 0)}. The same 100 ft installed by a crew typically runs {formatCad(kit100?.installedLow ?? 0, 0)} to {formatCad(kit100?.installedHigh ?? 0, 0)} with us, and far more with the national brands.</p>
         </div>
         <div className="mt-10 overflow-x-auto rounded-2xl border border-[var(--color-border)]">
           <table className="table-clean min-w-[720px]">

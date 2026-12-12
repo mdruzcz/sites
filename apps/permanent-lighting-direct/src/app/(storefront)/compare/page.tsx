@@ -2,20 +2,22 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { PageHero } from "@/components/page-hero";
 import { Photo } from "@/components/photo";
-import { kits, kitSaving } from "@/lib/kits";
+import { kits, kitSaving, kitPerFootLabel, getKitByFeet } from "@/lib/kits";
 import { SITE_URL, formatCad } from "@/lib/utils";
+
+const KIT_PER_FOOT = kitPerFootLabel();
+const KIT_100_PRICE = getKitByFeet(100)?.price ?? 0;
 
 export const metadata: Metadata = {
   title: "DIY Kit vs Professional Install vs Consumer Strips",
-  description:
-    "Honest comparison of permanent lighting options in Canada: professional installs at $25-40 per foot, our DIY 12V kits at $12.60-25 per foot, and $2-4 per foot consumer strip kits. Hardware, install, support and lifespan.",
+  description: `Honest comparison of permanent lighting options in Canada: professional installs at $25-40 per foot, our DIY 12V kits at ${KIT_PER_FOOT} per foot, and $2-4 per foot consumer strip kits. Hardware, install, support and lifespan.`,
   alternates: { canonical: `${SITE_URL}/compare` },
   openGraph: { title: "DIY Kit vs Professional Install | Permanent Lighting Direct", description: "What you get at each price point, side by side.", url: `${SITE_URL}/compare` }
 };
 
 const ROWS: [string, string, string, string][] = [
-  ["Price per foot", "$25–40", "$12.60–25", "$2–4"],
-  ["100 ft example", "$2,500–4,000", formatCad(1729.2, 2), "$200–400"],
+  ["Price per foot", "$25–40", KIT_PER_FOOT, "$2–4"],
+  ["100 ft example", "$2,500–4,000", formatCad(KIT_100_PRICE, 0), "$200–400"],
   ["Light source", "RGBW pucks in aluminum track", "RGBW pucks in aluminum track", "Adhesive LED strip"],
   ["Daytime look", "Track hidden in soffit", "Track hidden in soffit", "Visible strip and wire"],
   ["White quality", "Dedicated warm white diode", "Dedicated warm white diode", "Mixed RGB, often pinkish"],
