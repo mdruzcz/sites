@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useRef, useState, useTransition } from "react";
+import { useEffect, useMemo, useRef, useState, useTransition } from "react";
 import Link from "next/link";
 import type { Cart } from "@/lib/cart";
 import { CheckoutSummary } from "@/components/checkout-summary";
@@ -12,8 +12,8 @@ import {
   FREE_RADIUS_KM,
   PROVINCES,
   SHOP,
-  LOCAL_KIT_PROMO,
   estimateTotals,
+  kitPromo,
   localKitDiscount,
   normalizePostal,
   postalMatchesProvince,
@@ -50,13 +50,23 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
   const set = (k: Field) => (e: React.ChangeEvent<HTMLInputElement | HTMLSelectElement | HTMLTextAreaElement>) =>
     setF((prev) => ({ ...prev, [k]: k === "postal" ? e.target.value.toUpperCase() : e.target.value }));
 
+  // Christmas scratch-card prize (server checks the same signed cookie at payment).
+  const [scratchPct, setScratchPct] = useState(0);
+  useEffect(() => {
+    fetch("/api/promo/scratch")
+      .then((r) => r.json())
+      .then((j: { pct?: number | null }) => setScratchPct(typeof j.pct === "number" ? j.pct : 0))
+      .catch(() => {});
+  }, []);
+
   const postal = normalizePostal(f.postal);
   const mismatch = postal ? !postalMatchesProvince(postal, f.province) : false;
   const totals = useMemo(() => {
     if (!postal || mismatch) return null;
     const lines = cart.items.map((l) => ({ productName: l.product_name, sku: l.sku, unitPriceCad: l.unit_price_cad, quantity: l.quantity }));
-    return estimateTotals(cart.subtotal_cad, postal, f.province, localKitDiscount(lines, quoteShipping(postal)));
-  }, [postal, mismatch, cart.items, cart.subtotal_cad, f.province]);
+    return estimateTotals(cart.subtotal_cad, postal, f.province, localKitDiscount(lines, quoteShipping(postal), new Date(), scratchPct));
+  }, [postal, mismatch, cart.items, cart.subtotal_cad, f.province, scratchPct]);
+  const promo = totals ? kitPromo(totals.shipping, scratchPct) : null;
 
   function submit(e: React.FormEvent) {
     e.preventDefault();
@@ -146,8 +156,8 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
             {totals?.shipping?.free && (
               <p className="rounded-md bg-emerald-50 px-3 py-2 font-medium text-emerald-800">
                 ✓ Free shipping{totals.shipping.km != null ? <>. You&rsquo;re about {totals.shipping.km} km from our {SHOP.town}, Ontario shop.</> : <> to {totals.shipping.postal}.</>}
-                {totals.discount > 0 && (
-                  <> Plus {LOCAL_KIT_PROMO.pct}% off your kit: you save {formatCad(totals.discount, 2)}.</>
+                {totals.discount > 0 && promo && (
+                  <> Plus {promo.pct}% off your kit{promo.kind === "scratch" ? " from your Christmas scratch card" : ""}: you save {formatCad(totals.discount, 2)}.</>
                 )}
               </p>
             )}
@@ -226,7 +236,11 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
         </p>
       </form>
 
-      <CheckoutSummary cart={cart} totals={totals} />
+      <CheckoutSummary
+        cart={cart}
+        totals={totals}
+        discountLabel={promo ? (promo.kind === "scratch" ? `Christmas scratch card (${promo.pct}% off kits)` : `Local kit discount (${promo.pct}%)`) : undefined}
+      />
     </div>
   );
 }

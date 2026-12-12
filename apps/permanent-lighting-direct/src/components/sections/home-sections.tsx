@@ -4,6 +4,7 @@ import { Photo } from "@/components/photo";
 import { kits, kitLightCount, kitTrackFeet, kitBom, getKitByFeet } from "@/lib/kits";
 import { articles, articlePhoto } from "@/lib/resources";
 import { formatCad } from "@/lib/utils";
+import { ScratchCard } from "@/components/scratch-card";
 
 /* ------------------------------------------------------------------ Hero */
 export function Hero() {
@@ -80,6 +81,7 @@ export function KitBand() {
   return (
     <section className="bg-[var(--color-bg)]">
       <div className="shell section">
+        <ScratchCard className="mb-10 max-w-xl" />
         <div className="flex flex-wrap items-end justify-between gap-6">
           <div className="max-w-2xl">
             <p className="eyebrow eyebrow-rule text-[var(--color-accent-dark)]">Complete kits</p>

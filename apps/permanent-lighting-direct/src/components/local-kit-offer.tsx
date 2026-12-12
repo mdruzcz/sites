@@ -12,7 +12,7 @@ export function LocalKitOffer({ price, className = "" }: { price?: number; class
   return (
     <div className={`rounded-xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-900 ${className}`}>
       <p className="font-semibold">
-        Southwestern Ontario: {LOCAL_KIT_PROMO.pct}% off kits{saving ? ` (save ${formatCad(saving, 0)})` : ""} + free delivery
+        Southwestern Ontario: {LOCAL_KIT_PROMO.pct}% off kits{saving ? ` (save ${formatCad(saving, 0)})` : ""}
       </p>
       <p className="mt-1 text-emerald-800">
         For delivery within {FREE_RADIUS_KM} km of our {SHOP.town} shop: London, St. Thomas, Woodstock, Kitchener-Waterloo, Sarnia, Windsor,

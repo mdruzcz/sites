@@ -20,7 +20,8 @@ import type { SupabaseClient } from "@supabase/supabase-js";
 import {
   estimateTotals,
   isProvince,
-  LOCAL_KIT_PROMO,
+  kitPromo,
+  kitPromoLabel,
   localKitDiscount,
   localKitUnitDiscount,
   normalizePostal,
@@ -141,6 +142,8 @@ export async function createOrderAndSession(opts: {
   /** The customer ticked "this is the right track colour" on the checkout page.
    *  Required whenever the order has a kit, track or colour-matched screws. */
   trackColourConfirmed?: boolean;
+  /** Christmas scratch-card prize (percent off kits), already verified from the signed cookie. */
+  scratchPct?: number;
 }): Promise<{ ok: true; url: string; orderNumber: string } | { ok: false; error: string; status: number }> {
   const { service, stripe, store, lines, customer } = opts;
   if (!lines.length) return { ok: false, error: "Your cart is empty.", status: 400 };
@@ -158,9 +161,11 @@ export async function createOrderAndSession(opts: {
   const shipping = quoteShipping(customer.postal);
   const tax = taxFor(customer.province);
   if (!shipping || !tax) return { ok: false, error: "Please check your postal code and province.", status: 400 };
-  // Local kit promo: kits shipped inside the free radius get LOCAL_KIT_PROMO.pct off (see policy.ts).
+  // Kit promo: the bigger of the local promo and the scratch-card prize (see kitPromo in policy.ts).
   const now = new Date();
-  const discount = localKitDiscount(lines, shipping, now);
+  const scratchPct = opts.scratchPct ?? 0;
+  const promo = kitPromo(shipping, scratchPct, now);
+  const discount = localKitDiscount(lines, shipping, now, scratchPct);
   const totals = estimateTotals(subtotal, customer.postal, customer.province, discount);
 
   // 1) Pending order. The table default numbers it from a shared sequence with
@@ -205,7 +210,7 @@ export async function createOrderAndSession(opts: {
       quantity: l.quantity,
       unit_price_cad: l.unitPriceCad,
       line_subtotal_cad: round2(l.unitPriceCad * l.quantity),
-      line_tax_cad: round2(((l.unitPriceCad - localKitUnitDiscount(l, shipping, now)) * l.quantity * tax.rate) / 100)
+      line_tax_cad: round2(((l.unitPriceCad - localKitUnitDiscount(l, shipping, now, scratchPct)) * l.quantity * tax.rate) / 100)
     }))
   );
   const recipient = `${customer.firstName} ${customer.lastName}`.trim();
@@ -234,7 +239,7 @@ export async function createOrderAndSession(opts: {
     // Promo lines are charged at the discounted unit price so Stripe's total matches
     // the order (list price stays on the order item; the saving is discount_cad).
     const lineItems: Stripe.Checkout.SessionCreateParams.LineItem[] = lines.map((l) => {
-      const off = localKitUnitDiscount(l, shipping, now);
+      const off = localKitUnitDiscount(l, shipping, now, scratchPct);
       const base = /^default$/i.test(l.variantName) ? l.productName : `${l.productName} (${l.variantName})`;
       return {
         quantity: l.quantity,
@@ -243,7 +248,7 @@ export async function createOrderAndSession(opts: {
           currency: "cad",
           unit_amount: cents(l.unitPriceCad - off),
           product_data: {
-            name: off > 0 ? `${base} · ${LOCAL_KIT_PROMO.pct}% local discount` : base,
+            name: off > 0 && promo ? `${base} · ${kitPromoLabel(promo)}` : base,
             metadata: { sku: l.sku }
           }
         }

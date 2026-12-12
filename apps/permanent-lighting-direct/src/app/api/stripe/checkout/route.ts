@@ -5,6 +5,7 @@ import { getStore } from "@/lib/catalog";
 import { getServiceSupabase } from "@/lib/supabase/server";
 import { storeConfig } from "@/lib/store-brand";
 import { createOrderAndSession, parseCustomer, type CheckoutLine } from "@/lib/orders/checkout-server";
+import { currentScratchPct } from "@/lib/promo/scratch";
 
 export const dynamic = "force-dynamic";
 
@@ -54,7 +55,8 @@ export async function POST(req: Request) {
     customer: parsed.customer,
     cancelPath: "/checkout",
     metadata: { cart_id: cart.id },
-    trackColourConfirmed: body.trackColourConfirmed === true
+    trackColourConfirmed: body.trackColourConfirmed === true,
+    scratchPct: (await currentScratchPct()) ?? 0
   });
   if (!result.ok) return NextResponse.json({ error: result.error }, { status: result.status });
   return NextResponse.json({ url: result.url, order_number: result.orderNumber });

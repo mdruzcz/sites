@@ -4,7 +4,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { getProduct, primaryImage, getCategories } from "@/lib/catalog";
 import { ProductPurchase } from "@/components/product-purchase";
-import { LocalKitOffer } from "@/components/local-kit-offer";
+import { ScratchCard } from "@/components/scratch-card";
 import { ProductCard } from "@/components/product-card";
 import { Photo } from "@/components/photo";
 import { relatedProducts } from "@/lib/related";
@@ -165,7 +165,7 @@ export default async function ProductPage({ params }: PageProps) {
             </ul>
           )}
 
-          {kit && <LocalKitOffer price={min} className="mt-5" />}
+          {kit && <ScratchCard compact className="mt-5" />}
 
           <ProductPurchase
             productName={product.name}

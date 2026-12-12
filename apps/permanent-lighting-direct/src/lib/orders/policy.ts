@@ -192,8 +192,9 @@ const round2 = (n: number) => Math.round(n * 100) / 100;
 // ---------------------------------------------------------------------------
 export const LOCAL_KIT_PROMO = {
   pct: 5,
-  /** Last moment the offer applies (Eastern). Change this to extend or end it. */
-  endsAt: "2026-12-31T23:59:59-05:00",
+  /** Last moment the offer applies (Eastern). Change this to extend or end it.
+   *  Ended Dec 11 2026: replaced by the Christmas scratch card (every prize is 5% or more). */
+  endsAt: "2026-12-11T00:00:00-05:00",
   endsLabel: "December 31",
   label: "Southwestern Ontario 5% off kits"
 } as const;
@@ -207,23 +208,70 @@ export function isKitLine(productName: string, sku?: string | null): boolean {
   return /^permanent lighting kit/i.test(productName.trim()) || /^PLD-(LED-HOUSING-PACKAGE|KIT)-/i.test(sku ?? "");
 }
 
-/** Per-unit discount for one line (0 when the promo doesn't apply). */
+// ---------------------------------------------------------------------------
+// Christmas scratch card (PLD only; Matt, 2026-12-11): a visitor scratches a card
+// on the kit pages and wins SCRATCH_PROMO.prizes[] percent off complete kits. The
+// prize is rolled once on the server and kept in a signed cookie (lib/promo/scratch.ts),
+// so refreshing never re-rolls. It does not stack with the local promo: the bigger
+// of the two applies to each kit line.
+// ---------------------------------------------------------------------------
+export const SCRATCH_PROMO = {
+  /** Percent off kits and the share of visitors who win it (weights sum to 100). */
+  prizes: [
+    { pct: 5, weight: 70 },
+    { pct: 7, weight: 22 },
+    { pct: 10, weight: 8 }
+  ],
+  endsAt: "2026-12-31T23:59:59-05:00",
+  endsLabel: "December 31",
+  label: "Christmas scratch card"
+} as const;
+
+export function scratchPromoActive(now: Date = new Date()): boolean {
+  return now.getTime() <= new Date(SCRATCH_PROMO.endsAt).getTime();
+}
+
+export function isScratchPct(n: unknown): n is number {
+  return typeof n === "number" && SCRATCH_PROMO.prizes.some((p) => p.pct === n);
+}
+
+/** Which kit promo applies and at what percent: the bigger of local and scratch. */
+export function kitPromo(
+  shipping: ShippingQuote | null,
+  scratchPct = 0,
+  now: Date = new Date()
+): { pct: number; kind: "local" | "scratch" } | null {
+  const local = shipping?.km != null && localKitPromoActive(now) ? LOCAL_KIT_PROMO.pct : 0;
+  const scratch = isScratchPct(scratchPct) && scratchPromoActive(now) ? scratchPct : 0;
+  if (!local && !scratch) return null;
+  return scratch > local ? { pct: scratch, kind: "scratch" } : { pct: local, kind: "local" };
+}
+
+/** Wording on the Stripe line and invoice, e.g. "7% Christmas scratch discount". */
+export function kitPromoLabel(p: { pct: number; kind: "local" | "scratch" }): string {
+  return p.kind === "scratch" ? `${p.pct}% Christmas scratch discount` : `${p.pct}% local discount`;
+}
+
+/** Per-unit discount for one line (0 when no promo applies). */
 export function localKitUnitDiscount(
   line: { productName: string; sku?: string | null; unitPriceCad: number },
   shipping: ShippingQuote | null,
-  now: Date = new Date()
+  now: Date = new Date(),
+  scratchPct = 0
 ): number {
-  if (shipping?.km == null || !localKitPromoActive(now) || !isKitLine(line.productName, line.sku)) return 0;
-  return round2((line.unitPriceCad * LOCAL_KIT_PROMO.pct) / 100);
+  const promo = kitPromo(shipping, scratchPct, now);
+  if (!promo || !isKitLine(line.productName, line.sku)) return 0;
+  return round2((line.unitPriceCad * promo.pct) / 100);
 }
 
 /** Total promo discount for an order. */
 export function localKitDiscount(
   lines: { productName: string; sku?: string | null; unitPriceCad: number; quantity: number }[],
   shipping: ShippingQuote | null,
-  now: Date = new Date()
+  now: Date = new Date(),
+  scratchPct = 0
 ): number {
-  return round2(lines.reduce((n, l) => n + localKitUnitDiscount(l, shipping, now) * l.quantity, 0));
+  return round2(lines.reduce((n, l) => n + localKitUnitDiscount(l, shipping, now, scratchPct) * l.quantity, 0));
 }
 
 export interface OrderTotals {
