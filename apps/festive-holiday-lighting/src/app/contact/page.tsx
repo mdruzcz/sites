@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { PageHero } from "@/components/PageHero";
 import { PICKS } from "@/lib/photos";
@@ -21,7 +20,6 @@ export default function ContactPage() {
       <PageHero photo={PICKS.heroContact} eyebrow="Free quote" title="Send us a photo. We'll send back a price." intro="Call, or use the form below. Cameron replies within 24 hours, usually the same day." crumbs={[{ label: "Contact" }]} compact form={false} />
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

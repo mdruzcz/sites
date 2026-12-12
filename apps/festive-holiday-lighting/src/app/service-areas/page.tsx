@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { CtaBand } from "@/components/CtaBand";
 import { PageHero } from "@/components/PageHero";
@@ -39,7 +38,6 @@ export default function ServiceAreasPage() {
       <CtaBand heading="Not on the list? Ask anyway." sub="We regularly travel beyond these cities for larger residential and commercial projects." />
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

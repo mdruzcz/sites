@@ -3,7 +3,6 @@ import Script from "next/script";
 import { NavBar } from "./NavBar";
 import { Contact } from "./Contact";
 import { Footer } from "./Footer";
-import { CallNowFab } from "./CallNowFab";
 import { CtaBand } from "./CtaBand";
 import { FAQ } from "./FAQ";
 import { Testimonials } from "./Testimonials";
@@ -97,7 +96,6 @@ export function CityPage({ city }: { city: City }) {
       </section>
       <Contact cityName={city.name} />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

@@ -4,6 +4,8 @@ export const site = {
   tagline: "Professional Holiday & Permanent Lighting",
   phone: "(289) 426-5764",
   phoneHref: "tel:+12894265764",
+  /** Public customer email. Empty = the mobile bar hides its Email button. */
+  email: "",
   address: {
     city: "Hamilton",
     region: "ON",

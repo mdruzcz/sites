@@ -3,7 +3,6 @@ import Link from "next/link";
 import Script from "next/script";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { PageHero } from "@/components/PageHero";
 import { Photo } from "@/components/Photo";
@@ -55,7 +54,6 @@ export default function ResourcesPage() {
       </section>
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

@@ -2,7 +2,6 @@ import Link from "next/link";
 import Script from "next/script";
 import { NavBar } from "./NavBar";
 import { Footer } from "./Footer";
-import { CallNowFab } from "./CallNowFab";
 import { Contact } from "./Contact";
 import { CtaBand } from "./CtaBand";
 import { FAQ } from "./FAQ";
@@ -85,7 +84,6 @@ export function ServicePage({ c }: { c: ServicePageContent }) {
       <FAQ faqs={c.faqs} title={`${svc?.shortName ?? c.eyebrow} questions`} />
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

@@ -1,7 +1,7 @@
 import Link from "next/link";
 import Script from "next/script";
 import { Photo } from "./Photo";
-import { HeroQuoteForm } from "./HeroQuoteForm";
+import { PriceQuoteForm } from "./PriceQuoteForm";
 import { site } from "@/lib/site";
 
 interface Crumb {
@@ -51,13 +51,13 @@ export function PageHero({ photo, photoAlt, eyebrow, title, intro, crumbs = [], 
           <h1 className="font-display display mt-4 max-w-2xl text-white drop-shadow-sm">{title}</h1>
           {intro && <p className="lead mt-5 max-w-xl text-white/85">{intro}</p>}
           <div className="mt-7 flex flex-wrap gap-3">
-            <a href="#contact" className="btn-candy lg:hidden">Get a free quote</a>
-            <a href={site.phoneHref} className="btn-white">{site.phone}</a>
+            <a href="#get-price" className="btn-candy lg:hidden">See my price</a>
+            <a href={site.phoneHref} className="btn-white" aria-label={`Call ${site.phone}`}>{site.phone}</a>
           </div>
         </div>
         {form && (
           <div className="hidden lg:block">
-            <HeroQuoteForm city={formCity} service={formService} />
+            <PriceQuoteForm variant="hero" placement="page-hero" city={formCity} service={formService} />
           </div>
         )}
       </div>

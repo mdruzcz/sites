@@ -3,7 +3,6 @@ import Link from "next/link";
 import Script from "next/script";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { CtaBand } from "@/components/CtaBand";
 import { FAQ } from "@/components/FAQ";
@@ -105,7 +104,6 @@ export default function PermanentLightingPage() {
       <FAQ faqs={faqs} title="Permanent lighting questions" />
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

@@ -4,7 +4,6 @@ import Script from "next/script";
 import { notFound } from "next/navigation";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { PageHero } from "@/components/PageHero";
 import { ArticleBody } from "@/components/ArticleBody";
@@ -100,7 +99,6 @@ export default async function GuidePage({ params }: { params: Promise<{ slug: st
       </article>
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

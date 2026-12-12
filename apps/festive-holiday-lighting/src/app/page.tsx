@@ -10,12 +10,12 @@ import { PermanentLightsSection } from "@/components/PermanentLightsSection";
 import { WhyChoose } from "@/components/WhyChoose";
 import { Process } from "@/components/Process";
 import { Testimonials } from "@/components/Testimonials";
+import { ReviewsStrip } from "@/components/ReviewsStrip";
 import { ServiceAreas } from "@/components/ServiceAreas";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
 import { CtaBand } from "@/components/CtaBand";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { VideoLoop } from "@/components/VideoLoop";
 import { Photo } from "@/components/Photo";
 import { homeFaqs } from "@/lib/faqs";
@@ -81,6 +81,7 @@ export default function HomePage() {
       {videoObjectSchema && <Script id="video-object-schema" type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(videoObjectSchema) }} />}
       <NavBar />
       <Hero />
+      <ReviewsStrip />
       <TrustBar />
       <ServicesGrid />
 
@@ -148,9 +149,8 @@ export default function HomePage() {
 
       <CtaBand />
       <FAQ />
-      <Contact />
+      <Contact priceAnchor={false} />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { CASL_CONSENT_TEXT, NEXT_SEASON_SERVICE, NEXT_SEASON_SOURCE } from "@/lib/leads";
 
 const MIN_FILL_TIME_MS = 3_000;
 const MAX_FILES = 5;
@@ -45,14 +46,17 @@ async function uploadPhoto(file: File, supabaseUrl: string, supabaseKey: string)
   return `${supabaseUrl}/storage/v1/object/public/festive-photos/${path}`;
 }
 
-async function sendEmail(lead: Lead, photoUrls: string[]): Promise<void> {
+const esc = (v: string) => v.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c] as string);
+
+async function sendEmail(raw: Lead, photoUrls: string[]): Promise<void> {
+  const lead = Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, esc(v)])) as Lead;
   const apiKey = process.env.RESEND_API_KEY;
   const toEmail = process.env.CONTACT_TO_EMAIL || "service@masterdecker.com";
   const fromEmail = process.env.CONTACT_FROM_EMAIL || "noreply@festiveholidaylighting.ca";
   if (!apiKey) return;
 
   const fullName = `${lead.first_name} ${lead.last_name}`.trim();
-  const subject = `Festive Lead: ${lead.service || "Quote Request"} — ${fullName}`;
+  const subject = `Festive Lead: ${raw.service || "Quote Request"} — ${`${raw.first_name} ${raw.last_name}`.trim() || raw.email}`;
 
   const photoHtml = photoUrls.length
     ? `<p><strong>Photos (${photoUrls.length}):</strong></p><ul>${photoUrls.map((u, i) => `<li><a href="${u}">Photo ${i + 1}</a></li>`).join("")}</ul>
@@ -66,6 +70,7 @@ async function sendEmail(lead: Lead, photoUrls: string[]): Promise<void> {
       <tr><td><strong>Phone:</strong></td><td><a href="tel:${lead.phone}">${lead.phone}</a></td></tr>
       <tr><td><strong>Email:</strong></td><td><a href="mailto:${lead.email}">${lead.email}</a></td></tr>
       <tr><td><strong>Property Type:</strong></td><td>${lead.property_type || "—"}</td></tr>
+      <tr><td><strong>Address:</strong></td><td>${lead.address || "—"}</td></tr>
       <tr><td><strong>City:</strong></td><td>${lead.city || "—"}</td></tr>
       <tr><td><strong>Service:</strong></td><td>${lead.service || "—"}</td></tr>
       <tr><td><strong>Heard via:</strong></td><td>${lead.heard_about || "—"}</td></tr>
@@ -121,12 +126,39 @@ export async function POST(req: NextRequest) {
     message: pickString(form, "message"),
   };
 
+  // Optional context from the price form / next-season popup. Folded into the
+  // message so the existing lead row (and QuickQuote sync) needs no new columns.
+  const source = pickString(form, "source");
+  const footage = pickString(form, "footage").slice(0, 10);
+  const estimate = pickString(form, "estimate").slice(0, 300);
+  const page = pickString(form, "page").slice(0, 200);
+  const isNextSeason = source === NEXT_SEASON_SOURCE;
+
+  const emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(lead.email);
+  const phoneOk = lead.phone.replace(/\D/g, "").length >= 7;
   const errors: string[] = [];
-  if (lead.first_name.length < 2) errors.push("First name is required.");
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(lead.email)) errors.push("Valid email is required.");
-  if (lead.phone.length < 7) errors.push("Phone is required.");
-  if (!lead.service) errors.push("Please select a service.");
+  if (isNextSeason) {
+    if (!emailOk) errors.push("Valid email is required.");
+    if (pickString(form, "casl_consent") !== "yes") errors.push("Please tick the box so we're allowed to email you.");
+    lead.service = NEXT_SEASON_SERVICE;
+  } else {
+    if (lead.first_name.length < 2) errors.push("Your name is required.");
+    if (lead.email && !emailOk) errors.push("That email doesn't look right.");
+    if (lead.phone && !phoneOk) errors.push("That phone number looks too short.");
+    if (!emailOk && !phoneOk) errors.push("A phone number or email is required.");
+    if (!lead.service) errors.push("Please select a service.");
+  }
   if (errors.length) return NextResponse.json({ error: errors.join(" ") }, { status: 400 });
+
+  const context: string[] = [];
+  if (isNextSeason) {
+    context.push("[Next-season install list signup, website popup]");
+    context.push(`CASL express consent: checkbox ticked ${new Date().toISOString()}. Text shown: "${CASL_CONSENT_TEXT}"`);
+  }
+  if (estimate) context.push(`Instant estimate shown: ${estimate}`);
+  if (footage) context.push(`Roofline footage (customer estimate): ${footage} ft`);
+  if (page) context.push(`Submitted from: ${page}`);
+  if (context.length) lead.message = [lead.message, context.join("\n")].filter(Boolean).join("\n\n");
 
   const token = pickString(form, "token");
   if (!token) {

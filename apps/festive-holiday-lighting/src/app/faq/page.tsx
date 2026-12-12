@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import Script from "next/script";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { Contact } from "@/components/Contact";
 import { FAQ } from "@/components/FAQ";
 import { PageHero } from "@/components/PageHero";
@@ -26,7 +25,6 @@ export default function FaqPage() {
       <FAQ faqs={homeFaqs} title="Everything, in one place" />
       <Contact />
       <Footer />
-      <CallNowFab />
     </>
   );
 }

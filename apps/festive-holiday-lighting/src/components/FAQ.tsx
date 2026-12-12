@@ -1,5 +1,7 @@
 import type { FAQItem } from "@/lib/faqs";
 import { homeFaqs } from "@/lib/faqs";
+import { site } from "@/lib/site";
+import { withPhoneLinks } from "./PhoneText";
 
 export type { FAQItem };
 export { homeFaqs };
@@ -12,7 +14,7 @@ export function FAQ({ faqs = homeFaqs, title = "Questions people ask before book
           <p className="eyebrow-pill">FAQ</p>
           <h2 className="font-display h2-fluid mt-4">{title}</h2>
           <p className="mt-4 text-[var(--ink-soft)]">Still wondering about something? Call us, or use the form and Cameron will get back to you within a day.</p>
-          <a href="tel:+12894265764" className="btn-outline mt-6">Call (289) 426-5764</a>
+          <a href={site.phoneHref} className="btn-outline mt-6">Call {site.phone}</a>
         </div>
         <div className="space-y-3">
           {faqs.map((f) => (
@@ -21,7 +23,7 @@ export function FAQ({ faqs = homeFaqs, title = "Questions people ask before book
                 {f.q}
                 <span aria-hidden className="grid size-7 shrink-0 place-items-center rounded-full bg-[var(--paper)] text-[var(--candy)] transition group-open:rotate-45">+</span>
               </summary>
-              <p className="px-5 pb-5 leading-relaxed text-[var(--ink-soft)]">{f.a}</p>
+              <p className="px-5 pb-5 leading-relaxed text-[var(--ink-soft)]">{withPhoneLinks(f.a)}</p>
             </details>
           ))}
         </div>

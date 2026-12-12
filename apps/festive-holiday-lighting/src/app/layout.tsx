@@ -1,10 +1,14 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Inter, Nunito } from "next/font/google";
+import { Inter, Nunito, Playfair_Display } from "next/font/google";
 import "./globals.css";
+import { MobileActionBar } from "@/components/MobileActionBar";
+import { SeasonPopup } from "@/components/SeasonPopup";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 const display = Nunito({ subsets: ["latin"], weight: ["700", "800", "900"], variable: "--font-display", display: "swap" });
+/** Classic serif italic used for small, warm accents (.font-accent). */
+const accent = Playfair_Display({ subsets: ["latin"], weight: ["600"], style: ["italic"], variable: "--font-accent", display: "swap" });
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://festiveholidaylighting.ca"),
@@ -29,7 +33,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://festiveholidaylighting.ca" },
 };
 
-export const viewport: Viewport = { themeColor: "#FFFDFA" };
+export const viewport: Viewport = { themeColor: "#FFFDFA", viewportFit: "cover" };
 
 const siteGraph = {
   "@context": "https://schema.org",
@@ -58,10 +62,12 @@ const siteGraph = {
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en-CA" className={`${inter.variable} ${display.variable}`}>
-      <body>
+    <html lang="en-CA" className={`${inter.variable} ${display.variable} ${accent.variable}`}>
+      <body className="has-action-bar">
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(siteGraph) }} />
         {children}
+        <MobileActionBar />
+        <SeasonPopup />
               <Script defer src="https://analytics.masterdecker.com/script.js" data-website-id="a858656a-389a-4213-88cd-049cc35d091f" strategy="afterInteractive" />
       </body>
     </html>

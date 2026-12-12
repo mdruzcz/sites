@@ -1,12 +1,13 @@
 import type { ReactNode } from "react";
 import Link from "next/link";
 import type { ArticleBlock } from "@/lib/resources";
+import { withPhoneLinks } from "./PhoneText";
 
 const INTERNAL = /(\/(?:contact|services\/[a-z0-9-]+|services|service-areas\/[a-z0-9-]+|service-areas|gallery|faq|about|resources\/[a-z0-9-]+|resources)\b)/g;
 
 function linkify(text: string): ReactNode[] {
   return text.split(INTERNAL).map((part, i) =>
-    /^\/[a-z]/.test(part) ? <Link key={i} href={part} className="font-semibold text-[var(--candy-deep)] underline decoration-[var(--candy-soft)] decoration-2 underline-offset-2 hover:decoration-[var(--candy)]">{part}</Link> : <span key={i}>{part}</span>
+    /^\/[a-z]/.test(part) ? <Link key={i} href={part} className="font-semibold text-[var(--candy-deep)] underline decoration-[var(--candy-soft)] decoration-2 underline-offset-2 hover:decoration-[var(--candy)]">{part}</Link> : <span key={i}>{withPhoneLinks(part, `${i}-`)}</span>
   );
 }
 
