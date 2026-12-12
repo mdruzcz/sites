@@ -1,0 +1,102 @@
+[
+  {
+    "group": "The lights",
+    "items": [
+      {
+        "q": "What is permanent lighting?",
+        "a": "It is LED lighting that stays on your house all year. A slim aluminum track, colour-matched to the soffit or fascia, is fixed under the roofline, and LED points in the track shine down the wall. Permanent Lighting London installs the Forever Lights system on homes and businesses across London, Ontario."
+      },
+      {
+        "q": "What colours can the lights show?",
+        "a": "The LEDs are RGBW, which gives about 16 million colours plus a true warm white. In London that can mean warm white on ordinary evenings, green and gold for a Knights game, purple for Western, or red and green in December. Colours are changed from the app."
+      },
+      {
+        "q": "Can you see the track during the day?",
+        "a": "From the street in daylight the track is hard to see. It is slim and colour-matched to the soffit or fascia it sits against, so it reads as part of the trim. Standing under the eaves of your London home you can find it if you look, but it does not draw the eye."
+      },
+      {
+        "q": "Will the lights hold up through a London winter?",
+        "a": "Yes. The system has an IP67 weather rating and is rated to work down to -40 C, well below a typical London winter night, even when lake-effect snow rolls in off Lake Huron. The LEDs are rated for 50,000 hours, and the lights are meant to stay up through every season."
+      },
+      {
+        "q": "Where can the lights go besides the roofline?",
+        "a": "Gables, dormers, garages, covered porches, decks, pergolas, fences, sheds, shops and commercial buildings. A common approach in London is to start with the street-facing roofline and add a backyard zone, such as a pergola or fence line, afterward. Each zone can be controlled on its own or grouped in the app."
+      }
+    ]
+  },
+  {
+    "group": "Installation",
+    "items": [
+      {
+        "q": "How long does installation take?",
+        "a": "Most London homes are installed in one day. Larger or taller homes, and rooflines with many peaks and dormers, can take longer. The on-site measure gives a clearer idea of timing for your house, and the crew walks you through the app before they leave."
+      },
+      {
+        "q": "Do I need to be home during the installation?",
+        "a": "It helps to be home at the end of the day. The crew sets up the My Home Lighting app on your phone, connects the controller to your Wi-Fi and walks you through it before leaving. Have your Wi-Fi name and password ready. Most London installations are finished in one day."
+      },
+      {
+        "q": "What does the system plug into?",
+        "a": "An existing GFCI-protected outdoor receptacle. The system is 12-volt low voltage, and no permit is needed to plug it in. During the on-site measure at your London home, the installer checks where the receptacle is and plans where the controller and power supply will sit."
+      },
+      {
+        "q": "Can it be installed on vinyl or wood soffit?",
+        "a": "Yes. The track installs on wood, aluminum and vinyl soffit and fascia. That covers the range of homes in London, from older houses in Old South to new builds in Riverbend. The track colour is matched to the surface it sits against."
+      },
+      {
+        "q": "How do I get started?",
+        "a": "Send a quote request through the contact page with your address. A first estimate can be made from satellite imagery, followed by an on-site measure for the firm price. Quotes for London homes are free, carry no obligation and are answered within one business day."
+      }
+    ]
+  },
+  {
+    "group": "Pricing and warranty",
+    "items": [
+      {
+        "q": "How much does permanent lighting cost in London?",
+        "a": "It is priced by lit length. Typical installed prices are $1,665 to $1,998 for 50 feet, $2,129 to $2,555 for 100 feet and $2,841 to $3,409 for 150 feet, before tax. The per-foot rate falls as the run gets longer. A free quote gives one figure for your house."
+      },
+      {
+        "q": "Do you offer financing?",
+        "a": "Yes. Financing is available over 24 months at 10% APR, on approved credit. Ask for the details with your quote if you would like to spread the cost of a London installation over two years and not pay it in one amount."
+      },
+      {
+        "q": "What warranty comes with the system?",
+        "a": "Five years on parts and one year on workmanship, registered with and backed by Forever Lights. Phone and app support continues for as long as you own the system. The written warranty supplied with your invoice sets out the full terms for your London installation."
+      },
+      {
+        "q": "What do I do if part of my lights stops working?",
+        "a": "Call or send a message through the contact form. Support starts with remote diagnosis by phone, with the app open, to rule out power, Wi-Fi and settings. If the fault is in the hardware, a visit to your London home is booked and covered defects are repaired under the warranty."
+      },
+      {
+        "q": "Are the lights expensive to run?",
+        "a": "No. Each LED point draws about 0.3 watts, so even a large London roofline is a small electrical load next to heating or laundry. The Electricity Use guide in Resources shows how to work out the cost with the rate on your own bill."
+      }
+    ]
+  },
+  {
+    "group": "The app",
+    "items": [
+      {
+        "q": "Which app controls the lights?",
+        "a": "My Home Lighting, a free app for iPhone and Android. It connects to your controller over your home Wi-Fi. Permanent Lighting London installs it on your phone and sets it up during the installation, so it is working before the crew leaves."
+      },
+      {
+        "q": "Can the lights turn on and off automatically?",
+        "a": "Yes. Set a schedule in the app and the lights come on and go off at the times you choose, so nobody has to remember. A common setup in London is a dim warm white every evening, with colours saved for holidays and game nights."
+      },
+      {
+        "q": "What are scene presets?",
+        "a": "Scenes are built-in lighting patterns that go beyond a single solid colour. They are a quick way to get a holiday or party look without choosing colours yourself. Pick one in the app, adjust the brightness, and it runs on your London roofline until you change it."
+      },
+      {
+        "q": "Can the lights sync to music?",
+        "a": "Yes. Music sync is one of the app's features and makes the lights on your London home react in time with music. It suits backyard parties, Halloween and a December evening with carols on. Keep the neighbours in mind and use a schedule so the show ends at a sensible hour."
+      },
+      {
+        "q": "I have lights on the house and in the backyard. Can I control them together?",
+        "a": "Yes. The app can group several controllers or zones so one action changes them all, or you can leave them separate and run each on its own colour and schedule. Zones for a London home are planned at the quote stage."
+      }
+    ]
+  }
+]

@@ -1,0 +1,243 @@
+{
+  "hero-magenta-gable": {
+    "src": "/images/hero-magenta-gable.webp",
+    "width": 2000,
+    "height": 1334,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJbACdDBAAYxz+WCAAP7xC570aYrdZ8wsYG3tI/SEOUBruaNIKcFPKZ2JW9Mc6IhLo1Q9hnuPqtpCG+5vDWxMEXlL7o/l9YQjtezocBnqQAAA",
+    "alt": "Stone home with gables outlined in magenta permanent LED lighting at dusk - Forever Lights installation by Permanent Lighting London",
+    "caption": "Magenta and pink on a stone gable",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "blue-bungalow-night": {
+    "src": "/images/blue-bungalow-night.webp",
+    "width": 2000,
+    "height": 1029,
+    "blur": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAAAQAgCdASoQAAgAA4BaJbACdAEPfhroKDAAAP6jCi3sb2WCCkon5Eb4t3EBao+FYsVBYqmQ2Ct22/srhGoWR7xixhJ0i98a6CP/KQAA",
+    "alt": "Wide bungalow and triple garage lit ice blue with permanent roofline lighting at night - Permanent Lighting London, Ontario",
+    "caption": "Ice blue across a wide bungalow",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "multicolour-two-storey": {
+    "src": "/images/multicolour-two-storey.webp",
+    "width": 2000,
+    "height": 1334,
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAADwAQCdASoQAAsAA4BaJZQAAudkiOQ3zYAA/vLbBN7/tuqaQKYBW77c+CQ5DhNzPsVfgF6bi9WMfWbDyAA=",
+    "alt": "Large two-storey home with multicolour permanent Christmas lights along every roofline - certified installer in London, Ontario",
+    "caption": "Multicolour for the holidays",
+    "tags": [
+      "Holiday",
+      "Colour"
+    ]
+  },
+  "pink-bungalow": {
+    "src": "/images/pink-bungalow.webp",
+    "width": 2000,
+    "height": 2667,
+    "blur": "data:image/webp;base64,UklGRnAAAABXRUJQVlA4IGQAAADQAwCdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdACHfk/S0lCHpG0AA/ujKsW/B6xEQ5aSqOhHOGn7BusXX4Kv4u9g+UpuBKzZAqd5W25zyPU5nPw/uzgrApU14QXZ22FI9D6AA",
+    "alt": "Side of a bungalow washed in pink by permanent LED track lighting - colour set from the app, Permanent Lighting London",
+    "caption": "One home, set to pink",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "rainbow-bungalow": {
+    "src": "/images/rainbow-bungalow.webp",
+    "width": 2000,
+    "height": 2667,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAADwAwCdASoQABUAPu1iqU2ppaQiMAgBMB2JQBhQBDv/1YHbFZxUPL3AAP70HZMjQN3+HBVoOJ1K8Yu35wkAwRLflux6Nvq4H6ZYIvwWWGeeoSCqXkjrhvcGYG68oAAA",
+    "alt": "Bungalow roofline lit in a rainbow gradient by permanent LED lights - scene preset from the My Home Lighting app",
+    "caption": "The same home in a rainbow scene",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "purple-craftsman": {
+    "src": "/images/purple-craftsman.webp",
+    "width": 1536,
+    "height": 1024,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADQAQCdASoQAAsAA4BaJbACdACpVGMjQAD+44fAS1X9M6DnxBy7AAs1O5VaqLFWjrvmkW+xfnaq9A86cEGoW2rt6bs0zwzCTC5dV14LWn6qx1AN6gAAAA==",
+    "alt": "Two-storey craftsman home lit purple with permanent roofline lighting - game day colours in London, Ontario",
+    "caption": "Purple for game day",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "warm-white-snowy-christmas": {
+    "src": "/images/warm-white-snowy-christmas.webp",
+    "width": 2000,
+    "height": 1445,
+    "blur": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAABQAgCdASoQAAwAA4BaJZgCdH8AGBxH7/JVwAAA/viSugqHYqlF1LRMZWHQU1b9GUxaEZjg6UlUtjwz6oCbWAAA",
+    "alt": "Long ranch home in snow lit red and warm white with permanent Christmas lights - Permanent Lighting London",
+    "caption": "Red and warm white in the snow",
+    "tags": [
+      "Holiday"
+    ]
+  },
+  "teal-hot-tub-patio": {
+    "src": "/images/teal-hot-tub-patio.webp",
+    "width": 2000,
+    "height": 2667,
+    "blur": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAACwBACdASoQABUAPu1iqU2ppaOiMAgBMB2JbACdMoR3N6TTIgIotljfGqP93xwoAP7pr2fRiHEl9ys5Hkh4B/KIbMSBBhlryrfDjxHVlMgO8i7ct6Xi4fKmY0+196OvoGiN0p1hLVBUARxr0c5h7jd39mZ2UhlR2IwslCM1YH87I0FLYtv+utLr3YAAAA==",
+    "alt": "Covered patio corner and hot tub lit teal by permanent LED track lighting - deck and patio lighting in London, Ontario",
+    "caption": "Teal over a covered patio",
+    "tags": [
+      "Outdoor living",
+      "Colour"
+    ]
+  },
+  "daytime-track-hidden": {
+    "src": "/images/daytime-track-hidden.webp",
+    "width": 2000,
+    "height": 1334,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADQAQCdASoQAAsAA4BaJYwCdACZclY1iAD+8gYu0iHOp1nzSqiVYcwQ9aKg1furf7YfZ3l7wfAj4wkaiTS+wKj7YpIGrTlG/Kmn30dOWDswQAAA",
+    "alt": "Two-storey home in daylight with permanent lighting track colour-matched to the soffit and hard to see - London, Ontario installer",
+    "caption": "Daylight: the track disappears",
+    "tags": [
+      "Daytime"
+    ]
+  },
+  "led-pucks-closeup": {
+    "src": "/images/led-pucks-closeup.webp",
+    "width": 2000,
+    "height": 1500,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAABQAgCdASoQAAwAA4BaJZgCdAELz56mu0aYgAAA/vaLPXdjL8VU8kF9qkTSglVcdzI0P6sK/Lu0DPggCOEfrf9vXxS7n2aviuOh6SNQ4UpMAAAA",
+    "alt": "Close view of permanent LED points under a white soffit at dusk - Forever Lights track installed by Permanent Lighting London",
+    "caption": "LED points under the soffit",
+    "tags": [
+      "Detail",
+      "Warm white"
+    ]
+  },
+  "track-colours-product": {
+    "src": "/images/track-colours-product.webp",
+    "width": 990,
+    "height": 979,
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAAAQAgCdASoQABAAA4BaJZQAD5CMqqd9Vs9oAP701ZkFddiVd6wci4siOeSNtzf/pnawcR9xUjGDHw7+bfGHdLMC0/ek3gKs6i0y61OC2j5oHDSYVZU/mdjKih7Ffkx91rbQgr7/+gyjpJ3BU2UAAA==",
+    "alt": "Aluminum permanent lighting track in black, beige, white and brown with LED points fitted - Forever Lights track colours",
+    "caption": "Track colours to match the soffit",
+    "tags": [
+      "Detail"
+    ]
+  },
+  "commercial-gable-wreaths": {
+    "src": "/images/commercial-gable-wreaths.webp",
+    "width": 1163,
+    "height": 875,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAwAA4BaJZAC7AEf1nDG7PMAAP74b0s335ArhI0pdxXWzmNC+Me67+XLyjrnhHAREhie0kkOkIpXUj95SGVwjIq4UAsxB5soFUDLuJ6wadNbjKx2IAAA",
+    "alt": "Commercial timber and stone building with the gable outlined in warm white permanent lighting and lit wreaths - commercial lighting, London area",
+    "caption": "Warm white on a commercial gable",
+    "tags": [
+      "Commercial",
+      "Warm white"
+    ]
+  },
+  "warm-white-accent-peaks": {
+    "src": "/images/warm-white-accent-peaks.webp",
+    "width": 1800,
+    "height": 1190,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAsAA4BaJagCdAYtpuIQSI0SQAD+9uLzXeanFQ5rRRDpjMVgDG51bai0B9oyQExNRicOybKfciMKobjRHso+ahknuoyuYNKq0czx5dD5QAAA",
+    "alt": "Bungalow in warm white permanent lighting with coloured peaks at dusk - roofline lighting by Permanent Lighting London",
+    "caption": "Warm white with coloured peaks",
+    "tags": [
+      "Warm white",
+      "Colour"
+    ]
+  },
+  "rainbow-ranch-dusk": {
+    "src": "/images/rainbow-ranch-dusk.webp",
+    "width": 1600,
+    "height": 1067,
+    "blur": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAQCdASoQAAsAA4BaJbACdAEOlgf5HkAA/vanyV+Kj6gvgIzTQGnDVdaDC9gBmq7cZxzlV+5K46DMxWrAFtx090O4jjjrXaMz1h7SgAA=",
+    "alt": "Ranch home lit in a rainbow of permanent LED colours at dusk - Permanent Lighting London, Ontario",
+    "caption": "A full rainbow at dusk",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "cyan-porch-night": {
+    "src": "/images/cyan-porch-night.webp",
+    "width": 1163,
+    "height": 875,
+    "blur": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAAAQAgCdASoQAAwAA4BaJbACdAEQ/TITaVKAAP73vt8QP7APHcKDyjcSYanEwdD5Gmr6kSZh2M0Btjun/6VQeMAGEpsgxQ8AgbomQ4+/2TzXAAAA",
+    "alt": "Front porch and gable lit cyan with permanent roofline lighting under a night sky - certified Forever Lights installer, London",
+    "caption": "Cyan on the front porch",
+    "tags": [
+      "Colour"
+    ]
+  },
+  "sunroom-warm-white": {
+    "src": "/images/sunroom-warm-white.webp",
+    "width": 1024,
+    "height": 768,
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAAAwAgCdASoQAAwAA4BaJQBOj+ADBNk+iVjwAAD9nVD+I4+lA4Ub4tlXqr6CnP4ELCPpGXDlqXuDIPhCOxe0KouSJVoc2vPKaUWiKO1VOWdwhOBJ+if0KIwA",
+    "alt": "Glass sunroom with warm white permanent LED points along the rafters - deck, patio and pergola lighting",
+    "caption": "Warm white along sunroom rafters",
+    "tags": [
+      "Outdoor living",
+      "Warm white"
+    ],
+    "source": "outdoor-lighting.ca"
+  },
+  "fence-downlights": {
+    "src": "/images/fence-downlights.webp",
+    "width": 1170,
+    "height": 1159,
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAAAQAgCdASoQABAAA4BaJZQC7AEecnjZ90HQAPwzGOYUlWEyAaAn+1Op6pNGCe7A38m7msSzobU3dNmqgrNGKJreQ1fjivgjfwnTNThVIgXCdPHACMkAAA==",
+    "alt": "Dark wood fence with white permanent downlights along the top rail - fence and yard lighting",
+    "caption": "Downlights along a fence line",
+    "tags": [
+      "Outdoor living",
+      "Warm white"
+    ],
+    "source": "outdoor-lighting.ca"
+  },
+  "pool-deck-lighting": {
+    "src": "/images/pool-deck-lighting.webp",
+    "width": 1000,
+    "height": 667,
+    "blur": "data:image/webp;base64,UklGRmoAAABXRUJQVlA4IF4AAAAQAgCdASoQAAsAA4BaJbACdLoAAksbL+OAAP62DlcmtJZbYdlR+IM37azpwdYUz04+Rju4stETR+h1rYvi0Wg8q/9oCM060lzzM0bislDF/9Il2uMeaElpAxcNhVAA",
+    "alt": "Pool edge and composite deck with blue lighting at dusk - outdoor living lighting",
+    "caption": "Blue at the pool edge",
+    "tags": [
+      "Outdoor living",
+      "Colour"
+    ],
+    "source": "outdoor-lighting.ca"
+  },
+  "app-scenes": {
+    "src": "/images/app-scenes.webp",
+    "width": 1080,
+    "height": 2337,
+    "blur": "data:image/webp;base64,UklGRtgAAABXRUJQVlA4IMwAAAAQBQCdASoQACMAPu1qrlCppaQiqqgBMB2JQBWHKAFR4mSCbBHIOjFy7xn7qSaehX7gAP74s24lOI3/eZgfYQaAHQDBXQ/23Hcsu/W3LK5dERpAk5tZYhIpoOwP60MK39vuYPsoz8XvYqizDnFyMBrri5wqPMITOBlVhoAVZhePDh+A+vqqpgm9kglAO2SfLLRqp+B1suCxqBzVe4wvA2c93wt2twOPRQob0AbahTy1OrN6/GwNYtdmKSA49YQR4eLr8zky9o0O/5oAAAA=",
+    "alt": "My Home Lighting app screen showing the grid of built-in scene presets",
+    "caption": "Scene presets"
+  },
+  "app-music": {
+    "src": "/images/app-music.webp",
+    "width": 1080,
+    "height": 2337,
+    "blur": "data:image/webp;base64,UklGRtAAAABXRUJQVlA4IMQAAACwBACdASoQACMAPu1qrVCppaQiqqgBMB2JYgCuHFzdUiuAaM6i97gT8tXGDc4AAP73CPcZB6n9zdQpv7MgrAo5AU/eOem1Kz97JeNUYHsrJZ9Yj4Jheg0pp+axoh+1WhtztXb3f6TO7Pu5evNY42ASCvyFS6uQ8AUfKcJLlkI0TkWbOeAwOIO1Pffs+bH3WKO9atsRcB0r+UqE3jo1Zn2bFQpAV1O3SxplGODz029LWWcRU8GC7KLHhPKkv6KuRoog+AAA",
+    "alt": "My Home Lighting app screen showing the colour picker and music sync controls",
+    "caption": "Colour and music sync"
+  },
+  "app-controller": {
+    "src": "/images/app-controller.webp",
+    "width": 1080,
+    "height": 2337,
+    "blur": "data:image/webp;base64,UklGRpQAAABXRUJQVlA4IIgAAADwBACdASoQACMAPu1cqU2ppKQiNVgIATAdiWQAgAhawIkPQLkwjHnisKZ+LTUa9gAA/lMYHQpyb+TSMkcx6N1L6ryHchJBqRsf90TRfHpowyRKOorg+BfnAQdjHDKLWnGVuY6Fcy9DF5cJEYS18YkdNItOmHQKTOM61afbs9xugYzkdRo/WKAA",
+    "alt": "My Home Lighting app screen showing the controller list with an on and off switch",
+    "caption": "Your controllers"
+  },
+  "app-schedules": {
+    "src": "/images/app-schedules.webp",
+    "width": 1080,
+    "height": 2337,
+    "blur": "data:image/webp;base64,UklGRr4AAABXRUJQVlA4ILIAAAAQBQCdASoQACMAPu1qrFCppaQiqqgBMB2JYgC7AYyCZJgJPquryCtuHNo6J48pcS5QAP7363EEx/9Ehf2FtPYsDG6T9mRiu0dBNQ4A73CZk9H/Ywr9w8B2Z6qFAp/3miIzXrmT5GKVRVqtHsaJJEqlqv5zHg3n46tgwyixPNWmsZnQgouuCmnrKlGtxmWbQuKKPEJOfTPo/nCzBlOHyD+5Bv+I/QqMN/5Ulz2tHsEyuAAA",
+    "alt": "My Home Lighting app screen for creating a lighting schedule with start and end times",
+    "caption": "Schedules"
+  }
+}

@@ -1,0 +1,102 @@
+[
+  {
+    "group": "Before you buy",
+    "items": [
+      {
+        "q": "What is permanent lighting, exactly?",
+        "a": "It is LED lighting that stays on the house all year. A slim aluminum track, colour-matched to your soffit or fascia, is fixed under the roofline, with LED points spaced evenly along it and aimed down the wall. You run it from an app, in warm white or any colour you like."
+      },
+      {
+        "q": "Will I see the track during the day?",
+        "a": "Not easily. The track is slim and matched to the colour of the soffit or fascia it sits on, so from the street in daylight it is hard to see. It is meant to disappear by day and show only when the lights come on."
+      },
+      {
+        "q": "What kinds of buildings can you install on?",
+        "a": "Houses of every shape, along with gables, dormers, garages, covered porches, decks, pergolas, fences, sheds, shops and commercial buildings. The track fixes to wood, aluminum and vinyl soffit and fascia. Around Oxford County we quote farmhouses and outbuildings as readily as homes in town."
+      },
+      {
+        "q": "How do I get a quote?",
+        "a": "Send us your address through the contact page. We can work up a first estimate from satellite imagery, then confirm the measurement at your home in Woodstock or elsewhere in Oxford County. The quote is free, there is no obligation, and we reply within one business day."
+      },
+      {
+        "q": "Are these only Christmas lights?",
+        "a": "No. Christmas is the obvious use, but the same lights give you soft warm white on ordinary evenings and colours for Canada Day, Halloween, birthdays and game nights. They stay up all year, so there is nothing to hang in November or take down in January."
+      }
+    ]
+  },
+  {
+    "group": "Install day",
+    "items": [
+      {
+        "q": "How long does an install take?",
+        "a": "Most homes in Woodstock are done in one day. Larger homes, taller homes and properties with outbuildings can take longer. We tell you what to expect for your house when we quote, so you can plan your day around it."
+      },
+      {
+        "q": "Do I need to be home?",
+        "a": "Someone should be there at the start, to confirm which rooflines are being lit, and again near the end, when the crew walks you through the My Home Lighting app on your phone. In between you are free to carry on with your day."
+      },
+      {
+        "q": "What should I have ready?",
+        "a": "A working GFCI-protected outdoor receptacle, your Wi-Fi name and password, and your phone, charged. It also helps to move vehicles out of the driveway and shift patio furniture or planters away from the walls so ladders can be set up safely."
+      },
+      {
+        "q": "Does the install need a permit?",
+        "a": "The system is 12-volt low voltage and plugs into an existing GFCI-protected outdoor receptacle, and no permit is needed for that. If your home has no outdoor receptacle where one is needed, that has to be dealt with before install day, so mention it when you ask for a quote."
+      },
+      {
+        "q": "What happens if the weather turns on the day?",
+        "a": "Cold on its own does not usually stop us. Ice, high wind, lightning or heavy snow does, because the work is done from ladders. If the day is not safe we call you and move the date. Oxford County weather being what it is, we watch the forecast closely."
+      }
+    ]
+  },
+  {
+    "group": "Living with the lights",
+    "items": [
+      {
+        "q": "Do I have to turn them on every night?",
+        "a": "No. Set a schedule in the My Home Lighting app once and the lights come on and go off by themselves. A common setup is warm white every evening, left alone until a holiday comes along."
+      },
+      {
+        "q": "How much power do they use?",
+        "a": "Very little. Each LED point draws about 0.3 watts, and the system runs on 12 volts. Even a long roofline lit every evening is a small load next to most things in the house, and turning the brightness down for everyday warm white uses less again."
+      },
+      {
+        "q": "How long do the LEDs last?",
+        "a": "The LEDs are rated for 50,000 hours. If they ran six hours every evening, that would work out to more than twenty years. A rating is not a promise, which is why the system also carries a 5-year parts warranty."
+      },
+      {
+        "q": "Will the lights bother my neighbours?",
+        "a": "They should not, if you set them sensibly. The LED points aim down the wall, not out across the street. Keep the brightness low for everyday use and have the schedule switch the lights off at a reasonable hour. Save bright colours and moving patterns for occasions."
+      },
+      {
+        "q": "Do they stand up to winter here?",
+        "a": "Yes. The system has an IP67 weather rating and is rated to work down to -40 C. The track sits under the roofline, clear of the snow on the roof. Lake-effect snow, freezing rain and a Woodstock January are the conditions it is rated for."
+      }
+    ]
+  },
+  {
+    "group": "Cost and warranty",
+    "items": [
+      {
+        "q": "How much does permanent lighting cost in Woodstock?",
+        "a": "It depends on the length you light. Typical installed prices run from $1,665 to $1,998 for 50 feet, $2,129 to $2,555 for 100 feet and $3,449 to $4,139 for 200 feet, plus tax. Height, roof pitch, peaks and outbuildings can move a quote. The pricing page has the full table."
+      },
+      {
+        "q": "Why does the price per foot drop on longer runs?",
+        "a": "Every job has the same starting pieces, such as a controller, a power supply and a crew on site, however short the run. Once those are covered, each added foot costs less. That is why 100 feet is nowhere near double the price of 50 feet."
+      },
+      {
+        "q": "Is there financing?",
+        "a": "Yes. Financing is available over 24 months at 10% APR, on approved credit. If you would like to spread the cost of your lighting that way, say so when you request a quote and we will explain the next step."
+      },
+      {
+        "q": "What does the warranty cover?",
+        "a": "Parts are covered for 5 years and our workmanship for 1 year, and phone and app support lasts as long as you own the system. Defects are covered. Damage from storms, impact, other trades or changes made by someone else is not. The written warranty with your invoice has the details."
+      },
+      {
+        "q": "Who backs the warranty?",
+        "a": "The parts warranty is registered with and backed by Forever Lights, because we are its certified contractor for Woodstock and Oxford County. For service you deal with us. We come out, find the problem and handle the Forever Lights side ourselves."
+      }
+    ]
+  }
+]

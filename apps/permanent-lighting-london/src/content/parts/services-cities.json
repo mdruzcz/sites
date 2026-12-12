@@ -1,0 +1,1085 @@
+[
+  {
+    "path": "/services",
+    "kind": "hub",
+    "navLabel": "Services",
+    "title": "Lighting Services in London",
+    "metaDescription": "Permanent lighting services in London, Ontario: roofline, Christmas, security, deck, fence and commercial LED track lighting from the Forever Lights installer.",
+    "eyebrow": "What we install",
+    "h1": "Permanent lighting services in London, Ontario",
+    "intro": "Permanent Lighting London installs the Forever Lights track system on homes and businesses across the Forest City. It is one system and one app, used six different ways.",
+    "answer": "Permanent Lighting London is the Forever Lights Certified Contractor for London, Ontario. It installs permanent LED track lighting on rooflines, gables, porches, decks, pergolas, fences, sheds and commercial buildings. Every install uses the same 12-volt RGBW system, runs from the free My Home Lighting app and starts with a free on-site quote.",
+    "summary": "Roofline, holiday, security, deck, fence and commercial lighting on one app-controlled system.",
+    "photo": "multicolour-two-storey",
+    "sections": [
+      {
+        "heading": "One system, six ways to use it",
+        "body": [
+          "Every service on this page uses the same hardware. A slim aluminum track, colour-matched to your soffit or fascia, is fixed under the roofline or along a beam. LED points sit in the track at even spacing and aim down the wall. The LEDs are RGBW, so you get about 16 million colours plus a true warm white. The system runs on 12 volts and plugs into an existing GFCI-protected outdoor receptacle. What changes from one service to the next is where the track goes and how you plan to use it."
+        ]
+      },
+      {
+        "heading": "What each service covers",
+        "body": [
+          "Each service below has its own page with photos, a process and answers to common questions. The short version is here so you can see how the pieces fit together before you read further or ask for a quote on more than one area."
+        ],
+        "bullets": [
+          "**Roofline lighting**: the main install. Track under the eaves, gables and dormers.",
+          "**Permanent Christmas lights**: the same roofline track, set up with December schedules.",
+          "**Security and accent lighting**: warm white every evening, side yards included.",
+          "**Deck, patio and pergola lighting**: track on covered porches and pergola beams.",
+          "**Fence and yard lighting**: runs along fence lines, sheds and detached garages.",
+          "**Commercial lighting**: storefronts, restaurants, plazas and offices."
+        ]
+      },
+      {
+        "heading": "Who it is for",
+        "body": [
+          "Permanent lighting suits people who are finished with ladders in November. It suits two-storey homes in Masonville, Riverbend or Sunningdale where the peaks are too high to reach comfortably, and bungalows in Byron or White Oaks where a warm white roofline makes the driveway and front step easier to use at night. It also suits business owners who want a building that changes colour with the season. The common thread is using outdoor light for more than a few weeks a year."
+        ]
+      },
+      {
+        "heading": "How to choose",
+        "body": [
+          "Start with the front roofline. It is the part of the house people see from the street, it covers Christmas and every other holiday, and on ordinary nights it works as warm white accent lighting. That single run answers three of the six services at once.",
+          "Then look at where you spend time after dark. A covered patio, a pergola or a fence line can each be its own zone and be grouped with the roofline in the app. Pricing is by lit length, so ask about every area you are considering on the same free quote. A 100 ft run typically costs $2,129 to $2,555 installed, tax extra."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do I need a different system for the deck or fence than for the roofline?",
+        "a": "No. Every service uses the same Forever Lights track, LED points, controllers and power supplies. Separate runs can be set up as zones and grouped in the My Home Lighting app, so one tap sets the house and the yard together, or each can run on its own."
+      },
+      {
+        "q": "Can I get one quote that covers more than one service?",
+        "a": "Yes. Tell us every area you are thinking about, and the on-site measure will cover all of them in one visit. The quote is free and carries no obligation, and you can decide afterwards which areas to go ahead with."
+      },
+      {
+        "q": "Where should I start if I only want one area lit?",
+        "a": "Start with the front roofline. It is what people see from the street, it handles Christmas and other holidays, and on ordinary nights it gives warm white light over the driveway and front door. Decks, fences and outbuildings can be quoted at the same time for comparison."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/services/permanent-christmas-lights",
+      "/pricing",
+      "/certified-contractor",
+      "/service-areas"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Roofline Lighting",
+    "title": "Permanent Lighting Installation",
+    "metaDescription": "Permanent roofline lighting installed in London, Ontario by the Forever Lights Certified Contractor. Colour-matched LED track, app control and free quotes.",
+    "eyebrow": "Roofline lighting",
+    "h1": "Permanent roofline lighting installation in London, Ontario",
+    "intro": "Permanent Lighting London is the Forever Lights Certified Contractor for London, Ontario. We fix colour-matched LED track under your roofline once, and you run it from your phone from then on.",
+    "answer": "Permanent roofline lighting is a slim aluminum track fixed under the eaves, with RGBW LED points aimed down the wall. In London, Ontario it is installed by Permanent Lighting London, the Forever Lights Certified Contractor. Most homes take one day, and a 100 ft run typically costs $2,129 to $2,555 installed, tax extra.",
+    "summary": "The flagship install: colour-matched LED track under the roofline, run from an app.",
+    "photo": "hero-magenta-gable",
+    "facts": [
+      { "label": "System", "value": "Forever Lights permanent LED track lighting" },
+      { "label": "LEDs", "value": "RGBW: about 16 million colours plus a true warm white" },
+      { "label": "Power", "value": "12-volt low voltage, plugged into an existing GFCI-protected outdoor receptacle" },
+      { "label": "Weather", "value": "IP67 rated, rated to work down to -40 C" },
+      { "label": "Install time", "value": "One day for most homes" },
+      { "label": "Warranty", "value": "5 years on parts, 1 year on workmanship" }
+    ],
+    "sections": [
+      {
+        "heading": "What gets installed on your roofline",
+        "body": [
+          "The system is a slim aluminum track with LED points, often called pucks, set into it at even spacing. The track is fixed under the roofline, on the soffit or the fascia, and each point aims down the wall. Because the track is colour-matched to the trim, it is hard to pick out from the street in daylight. At night you see the light on the wall and not the hardware.",
+          "Each LED is RGBW. That gives about 16 million colours plus a true warm white, so the same roofline can be soft white on a Tuesday and red and green in December. The track installs on wood, aluminum and vinyl soffit and fascia, so older wood trim and newer aluminum are both fine."
+        ]
+      },
+      {
+        "heading": "Where the track goes on a London home",
+        "body": [
+          "The main run follows the front eaves. From there it can climb the gables, wrap dormers, cross the garage and continue down the sides or all the way around the back. A two-storey in Sunningdale or Stoney Creek with stacked gables might use most of its roofline. A ranch in Oakridge or Westmount may only need one long, level run across the front.",
+          "Older homes in Old North and Wortley Village often have wood soffit and fascia, deeper eaves and a covered front porch. Those work too, and the porch can be lit on the same job. If your home is part of a condo corporation or carries a heritage designation, check with your condo board or the City of London before exterior work is booked."
+        ]
+      },
+      {
+        "heading": "Power, weather and running cost",
+        "body": [
+          "The system is 12-volt low voltage. Its power supply plugs into an existing GFCI-protected outdoor receptacle, and no permit is needed for that. During the site visit we find the nearest receptacle and plan the run from it. If there is no receptacle near the roofline, you will hear about it at the quote stage and not on install day.",
+          "London winters bring lake-effect snow off Lake Huron, freezing rain and long cold snaps. The components carry an IP67 weather rating and are rated to work down to -40 C. The LEDs are rated for 50,000 hours. Each point draws about 0.3 watts, so 300 points add up to roughly 90 watts, a little less than one 100-watt incandescent bulb."
+        ]
+      },
+      {
+        "heading": "What certified means for your install",
+        "body": [
+          "Permanent Lighting London is the Forever Lights Certified Contractor for London. The crew is trained through the Forever Lights installer training program and installs genuine Forever Lights track, LEDs, controllers and power supplies, supplied directly. The warranty on your system is registered with and backed by Forever Lights.",
+          "The work follows the Forever Lights installation standard. In practice that comes down to four things you can check for yourself once the lights are on, listed below. If a quote from anyone leaves one of them out, ask why."
+        ],
+        "bullets": [
+          "Track colour-matched to your soffit or fascia",
+          "LED points at even spacing along every run",
+          "Sealed connections",
+          "Power fed at the right points, so the far end is as bright as the near end"
+        ]
+      },
+      {
+        "heading": "Running it from your phone",
+        "body": [
+          "Everything is controlled from the My Home Lighting app, free on iPhone and Android, over your home Wi-Fi. You can switch the lights on and off, set brightness, pick a colour, choose a built-in scene preset, sync to music and group several controllers or zones together.",
+          "Schedules do the daily work. Set warm white for every evening and nobody has to remember a switch. Then change it when there is a reason: green and gold when the Knights are playing, purple for Western, red and white on Canada Day, orange at Halloween."
+        ]
+      },
+      {
+        "heading": "Price, financing and warranty",
+        "body": [
+          "Pricing is by lit length, and the per-foot rate falls as the run gets longer. Typical installed prices are $1,665 to $1,998 for 50 ft, $2,129 to $2,555 for 100 ft, $2,841 to $3,409 for 150 ft and $3,449 to $4,139 for 200 ft. These are estimates and tax is extra. Your written quote is based on the on-site measure.",
+          "Financing is available at 24 months and 10% APR, on approved credit. The warranty is 5 years on parts and 1 year on workmanship, with phone and app support for as long as you own the system. The pricing page has the full table."
+        ]
+      }
+    ],
+    "steps": [
+      {
+        "title": "Ask for a quote",
+        "text": "Send your address and a note about which parts of the house you want lit. Quote requests get a reply within one business day."
+      },
+      {
+        "title": "First estimate from satellite imagery",
+        "text": "We measure your roofline from satellite imagery and send a price range, so you know roughly where you stand before anyone visits."
+      },
+      {
+        "title": "On-site measure and written quote",
+        "text": "We walk the house, confirm the lengths and heights, check the soffit and fascia material, choose the track colour and find the receptacle the system will plug into. The quote is free and carries no obligation."
+      },
+      {
+        "title": "Install day",
+        "text": "The crew fixes the track, sets the LED points, seals the connections and feeds power at the right points along the run. Most homes are finished in one day; larger or taller homes can take longer."
+      },
+      {
+        "title": "App walkthrough",
+        "text": "Before leaving, the crew sets up the My Home Lighting app on your phone and walks you through colours, scenes, schedules and timers, so your first schedule is running that night."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "How long does a roofline install take in London?",
+        "a": "Most homes are installed in one day. Larger or taller homes, or jobs that wrap the whole house, can take longer. The on-site measure tells us which group your house falls into, and the quote says how long to allow."
+      },
+      {
+        "q": "Will I see the track during the day?",
+        "a": "From the street, it is hard to see. The aluminum track is slim and colour-matched to your soffit or fascia, so it reads as part of the trim. Standing right under the eave and looking up, you can see the LED points set into it."
+      },
+      {
+        "q": "Do I need a permit for permanent lighting?",
+        "a": "The system is 12-volt low voltage and plugs into an existing GFCI-protected outdoor receptacle, and no permit is needed for that. If your home is in a condo corporation or is heritage designated, check with your condo board or the City before booking exterior work."
+      },
+      {
+        "q": "Can I light only the front of the house?",
+        "a": "Yes. A front-only run of 50 to 75 ft typically lands between $1,665 and $2,142 installed, tax extra. The per-foot rate falls as the run gets longer, so it is worth asking for the front-only price and the full-wrap price on the same quote."
+      }
+    ],
+    "related": [
+      "/pricing",
+      "/certified-contractor",
+      "/warranty",
+      "/app",
+      "/resources/soffit-and-fascia-installation-guide"
+    ]
+  },
+  {
+    "path": "/services/permanent-christmas-lights",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Permanent Christmas Lights",
+    "title": "Permanent Christmas Lights",
+    "metaDescription": "Permanent Christmas lights for London, Ontario homes. Installed once under the roofline, scheduled from an app for December and every holiday after it.",
+    "eyebrow": "Holiday lighting",
+    "h1": "Permanent Christmas lights in London, Ontario",
+    "intro": "Hang them once. Permanent Lighting London installs Forever Lights track under your roofline, so December becomes a schedule in an app with no ladder and no bins of tangled strings.",
+    "answer": "Permanent Christmas lights are LED track lighting that stays on the house all year. Permanent Lighting London installs the Forever Lights system under the roofline in London, Ontario. You pick red and green, warm white or any of about 16 million colours in the My Home Lighting app and set a schedule for the season.",
+    "summary": "Never hang Christmas lights again: December on a schedule, other holidays all year.",
+    "photo": "warm-white-snowy-christmas",
+    "sections": [
+      {
+        "heading": "The last time you hang Christmas lights",
+        "body": [
+          "Seasonal lights follow the same routine every year. A cold weekend in November goes to the ladder, the clips and the one string that stopped working in storage. Then in January, often after a round of lake-effect snow, it all has to come down again. On a two-storey house the peaks tend to get skipped because they are too high to reach.",
+          "Permanent lighting ends that routine. Permanent Lighting London fixes the Forever Lights track under your roofline once, and it stays there through every season. When December arrives the lights are already up, peaks included, and setting them up takes a few minutes in the app."
+        ]
+      },
+      {
+        "heading": "Set December once",
+        "body": [
+          "Open the My Home Lighting app, choose your holiday look and set the hours. Classic warm white, red and green, blue and white, or one of the built-in scene presets are all a tap away. A schedule can turn the lights on in the evening and off at bedtime every night, so nobody goes outside in slippers to find a plug.",
+          "Brightness is adjustable, so the display can be bold for a party and quieter on weeknights. Music sync is there for the night you have people over. If you have more than one zone, such as the roofline and a pergola, you can group them and change everything together."
+        ]
+      },
+      {
+        "heading": "What the house looks like in July",
+        "body": [
+          "A fair worry about permanent Christmas lights is that the house will look decorated all year. It does not. The aluminum track is colour-matched to your soffit or fascia and sits tight under the roofline, so from the street in daylight it is hard to see. There are no strings, clips or extension cords left on the house.",
+          "Because the install is done once, the high parts of the house get lit too: second-storey gables, dormers and the peak over the garage. Those are the lines that make a house look finished from the road, and they are the ones a homeowner on a ladder usually leaves dark."
+        ]
+      },
+      {
+        "heading": "The other eleven months",
+        "body": [
+          "Once the track is up, Christmas is one use among many. The same lights do orange and purple at Halloween, red and white on Canada Day, green and gold when the Knights are in the playoffs and purple for a Western graduation. Birthdays, anniversaries and a first day of school all get a colour if you want one.",
+          "Between occasions, which is most of the year, the practical setting is warm white on a schedule. It lights the front of the house, the driveway and the walk to the door every evening, which is the security and accent side of the same system."
+        ]
+      },
+      {
+        "heading": "Built for a London winter",
+        "body": [
+          "Christmas lighting in the Forest City has to live through snow on the eaves, freeze and thaw cycles and the squalls that come in off Lake Huron. The system carries an IP67 weather rating and is rated to work down to -40 C. The LED points sit under the soffit, where the eave keeps most of the weather off them. The LEDs are rated for 50,000 hours and each point draws about 0.3 watts, so a full December of long evenings uses little power."
+        ]
+      },
+      {
+        "heading": "Cost and timing",
+        "body": [
+          "A permanent system is one installed price, where seasonal lights cost time or hired labour every year. A 100 ft roofline typically runs $2,129 to $2,555 installed and a 150 ft roofline $2,841 to $3,409, tax extra. Financing is available at 24 months and 10% APR, on approved credit.",
+          "The best time to install is before you need the lights. A system that goes up in spring, summer or early fall is ready for Halloween and already scheduled when December arrives. Most homes are installed in one day, and the crew walks you through the app before leaving."
+        ]
+      }
+    ],
+    "table": {
+      "caption": "Hanging Christmas lights every year compared with permanent lighting",
+      "columns": ["", "Hanging lights every year", "Permanent lighting"],
+      "rows": [
+        ["Setup", "Ladder, clips and cords each November, then takedown in January", "Installed once, then switched on from the app"],
+        ["Colours", "Whatever strings you bought", "About 16 million colours plus a true warm white"],
+        ["Timing", "A plug-in timer or a trip outside", "Schedules and timers in the My Home Lighting app"],
+        ["Daytime look", "Strings and clips on show until they come down", "Colour-matched track that is hard to see from the street"],
+        ["Rest of the year", "In bins in the garage or basement", "Other holidays, game nights and warm white every evening"],
+        ["Cost", "Repeats every year in your time or hired labour", "One installed price; 100 ft typically $2,129 to $2,555, tax extra"]
+      ],
+      "note": "Permanent lighting prices are typical installed estimates. Your quote is based on an on-site measure."
+    },
+    "faqs": [
+      {
+        "q": "Can permanent lights look like classic warm white Christmas lights?",
+        "a": "Yes. The LEDs are RGBW, which means there is a dedicated warm white in each point and the white is not made by mixing red, green and blue. Set to warm white, the roofline looks like traditional white Christmas lights, evenly spaced."
+      },
+      {
+        "q": "Do I still have to do anything in November?",
+        "a": "Only in the app. Pick your holiday colours or a built-in scene, set the hours you want, and the lights follow that schedule until you change it. There is nothing to carry up from the basement and nothing to plug in outside."
+      },
+      {
+        "q": "Can the lights move to music for a Christmas party?",
+        "a": "Yes. Music sync is one of the features in the My Home Lighting app, along with built-in scene presets. You can run it for the evening of the party and go back to a steady warm white or red and green schedule the next day."
+      },
+      {
+        "q": "Is permanent lighting cheaper than paying to have lights hung each year?",
+        "a": "It depends on how long you stay in the house. Permanent lighting is one installed price, for example $2,129 to $2,555 for a typical 100 ft run, tax extra. Seasonal installation is a cost that repeats. Compare your yearly cost over the years you expect to be there."
+      }
+    ],
+    "related": [
+      "/resources/permanent-vs-seasonal-christmas-lights",
+      "/services/permanent-lighting-installation",
+      "/pricing",
+      "/app",
+      "/gallery"
+    ]
+  },
+  {
+    "path": "/services/security-and-accent-lighting",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Security & Accent Lighting",
+    "title": "Security & Accent Lighting",
+    "metaDescription": "Security and accent lighting in London, Ontario. Warm white LED track lights side yards and entries every evening on a sunset schedule, app controlled.",
+    "eyebrow": "Everyday lighting",
+    "h1": "Security and accent lighting for London homes",
+    "intro": "The track that handles Christmas also works the other 330 nights. Set it to warm white and it lights the walls, entries and side yards of your London home on a schedule.",
+    "answer": "Permanent track lighting works as everyday security and accent lighting. Set to warm white, the LED points wash down the walls and light entries, driveways and side yards. Permanent Lighting London installs it in London, Ontario, and the My Home Lighting app runs it on a schedule so the house is lit every evening, including when you are away.",
+    "summary": "Warm white every evening for entries, side yards and dark corners, on a sunset schedule.",
+    "photo": "warm-white-accent-peaks",
+    "sections": [
+      {
+        "heading": "Warm white, every evening",
+        "body": [
+          "Set to warm white, the LED points wash light down the walls of the house from under the roofline. The effect is closer to architectural lighting than to a floodlight: even, soft and aimed at the building, with the front door, garage and windows all picked out. The LEDs are RGBW, so the warm white is a true white and not a mix of colours.",
+          "Brightness is set in the My Home Lighting app. Many evenings call for less light than you would expect, and a dimmed roofline still shows the shape of the house and the path to the door. You can turn it up when guests are arriving and back down afterwards."
+        ]
+      },
+      {
+        "heading": "Dark corners and side yards",
+        "body": [
+          "The front of a house is usually its best-lit part. The trouble spots are elsewhere: the side of the garage, the gate, the gap between two houses, the back door and the place where the bins live. Because the track follows the roofline, it can carry on around those corners and light them as part of the same run.",
+          "Before you ask for a quote, walk the outside of the house after dark and note where you slow down or reach for your phone light. Those are the spots to add, and it helps to have the list ready for the site visit. The usual candidates are listed below."
+        ],
+        "bullets": [
+          "Side yards and the walkway to a back gate",
+          "The side door of the garage",
+          "Back doors, patio doors and basement walkouts",
+          "Driveway edges and the walk to the front step",
+          "Detached garages and sheds, on their own run"
+        ]
+      },
+      {
+        "heading": "Schedules that follow the sun",
+        "body": [
+          "Lighting only helps if it is on. In the app you can schedule the system to come on at sunset and go off at a set hour or at sunrise, and it repeats without anyone touching it. That matters in a London December, when it is dark before five o'clock and the house would otherwise sit unlit until someone gets home.",
+          "Timers cover the one-off cases, such as leaving the lights on later for guests. If your system has more than one zone, each can keep its own hours: front roofline all evening, side yard all night, backyard only when you are using it."
+        ]
+      },
+      {
+        "heading": "Looking occupied when you are away",
+        "body": [
+          "A house that goes dark for two weeks in February tells the street nobody is home. A house whose lights come on every evening at dusk looks the way it always does. Because the schedule runs on its own, the lighting keeps its routine while you are at the cottage or down south, with no plug-in timers to set up before you leave.",
+          "To be plain about the limits: this is lighting. It is not an alarm, a camera or a monitoring service. It works best alongside whatever you already use, such as a doorbell camera, which sees more when the entry is lit."
+        ]
+      },
+      {
+        "heading": "What it costs to leave on",
+        "body": [
+          "Each LED point draws about 0.3 watts, so a system left on every evening adds little to a hydro bill. The LEDs are rated for 50,000 hours. At six hours a night, that works out to more than 20 years of evenings. The hardware is IP67 rated and rated to work down to -40 C, so nightly use through a London winter is what it is built for."
+        ]
+      },
+      {
+        "heading": "Colour is still there when you want it",
+        "body": [
+          "Choosing warm white for everyday use gives nothing up. The same track turns green and gold for a Knights game, red and green for December or any of about 16 million colours for a birthday, then goes back to its warm white schedule the next night. Scene presets and music sync are there too, for the nights that call for more than one colour. The install is the same in both cases, and only the setting in the app changes."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is permanent track lighting bright enough to replace a floodlight?",
+        "a": "It does a different job. A floodlight throws one strong beam from one spot and leaves hard shadows. Track lighting puts small points of light along the whole wall, so coverage is even and brightness is adjustable. You can keep a motion floodlight where you want a sudden burst of light."
+      },
+      {
+        "q": "Can the lights come on by themselves at dusk?",
+        "a": "Yes. Schedules and timers are built into the My Home Lighting app. Set the lights to come on at sunset and off at the hour you choose, and the routine repeats every day without anyone touching a switch or opening the app."
+      },
+      {
+        "q": "Will lights on every night bother my neighbours?",
+        "a": "They should not. The LED points aim down your own walls and not out across the lot line, and brightness is adjustable in the app. A lower brightness setting and a schedule that switches side zones off late in the evening keep things considerate."
+      },
+      {
+        "q": "Can the side yard stay on all night while the front switches off?",
+        "a": "Yes, if the side yard is set up as its own zone. Each zone can follow its own schedule in the app, and zones can still be grouped when you want the whole house one colour. Mention it at the quote so the run is planned that way."
+      }
+    ],
+    "related": [
+      "/app",
+      "/resources/permanent-lighting-electricity-use",
+      "/services/permanent-lighting-installation",
+      "/services/fence-and-landscape-lighting",
+      "/pricing"
+    ]
+  },
+  {
+    "path": "/services/deck-patio-and-pergola-lighting",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Deck & Pergola Lighting",
+    "title": "Deck, Patio & Pergola Lighting",
+    "metaDescription": "Deck, patio and pergola lighting in London, Ontario. Permanent LED track on covered patios, pergolas and porches, dimmable and colour-changing by app.",
+    "eyebrow": "Outdoor living",
+    "h1": "Deck, patio and pergola lighting in London, Ontario",
+    "intro": "Permanent Lighting London puts Forever Lights track on covered patios, pergolas and porches, so the backyard gets the same app-controlled light as the front of the house.",
+    "answer": "Deck, patio and pergola lighting uses the same Forever Lights LED track as a roofline, fixed along pergola beams, porch roofs and covered patio edges. Permanent Lighting London installs it in London, Ontario. Brightness and colour are set in the My Home Lighting app, and the backyard can run as its own zone.",
+    "summary": "Track lighting for covered patios, pergolas, porches and hot tub corners, dimmable by app.",
+    "photo": "teal-hot-tub-patio",
+    "sections": [
+      {
+        "heading": "Light for the part of the yard you use",
+        "body": [
+          "From May to October, a lot of London evenings happen in the backyard. The usual lighting there is a single fixture by the patio door that is either blinding or not enough. Track lighting spreads small points of light along the structure you already have, such as the edge of a covered patio, a pergola beam or a porch ceiling, so the whole seating area is evenly lit.",
+          "It is the same Forever Lights system that goes on a roofline: aluminum track, RGBW LED points aimed down, 12-volt power and control from the My Home Lighting app. If the house is already lit, the backyard becomes one more zone in the same app. If it is not, a patio or pergola is a reasonable place to start."
+        ]
+      },
+      {
+        "heading": "Where the track can go",
+        "body": [
+          "The track needs a solid line to fix to, and it installs on wood, aluminum and vinyl. That gives plenty of options on most backyard structures. An open deck with nothing overhead has fewer mounting lines, and the site visit is where we work out what is practical there."
+        ],
+        "bullets": [
+          "Under the edge of a covered patio or porch roof",
+          "Along pergola beams and rafters",
+          "Along the rafters or soffit of a sunroom or three-season room",
+          "Around a hot tub corner or privacy wall",
+          "On a pool house, cabana or shed beside the pool"
+        ]
+      },
+      {
+        "heading": "Colour and brightness for the evening you are having",
+        "body": [
+          "Brightness and colour are both set in the app. Low warm white suits dinner outside. Teal or blue works around a hot tub or pool. For a party, the built-in scene presets and music sync do the work, and on a playoff night the pergola can go Knights green and gold while the game is on the outdoor TV.",
+          "Timers and schedules are useful out back. Set the patio to come on at dusk on weekends, or to switch off at eleven every night, and you never have to go back downstairs to check if the lights were left on."
+        ]
+      },
+      {
+        "heading": "Its own zone, or grouped with the house",
+        "body": [
+          "A backyard run can be set up as its own zone, so it can be on when the front is off and the other way around. One workable setup is warm white on the front roofline all evening and the backyard only when someone is out there. The app also lets you group several controllers or zones, which is how you turn the whole property one colour for Canada Day or switch everything off with one tap on the way to bed."
+        ]
+      },
+      {
+        "heading": "Weather, hot tubs and pools",
+        "body": [
+          "Everything stays outside all year. The components are IP67 rated and rated to work down to -40 C, so steam from a hot tub, summer storms and snow sitting on a pergola are all within what the system is built for. The LEDs are rated for 50,000 hours.",
+          "Around a pool, the track goes on the structures beside the water, such as a cabana, a fence or the house wall, and lights the deck from above. The power supply plugs into an existing GFCI-protected outdoor receptacle, and no permit is needed for that. We confirm where the nearest one is during the site visit."
+        ]
+      },
+      {
+        "heading": "Getting a backyard quote",
+        "body": [
+          "Satellite imagery is good for measuring rooflines, but it cannot see under a patio roof or a pergola, so backyard runs are measured in person. The quote is free and carries no obligation. For scale, 50 ft of lit length typically costs $1,665 to $1,998 installed and 75 ft costs $1,785 to $2,142, tax extra.",
+          "The per-foot rate falls as the lit length grows, so it is worth pricing the backyard and the roofline on the same quote even if you only plan to do one this year. Financing is available at 24 months and 10% APR, on approved credit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can track lighting go on a wood pergola?",
+        "a": "Yes. The track installs on wood, as well as aluminum and vinyl. On a pergola it is fixed along the beams or rafters with the LED points aimed down, in a track colour chosen to match, such as black or brown on dark-stained wood."
+      },
+      {
+        "q": "Does deck lighting need its own outdoor outlet?",
+        "a": "It needs an existing GFCI-protected outdoor receptacle within reach, which the 12-volt power supply plugs into. No permit is needed for that. The site visit confirms where the nearest receptacle is and how the run will reach it."
+      },
+      {
+        "q": "Is the light too bright to sit under?",
+        "a": "Not once you set it. Brightness is adjustable in the My Home Lighting app, from full output for cooking or cleaning up down to a low glow for sitting out late. Warm white at reduced brightness is the setting to try first for a dinner table."
+      },
+      {
+        "q": "Can a sunroom or three-season room be lit?",
+        "a": "Yes. The track can follow the rafters or the soffit of a sunroom or three-season room, the same way it follows a porch roof. Warm white points along the rafters give even light across the room without a ceiling fixture."
+      }
+    ],
+    "related": [
+      "/services/fence-and-landscape-lighting",
+      "/services/permanent-lighting-installation",
+      "/gallery",
+      "/app",
+      "/pricing"
+    ]
+  },
+  {
+    "path": "/services/fence-and-landscape-lighting",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Fence & Yard Lighting",
+    "title": "Fence & Yard Lighting London",
+    "metaDescription": "Fence, shed and yard lighting in London, Ontario. Permanent LED track along fence lines, sheds and detached garages, grouped with the house in one app.",
+    "eyebrow": "Beyond the roofline",
+    "h1": "Fence, shed and yard lighting in London, Ontario",
+    "intro": "Forever Lights track is not limited to the house. Permanent Lighting London runs it along fence lines, sheds and detached garages across London, so the whole lot is lit from one app.",
+    "answer": "Fence and yard lighting is Forever Lights LED track fixed near the top of a fence or under the eave of a shed or detached garage, with the points aimed down. Permanent Lighting London installs it in London, Ontario. Each run plugs into an existing GFCI-protected outdoor receptacle and can be grouped with the house in the app.",
+    "summary": "LED track along fence lines, sheds and detached garages, grouped with the house in the app.",
+    "photo": "fence-downlights",
+    "sections": [
+      {
+        "heading": "Track along a fence line",
+        "body": [
+          "On a fence, the track is fixed near the top, under the rail or cap, and the LED points aim down the boards. The result is a row of even pools of light along the full length of the fence, which shows the edge of the yard and bounces soft light back onto the lawn or patio.",
+          "The track is colour-matched here too. Black or brown track on a dark-stained fence is hard to see by day, the same way white track disappears against white soffit. The LEDs are the same RGBW points used on rooflines, with about 16 million colours and a true warm white."
+        ]
+      },
+      {
+        "heading": "Sheds, shops and detached garages",
+        "body": [
+          "Outbuildings are small rooflines, and they are lit the same way: track under the eave, points aimed down the wall. A lit shed makes the back corner of the lot usable after dark and makes the door easy to find in November. A detached garage or shop gets the same treatment as the house, peaks included.",
+          "Older lots in Old North and Old South often have a detached garage at the end of the driveway, well back from the street. Lighting it finishes the view down the driveway and puts light where the car, the bikes and the side door are."
+        ]
+      },
+      {
+        "heading": "Power for runs away from the house",
+        "body": [
+          "The system is 12-volt low voltage and its power supply plugs into an existing GFCI-protected outdoor receptacle. No permit is needed for that. Every run needs a receptacle within reach, so the site visit includes checking where they are: on the back of the house, on the garage, at the shed.",
+          "If the nearest receptacle is too far from the fence or shed you want lit, you will know at the quote stage, before you commit to anything. The controller also needs to be within range of your home Wi-Fi for the app to reach it, and that gets checked at the same time."
+        ]
+      },
+      {
+        "heading": "What a lit yard is good for",
+        "body": [
+          "Yard lighting gets used in small, daily ways more than in big displays. Set to warm white on a schedule, a fence line or shed run takes care of a list of minor problems, and on the nights you want colour it is there."
+        ],
+        "bullets": [
+          "Letting the dog out last thing at night and seeing the whole yard",
+          "Finding the gate latch, the bins and the shed door",
+          "Marking the edge of a pool, a patio or a change in grade",
+          "Giving a deep or treed lot some depth after dark",
+          "Backyard parties, with the fence in colour and synced to music"
+        ]
+      },
+      {
+        "heading": "Neighbours, shared fences and condos",
+        "body": [
+          "The LED points aim down your side of the fence and brightness is adjustable in the app, so the light can stay in your yard. Warm white at a lower brightness is usually enough to mark the fence line. A schedule that switches the fence off late in the evening is a good habit on a close lot line.",
+          "If the fence is shared, talk to your neighbour before it is lit. If you live in a condo or townhouse complex, check with your condo board about changes to fences and exteriors before booking. It is easier to sort out before install day than after."
+        ]
+      },
+      {
+        "heading": "Zones and pricing",
+        "body": [
+          "A fence or shed run can be its own zone in the My Home Lighting app, or be grouped with the roofline so the whole property changes together. Schedules work per zone, so the fence can switch off at eleven while the front of the house stays on.",
+          "Pricing is by lit length. As a guide, 50 ft typically costs $1,665 to $1,998 installed and 100 ft costs $2,129 to $2,555, tax extra, and the per-foot rate falls as the run gets longer. Fence and outbuilding runs are measured on site, and the quote is free."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does the track go on top of the fence or on the face?",
+        "a": "It is usually fixed just under the top rail or cap, so the LED points aim down the boards. The exact line depends on how the fence is built, and that is settled at the site visit with you standing in the yard."
+      },
+      {
+        "q": "Can you light a vinyl or aluminum fence?",
+        "a": "The track installs on wood, aluminum and vinyl surfaces. What the fence needs is a flat, solid line near the top to fix the track to. If you are unsure about yours, send a photo with your quote request and we will tell you."
+      },
+      {
+        "q": "Will fence lighting survive a winter of snow?",
+        "a": "Yes. The components are IP67 rated and rated to work down to -40 C, and they stay outside all year. The track sits near the top of the fence, above where snow usually piles up along the bottom boards."
+      },
+      {
+        "q": "My shed has no power. Can it still be lit?",
+        "a": "The system has to plug into a GFCI-protected outdoor receptacle. The site visit checks if an existing receptacle on the house or garage is close enough to feed the shed run. If it is not, you will know before you commit to anything."
+      }
+    ],
+    "related": [
+      "/services/deck-patio-and-pergola-lighting",
+      "/services/security-and-accent-lighting",
+      "/pricing",
+      "/gallery",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/services/commercial-permanent-lighting",
+    "kind": "service",
+    "hub": "/services",
+    "navLabel": "Commercial Lighting",
+    "title": "Commercial Permanent Lighting",
+    "metaDescription": "Commercial permanent lighting in London, Ontario for storefronts, restaurants, plazas and offices. Brand colours and seasonal changes set from an app.",
+    "eyebrow": "For business",
+    "h1": "Commercial permanent lighting in London, Ontario",
+    "intro": "Permanent Lighting London installs Forever Lights track on storefronts, restaurants, plazas and offices, so your building changes colour for the season from an app and not from a lift.",
+    "answer": "Commercial permanent lighting is LED track fixed under the roofline or fascia of a business, set to brand colours or warm white and changed for each season in an app. Permanent Lighting London installs the Forever Lights system on storefronts, restaurants, plazas and offices in London, Ontario, with free on-site quotes.",
+    "summary": "Brand colours, seasonal changes and schedules for storefronts, restaurants, plazas and offices.",
+    "photo": "commercial-gable-wreaths",
+    "sections": [
+      {
+        "heading": "A building that changes with the calendar",
+        "body": [
+          "Seasonal lighting on a commercial building usually means booking a lift and a crew to put it up, and again to take it down. Permanent track lighting is installed once. After that, changing from everyday brand colours to red and green for December, or to pink for a fundraising month, is done in an app in about the time it takes to read this paragraph.",
+          "Permanent Lighting London installs the Forever Lights system on storefronts, restaurants, plazas, offices and shops across London. It is the same hardware used on homes: colour-matched aluminum track under the roofline or fascia, with RGBW LED points aimed down the wall."
+        ]
+      },
+      {
+        "heading": "Brand colours on the building",
+        "body": [
+          "With about 16 million colours to choose from, the lights can be set close to your brand colour and left there as the everyday look. A true warm white is also built in, which suits restaurants, clinics and offices that want the building lit without colour. From the parking lot or the street, an outlined roofline makes a unit easy to find after dark.",
+          "This works at different scales. A single storefront in Wortley Village might light one gable and a fascia. A plaza in Hyde Park or Masonville has one long roofline that can be a single colour or split by unit. An office might only outline its entrance."
+        ]
+      },
+      {
+        "heading": "Scheduling around business hours",
+        "body": [
+          "Schedules in the My Home Lighting app switch the lights on and off without staff involvement. A restaurant can run warm white through dinner service and switch off after close. A retail unit can stay lit until midnight for visibility from the road. An office can light up only on weekday evenings.",
+          "The app groups several controllers or zones. For a plaza, that means the whole building can change together for a holiday, or each unit can run its own colour. Timers handle one-off events such as a late opening or a sidewalk sale."
+        ]
+      },
+      {
+        "heading": "Where it fits",
+        "body": [
+          "Any building with a soffit, a fascia or a solid trim line of wood, aluminum or vinyl is a candidate. The site visit confirms what the track can fix to and where power is available. Typical commercial uses are listed below."
+        ],
+        "bullets": [
+          "Storefronts: the fascia above the windows and any gables or peaks",
+          "Restaurants and patios: warm white over the entrance and seating",
+          "Plazas: one continuous roofline, zoned by unit if wanted",
+          "Offices and clinics: a quiet outline that makes the entrance obvious",
+          "Shops and industrial units: bay doors and yard-facing walls"
+        ]
+      },
+      {
+        "heading": "Hardware for long hours",
+        "body": [
+          "Commercial lights run more hours than residential ones, so the ratings matter. The LEDs are rated for 50,000 hours and each point draws about 0.3 watts. The components are IP67 rated and rated to work down to -40 C. The system is 12-volt low voltage and plugs into an existing GFCI-protected outdoor receptacle, with no permit needed for that.",
+          "Buildings come with their own rules. If you lease, check with your landlord or property manager before booking. If the building is heritage designated or sits in a heritage district, check with the City of London about exterior changes before any work is scheduled."
+        ]
+      },
+      {
+        "heading": "Quoting a commercial building",
+        "body": [
+          "A first estimate can be made from satellite imagery, and the written quote follows an on-site measure. Both are free. Pricing is by lit length and the per-foot rate falls as the run gets longer, which favours long commercial rooflines. For scale, 250 ft typically costs $4,157 to $4,988 installed, tax extra.",
+          "Most homes are installed in one day. Larger or taller buildings can take longer, and the quote will say what to expect. The warranty is 5 years on parts and 1 year on workmanship, registered with and backed by Forever Lights, with phone and app support for as long as you own the system."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can the lights match our brand colours?",
+        "a": "Close to it, in most cases. The RGBW LEDs produce about 16 million colours plus a true warm white, and the colour is chosen in the app. Bring your brand colour to the app walkthrough and we will dial it in on the building with you."
+      },
+      {
+        "q": "Can units in one plaza show different colours?",
+        "a": "Yes, if the building is set up with separate zones or controllers. Each unit can then run its own colour and schedule, and the app can group them when the whole plaza should match, such as red and green in December."
+      },
+      {
+        "q": "Do we need the landlord's approval?",
+        "a": "If you lease, check with your landlord or property manager before booking. The track is fixed to the soffit or fascia, which is a change to the building exterior, and your lease may have terms about that. Approval in writing first avoids problems later."
+      },
+      {
+        "q": "How long does a commercial install take?",
+        "a": "It depends on the length and height of the building. Most homes are installed in one day, and larger or taller buildings can take longer. After the on-site measure, the quote will tell you how many days to expect."
+      }
+    ],
+    "related": [
+      "/contact",
+      "/pricing",
+      "/warranty",
+      "/certified-contractor",
+      "/gallery"
+    ]
+  },
+  {
+    "path": "/service-areas",
+    "kind": "hub",
+    "navLabel": "Service Areas",
+    "title": "Service Areas Around London",
+    "metaDescription": "Permanent lighting service areas: every London, Ontario neighbourhood plus St. Thomas, Strathroy, Komoka-Kilworth, Dorchester and Ilderton. Free quotes.",
+    "eyebrow": "Where we install",
+    "h1": "Permanent lighting service areas: London and nearby",
+    "intro": "Permanent Lighting London installs Forever Lights across the city of London, Ontario and in five nearby communities in Elgin and Middlesex counties.",
+    "answer": "Permanent Lighting London installs Forever Lights permanent LED track lighting in every London, Ontario neighbourhood and in St. Thomas, Strathroy, Komoka-Kilworth, Dorchester and Ilderton. Quotes are free in all of them. A first estimate can be made from satellite imagery, and the written quote follows an on-site measure.",
+    "summary": "All of London plus St. Thomas, Strathroy, Komoka-Kilworth, Dorchester and Ilderton.",
+    "photo": "blue-bungalow-night",
+    "sections": [
+      {
+        "heading": "London, neighbourhood by neighbourhood",
+        "body": [
+          "Permanent Lighting London installs across the whole city. In the north that means Masonville, Sunningdale, Stoney Creek, Old North and Hyde Park. In the west and southwest it means Oakridge, Byron, Riverbend, Westmount and Lambeth. In the south and east it means Old South and Wortley Village, White Oaks and Summerside. If your street is inside the city, it is inside the service area.",
+          "The housing changes a lot across that map, from brick homes with wood trim near the core to tall new builds at the edges. The system installs on wood, aluminum and vinyl soffit and fascia, so all of it can be lit."
+        ]
+      },
+      {
+        "heading": "Five communities outside the city",
+        "body": [
+          "Crews also travel from London to five nearby communities in Elgin and Middlesex counties. Each one has its own page with notes on the homes there and how quoting works at that distance. The drive times below are approximate and measured from London."
+        ],
+        "bullets": [
+          "**St. Thomas**, Elgin County: about 25 minutes south",
+          "**Strathroy**, Middlesex County: about 35 minutes west",
+          "**Komoka-Kilworth**, Middlesex Centre: about 15 minutes west",
+          "**Dorchester**, Thames Centre: about 20 minutes east",
+          "**Ilderton**, Middlesex Centre: about 20 minutes north"
+        ]
+      },
+      {
+        "heading": "How a quote works at a distance",
+        "body": [
+          "The process is the same in every community. A first estimate can be made from satellite imagery of your roofline, so you have a price range before anyone drives out. The written quote follows a measure on site. It is free, it carries no obligation, and quote requests get a reply within one business day.",
+          "Install day is the same too. Most homes are done in one day, the crew walks you through the My Home Lighting app before leaving, and the warranty is registered with and backed by Forever Lights wherever the house is."
+        ]
+      },
+      {
+        "heading": "Close to one of these towns",
+        "body": [
+          "If you live just outside one of these communities or between two of them, send your address with a quote request. We will tell you plainly if we can get to you, and you will have an answer within one business day."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is the quote still free if I live outside London?",
+        "a": "Yes. The quote is free and carries no obligation in London and in all five nearby communities. You can ask for a satellite estimate first to get a price range, then book the on-site measure if the range works for you."
+      },
+      {
+        "q": "Which London neighbourhoods do you install in?",
+        "a": "All of them. That includes Byron, Masonville, Oakridge, Hyde Park, Old North, Old South and Wortley Village, Lambeth, Westmount, White Oaks, Riverbend, Summerside, Stoney Creek and Sunningdale, along with every other part of the city."
+      },
+      {
+        "q": "Is the warranty the same in St. Thomas or Strathroy as in London?",
+        "a": "Yes. Every install carries 5 years on parts and 1 year on workmanship, registered with and backed by Forever Lights. Phone and app support last for as long as you own the system, and neither depends on where the house is."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation/st-thomas",
+      "/services/permanent-lighting-installation/strathroy",
+      "/services/permanent-lighting-installation/komoka-kilworth",
+      "/services/permanent-lighting-installation/dorchester",
+      "/services/permanent-lighting-installation/ilderton"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation/st-thomas",
+    "kind": "city",
+    "hub": "/service-areas",
+    "navLabel": "St. Thomas",
+    "title": "Permanent Lighting in St. Thomas",
+    "metaDescription": "Permanent lighting installation in St. Thomas, Ontario from the Forever Lights Certified Contractor in London. Older and newer homes, free on-site quotes.",
+    "eyebrow": "Elgin County",
+    "h1": "Permanent lighting installation in St. Thomas, Ontario",
+    "intro": "St. Thomas is about 25 minutes south of London, and Permanent Lighting London installs Forever Lights track lighting on homes across the Railway City. Quotes are free and start with a look at your roofline.",
+    "answer": "Permanent Lighting London, the Forever Lights Certified Contractor for the London area, installs permanent LED track lighting in St. Thomas, Ontario. The crew travels about 25 minutes from London. Quotes are free, a first estimate can come from satellite imagery, and most St. Thomas homes are installed in one day.",
+    "summary": "Permanent roofline lighting for St. Thomas homes, old and new, from the London installer.",
+    "photo": "purple-craftsman",
+    "city": {
+      "name": "St. Thomas",
+      "region": "Elgin County",
+      "drive": "about 25 minutes south of London",
+      "neighbourhoods": ["Courthouse neighbourhood", "Talbot Street", "Lake Margaret", "Orchard Park", "Shaw Valley"]
+    },
+    "sections": [
+      {
+        "heading": "Two kinds of St. Thomas house",
+        "body": [
+          "St. Thomas has an older core and newer edges, and they call for different installs. Around the Courthouse neighbourhood and the streets off Talbot Street, many homes are older brick houses with steep gables, deep eaves and wood trim. In Lake Margaret, Orchard Park and Shaw Valley the homes are newer, with aluminum soffit and fascia and an attached garage facing the street.",
+          "The Forever Lights track installs on wood, aluminum and vinyl soffit and fascia, so both kinds of house can be lit. What changes from one to the other is the track colour, the number of corners to work around and how long the job takes."
+        ]
+      },
+      {
+        "heading": "On an older home near the core",
+        "body": [
+          "Older St. Thomas homes tend to have more roofline detail in less length: a front gable, a dormer or two, a covered porch. The track follows each of those lines, and the colour is matched to the painted trim so it is hard to see in daylight. A porch roof is worth including, because it puts warm white light on the steps and the front door.",
+          "Wood fascia gets a look during the site visit. If a section is soft or the paint is failing, we will point it out so it can be dealt with before track goes over it. If your property is heritage designated, check with the City of St. Thomas before booking exterior work."
+        ]
+      },
+      {
+        "heading": "On a newer home in Lake Margaret or Orchard Park",
+        "body": [
+          "Newer homes usually mean longer, straighter runs: across the garage, along the front eaves and up one or two gables. These are quick to measure and quick to install. As a guide, 100 ft of lit length typically costs $2,129 to $2,555 installed and 150 ft costs $2,841 to $3,409, tax extra.",
+          "Even spacing and even brightness show most on a long straight run. The Forever Lights installation standard covers both: LED points at regular spacing, and power fed at the right points so the far end of the garage is as bright as the end by the front door."
+        ]
+      },
+      {
+        "heading": "Quotes and travel from London",
+        "body": [
+          "The drive from London is about 25 minutes down Wellington Road or Highbury Avenue. For a first estimate nobody has to make the trip: we measure your roofline from satellite imagery and send a price range. The written quote follows an on-site measure, where we also confirm track colour and find the GFCI-protected outdoor receptacle the system will plug into.",
+          "The quote is free and there is no obligation. Requests get a reply within one business day. On install day the crew sets up the My Home Lighting app on your phone and walks you through it before heading back up the road."
+        ]
+      },
+      {
+        "heading": "After the install",
+        "body": [
+          "Support does not depend on distance. Phone and app support last for as long as you own the system, parts are covered for 5 years and workmanship for 1 year, and the warranty is registered with and backed by Forever Lights. Day to day, most of the use is a warm white schedule in the evening, with colour for Christmas, Halloween and Canada Day."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do you install in St. Thomas or only in London?",
+        "a": "We install in St. Thomas. It is one of five communities outside London that Permanent Lighting London serves, about 25 minutes south of the city. The quote, the hardware and the warranty are the same as for a London address."
+      },
+      {
+        "q": "My St. Thomas home has original wood trim. Can track be fixed to it?",
+        "a": "Yes. The track installs on wood soffit and fascia as well as aluminum and vinyl. The wood needs to be sound, so we check it at the site visit and tell you if any section should be repaired or repainted first. Track colour is matched to the trim."
+      },
+      {
+        "q": "Can I get a price for a St. Thomas house without a site visit?",
+        "a": "You can get a first estimate. We measure the roofline from satellite imagery and send a price range. The written quote needs an on-site measure, which confirms lengths, heights and where the system will plug in. Both steps are free."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/service-areas",
+      "/pricing",
+      "/resources/soffit-and-fascia-installation-guide",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation/strathroy",
+    "kind": "city",
+    "hub": "/service-areas",
+    "navLabel": "Strathroy",
+    "title": "Permanent Lighting in Strathroy",
+    "metaDescription": "Permanent lighting installation in Strathroy, Ontario. LED track rated for snowbelt winters, installed by the London Forever Lights contractor. Free quotes.",
+    "eyebrow": "Middlesex County",
+    "h1": "Permanent lighting installation in Strathroy, Ontario",
+    "intro": "Strathroy sits about 35 minutes west of London, in the path of lake-effect snow off Lake Huron. Permanent Lighting London installs Forever Lights track there so the lights go up once and stay up through every winter.",
+    "answer": "Permanent Lighting London installs Forever Lights permanent LED track lighting in Strathroy, Ontario, about 35 minutes west of London. The system is IP67 rated and rated to work down to -40 C, which suits snowbelt winters. Quotes are free, start with a satellite estimate and get a reply within one business day.",
+    "summary": "Permanent lighting for Strathroy homes, built for snowbelt winters and long, low rooflines.",
+    "photo": "rainbow-ranch-dusk",
+    "city": {
+      "name": "Strathroy",
+      "region": "Middlesex County",
+      "drive": "about 35 minutes west of London",
+      "neighbourhoods": ["Front Street", "Caradoc Street", "Metcalfe Street"]
+    },
+    "sections": [
+      {
+        "heading": "Lights that stay up through snowbelt winters",
+        "body": [
+          "Strathroy gets its share of lake-effect snow off Lake Huron. Anyone who has put up Christmas lights there knows the timing problem: the good weather ends early, and taking lights down in January can mean chipping clips out of ice. A permanent system removes both trips up the ladder.",
+          "The hardware is made for it. The components carry an IP67 weather rating and are rated to work down to -40 C. The LED points sit under the soffit, sheltered by the eave, and the track stays in place all year. In December you choose colours in the app from inside the house."
+        ]
+      },
+      {
+        "heading": "Strathroy rooflines",
+        "body": [
+          "Housing in Strathroy runs from older brick homes near Front Street and along Caradoc Street and Metcalfe Street, to bungalows and ranches with long, low eaves, to newer two-storey homes at the edges of town. Each of those is a different install.",
+          "On a long ranch, the eave is close to eye level, so spacing and brightness are easy to judge from the driveway. The Forever Lights installation standard calls for even spacing and for power to be fed at the right points, so the far end of a 100 ft run is as bright as the near end. On older brick homes, the track follows gables and porch roofs, colour-matched to the trim."
+        ]
+      },
+      {
+        "heading": "How a Strathroy quote works",
+        "body": [
+          "The first step does not need a visit. Send your address and we measure the roofline from satellite imagery, then reply with a price range within one business day. As a guide, 100 ft of lit length typically costs $2,129 to $2,555 installed, tax extra, and the per-foot rate falls as the run gets longer.",
+          "If the range works for you, we drive out along Highway 402 for an on-site measure. That visit confirms lengths, soffit material and track colour, and finds the GFCI-protected outdoor receptacle the system plugs into. The written quote is free and there is no obligation."
+        ]
+      },
+      {
+        "heading": "Install day and afterwards",
+        "body": [
+          "Most homes are installed in one day. Before leaving, the crew connects the controller to your Wi-Fi, sets up the My Home Lighting app on your phone and walks you through colours, scenes and schedules. A first schedule, such as warm white from dusk to eleven, can be set before they go.",
+          "After that, distance matters very little. Phone and app support last for as long as you own the system. Parts are covered for 5 years and workmanship for 1 year, and the warranty is registered with and backed by Forever Lights."
+        ]
+      },
+      {
+        "heading": "Everyday use on a Strathroy street",
+        "body": [
+          "Most of the year the setting is warm white on a schedule. On a long winter evening that means the driveway and front step are lit when you pull in, with no switch to remember. Colour is there for the days that call for it: red and white for Canada Day, orange for Halloween, green and gold if the house follows the Knights."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Will the lights keep working through a Strathroy snowsquall?",
+        "a": "Yes. The system is IP67 rated and rated to work down to -40 C, and the LED points sit under the soffit where the eave shelters them. The lights are built to stay outside in snow and ice all winter and keep to their schedule."
+      },
+      {
+        "q": "How far is Strathroy from London, and does the distance change the process?",
+        "a": "Strathroy is about 35 minutes west of London. The process is the same as in the city. The one practical difference is that we lean on the satellite estimate first, so you have a price range before anyone drives out for the on-site measure."
+      },
+      {
+        "q": "I have a long ranch-style bungalow in Strathroy. Will the far end be dimmer?",
+        "a": "It should not be. Voltage drop is what dims the end of a long low-voltage run, and the Forever Lights installation standard deals with it by feeding power at the right points along the track. You can check the result yourself once it gets dark."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/services/permanent-christmas-lights",
+      "/service-areas",
+      "/pricing",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation/komoka-kilworth",
+    "kind": "city",
+    "hub": "/service-areas",
+    "navLabel": "Komoka-Kilworth",
+    "title": "Komoka-Kilworth Permanent Lights",
+    "metaDescription": "Permanent lighting installation in Komoka-Kilworth, 15 minutes west of London. Tall rooflines, colour-matched track and free on-site quotes from the installer.",
+    "eyebrow": "Middlesex Centre",
+    "h1": "Permanent lighting installation in Komoka-Kilworth",
+    "intro": "Komoka-Kilworth is about 15 minutes west of London, just over the Thames past Riverbend. Permanent Lighting London installs Forever Lights track on the tall new builds and the older treed lots along Glendon Drive.",
+    "answer": "Permanent Lighting London installs Forever Lights permanent LED track lighting in Komoka-Kilworth, about 15 minutes west of London. Tall two-storey homes, gables and dormers can all be lit, with track colour-matched to the trim. Quotes are free and measured on site, and larger or taller homes may take more than one day.",
+    "summary": "Permanent lighting for tall new builds and older treed lots in Komoka and Kilworth.",
+    "photo": "daytime-track-hidden",
+    "city": {
+      "name": "Komoka-Kilworth",
+      "region": "Middlesex Centre",
+      "drive": "about 15 minutes west of London",
+      "neighbourhoods": ["Kilworth Heights", "Kilworth Heights West", "Old Kilworth", "Komoka village", "Glendon Drive"]
+    },
+    "sections": [
+      {
+        "heading": "Fifteen minutes from the west end",
+        "body": [
+          "Kilworth starts where London's west end stops. Follow Oxford Street West past Riverbend, cross the Thames, and you are there. Komoka is a few minutes further along Glendon Drive. For quoting, that puts Komoka-Kilworth on the same footing as a London address. An on-site measure is easy to arrange, and the quote is free with no obligation."
+        ]
+      },
+      {
+        "heading": "Tall rooflines in Kilworth Heights",
+        "body": [
+          "Many homes in Kilworth Heights and Kilworth Heights West are large two-storeys with steep roof pitches, stacked gables and a wide garage. These are the houses where hanging seasonal lights yourself is hardest, because the peaks sit well above a normal ladder. They are also the houses where a lit roofline shows best, since there is a lot of roofline to show.",
+          "Runs on homes like these are often longer. As a guide, 200 ft of lit length typically costs $3,449 to $4,139 installed and 250 ft costs $4,157 to $4,988, tax extra. The per-foot rate falls as the run gets longer. Most homes are installed in one day, but larger or taller homes can take longer, and the quote will tell you which to expect."
+        ]
+      },
+      {
+        "heading": "Matching dark trim on newer builds",
+        "body": [
+          "A lot of newer homes have dark soffit and fascia in place of white. The track is colour-matched to the trim, and it comes in black and brown as well as white and beige, so it sits against dark trim the same way white track sits against white. From the street in daylight it is hard to see. At night only the light on the wall shows.",
+          "Stone and stucco fronts take downlight well, because the texture catches it. Warm white at lower brightness is a good everyday setting for that, with colour kept for holidays, birthdays and nights when the Knights are playing. Both are set from the My Home Lighting app."
+        ]
+      },
+      {
+        "heading": "Old Kilworth and Komoka village",
+        "body": [
+          "Old Kilworth has older homes on larger, treed lots, and Komoka village mixes older houses with newer streets. Rooflines here are often lower and simpler: ranches, bungalows and side-splits with one long eave. Soffit may be wood, aluminum or vinyl, and the track installs on all three. A single level run across the front is quick to measure and usually quick to install.",
+          "Bigger lots often come with a detached garage, a shop or a long fence line. Each can be lit as its own zone and grouped with the house in the app. Every run needs a GFCI-protected outdoor receptacle to plug into and Wi-Fi within range, so those two things get checked at the site visit."
+        ]
+      },
+      {
+        "heading": "Getting a number",
+        "body": [
+          "Send your address and the parts of the house you want lit. We can measure most rooflines from satellite imagery for a first estimate, then confirm the lengths and heights on site. Requests get a reply within one business day. Financing is available at 24 months and 10% APR, on approved credit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is Komoka-Kilworth treated as an out-of-town install?",
+        "a": "Not in any way you would notice. It is about 15 minutes west of London, so the free on-site quote, the install process and the warranty are the same as for a house in Byron or Riverbend."
+      },
+      {
+        "q": "The peaks on my Kilworth Heights home are above the second storey. Can they be lit?",
+        "a": "Yes. Gables, dormers and high peaks are part of a normal roofline install, and they are the parts usually left dark with seasonal lights. Taller homes can take longer than one day. The on-site measure confirms the heights, and the quote says how long to allow."
+      },
+      {
+        "q": "Can a detached shop or garage on a Komoka lot be included?",
+        "a": "Yes. The track installs on shops, sheds and detached garages the same way it does on a house. The building needs a GFCI-protected outdoor receptacle within reach and Wi-Fi coverage for the controller. It can run as its own zone or be grouped with the house."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/services/fence-and-landscape-lighting",
+      "/service-areas",
+      "/pricing",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation/dorchester",
+    "kind": "city",
+    "hub": "/service-areas",
+    "navLabel": "Dorchester",
+    "title": "Permanent Lighting in Dorchester",
+    "metaDescription": "Permanent lighting installation in Dorchester, Ontario. LED track for bungalows, shops and sheds from the Forever Lights contractor in London. Free quotes.",
+    "eyebrow": "Thames Centre",
+    "h1": "Permanent lighting installation in Dorchester, Ontario",
+    "intro": "Dorchester is about 20 minutes east of London, a village of wide lots, long bungalows and mature trees around the Mill Pond. Permanent Lighting London installs Forever Lights track there on houses, shops and sheds.",
+    "answer": "Permanent Lighting London installs Forever Lights permanent LED track lighting in Dorchester, Ontario, about 20 minutes east of London. Bungalows, two-storey homes, detached garages and sheds can all be lit and run from one app. Quotes are free and measured on site, and a 100 ft run typically costs $2,129 to $2,555 installed, tax extra.",
+    "summary": "Permanent lighting for Dorchester bungalows, shops and sheds on wide village lots.",
+    "photo": "rainbow-bungalow",
+    "city": {
+      "name": "Dorchester",
+      "region": "Thames Centre",
+      "drive": "about 20 minutes east of London",
+      "neighbourhoods": ["Mill Pond", "Catherine Street", "Dorchester Road", "Hamilton Road"]
+    },
+    "sections": [
+      {
+        "heading": "Wide lots and long eaves",
+        "body": [
+          "Dorchester is built at a different scale than a London subdivision. Many homes are bungalows and ranches set well back on wide lots, with a long front eave, an attached garage at one end and mature trees out front. Closer to the Mill Pond and along Catherine Street the houses are older. On the newer streets at the edges of the village there are more two-storeys.",
+          "A long, low house suits track lighting. The eave gives one clean line across the whole front, and the downlight washes the brick between the windows. On a deep lot seen from the road, that line of light is what shows where the house is. Warm white on a schedule is the everyday setting, and colour is there for holidays."
+        ]
+      },
+      {
+        "heading": "What goes on a Dorchester bungalow",
+        "body": [
+          "A usual plan is the full front eave, the garage and any gable or peak over the entry. Warm white along the eave with the peaks in colour is a look that works well on this kind of house, and it is one tap to change. For reference, 100 ft of lit length typically costs $2,129 to $2,555 installed and 150 ft costs $2,841 to $3,409, tax extra.",
+          "Low eaves also mean the LED points are close to where you stand, so even spacing matters. The Forever Lights installation standard sets the spacing and feeds power at the right points, which keeps the far end of a long eave as bright as the near end."
+        ]
+      },
+      {
+        "heading": "Backyards, shops and sheds",
+        "body": [
+          "Larger lots mean more than one building. A detached garage, a workshop or a garden shed is lit the same way as the house, with track under the eave. A covered deck or a fence line along the back can be added too. Each can be its own zone in the My Home Lighting app and be grouped with the house when you want everything to match.",
+          "Each run plugs into an existing GFCI-protected outdoor receptacle, and the controller needs to be in range of your Wi-Fi. On a deep lot those are the two things that decide what is practical, so we check both during the site visit."
+        ]
+      },
+      {
+        "heading": "From London to Dorchester",
+        "body": [
+          "The drive is about 20 minutes east on Hamilton Road or the 401. A first estimate can come from satellite imagery, though mature trees sometimes hide part of a roofline from above, and in that case the on-site measure settles the number. The quote is free, there is no obligation and requests get a reply within one business day.",
+          "Most homes are installed in one day. The crew walks you through the app before leaving, and the system is covered for 5 years on parts and 1 year on workmanship, with phone and app support for as long as you own it. Financing is available at 24 months and 10% APR, on approved credit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Do you come out to Dorchester for quotes?",
+        "a": "Yes. Dorchester is about 20 minutes east of London and is one of the communities we serve. The on-site measure and written quote are free and carry no obligation, and you can ask for a satellite estimate first if you only want a price range."
+      },
+      {
+        "q": "Trees hide much of my roof from above. Can you still estimate from satellite imagery?",
+        "a": "Often only in part. Where branches cover the eaves, a satellite estimate is a rough range and we will say so. The on-site measure gives the real lengths, and it is the basis for the written quote in every case."
+      },
+      {
+        "q": "Can the house and a detached shop be done as one job in Dorchester?",
+        "a": "Yes. Both can go on one quote and be measured in the same visit. The shop needs a GFCI-protected outdoor receptacle within reach and Wi-Fi coverage for its controller. In the app, the two buildings can be grouped or run on separate schedules."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/services/deck-patio-and-pergola-lighting",
+      "/service-areas",
+      "/pricing",
+      "/contact"
+    ]
+  },
+  {
+    "path": "/services/permanent-lighting-installation/ilderton",
+    "kind": "city",
+    "hub": "/service-areas",
+    "navLabel": "Ilderton",
+    "title": "Permanent Lighting in Ilderton",
+    "metaDescription": "Permanent lighting installation in Ilderton, Ontario. New builds and older village homes lit by the Forever Lights Certified Contractor from nearby London.",
+    "eyebrow": "Middlesex Centre",
+    "h1": "Permanent lighting installation in Ilderton, Ontario",
+    "intro": "Ilderton is about 20 minutes north of London, a village with new streets going in beside the old ones. Permanent Lighting London installs Forever Lights track on both, from new builds in Timberwalk and Clear Skies to older homes near the main corner.",
+    "answer": "Permanent Lighting London installs Forever Lights permanent LED track lighting in Ilderton, Ontario, about 20 minutes north of London. It suits new builds and older village homes, plugs into an existing GFCI-protected outdoor receptacle and runs from the free My Home Lighting app. Quotes are free and measured on site.",
+    "summary": "Permanent lighting for new builds and older village homes in Ilderton, north of London.",
+    "photo": "cyan-porch-night",
+    "city": {
+      "name": "Ilderton",
+      "region": "Middlesex Centre",
+      "drive": "about 20 minutes north of London",
+      "neighbourhoods": ["Timberwalk", "Clear Skies", "Ilderton Road", "Hyde Park Road"]
+    },
+    "sections": [
+      {
+        "heading": "A village that keeps adding streets",
+        "body": [
+          "Ilderton has grown outward from the corner of Hyde Park Road and Ilderton Road. The older houses sit near that corner, and newer subdivisions such as Timberwalk and Clear Skies have added streets of two-storey homes and bungalows around them. For a new house, permanent lighting is worth deciding on early, before you buy bins of seasonal lights for a roofline you have not climbed yet. The system is the same Forever Lights track on old and new houses, colour-matched to the trim and controlled from an app."
+        ]
+      },
+      {
+        "heading": "New builds in Timberwalk and Clear Skies",
+        "body": [
+          "New homes are straightforward installs. The soffit and fascia are new aluminum, the lines are straight and the trim is one consistent colour, so matching the track is simple. The usual plan is the garage, the front eaves and the gables facing the street, with the option to carry on around the sides.",
+          "New streets also have few mature trees, which means the whole roofline is visible from the road and from above. That makes a satellite estimate accurate where the imagery is up to date. Where a street is too new to show up, we skip that step and measure on site."
+        ]
+      },
+      {
+        "heading": "Open country and real winter",
+        "body": [
+          "Ilderton is surrounded by open farmland, and winter arrives with wind and with snow squalls off Lake Huron. That is hard on seasonal lights and harder on the person hanging them. The Forever Lights system is IP67 rated and rated to work down to -40 C, and the LED points sit under the soffit, out of the weather.",
+          "Schedules mean nobody goes outside to switch anything on. Set the lights to come on at dusk and they do, in January the same as in July. Each LED point draws about 0.3 watts, so long winter evenings add little to the hydro bill."
+        ]
+      },
+      {
+        "heading": "Older homes in the village",
+        "body": [
+          "Near the main corner, the houses are older and more varied, and many have covered front porches and wood trim. The track installs on wood as well as aluminum and vinyl. On these homes it follows the gables and the porch roof, and the track colour is matched to the painted trim so it is hard to see by day. A porch run puts warm white light on the steps and the front door every evening of the year."
+        ]
+      },
+      {
+        "heading": "Quote and install from London",
+        "body": [
+          "The drive is about 20 minutes north of London up Hyde Park Road. Send your address and we reply within one business day, with a satellite estimate where the imagery allows. The written quote follows an on-site measure and is free with no obligation. For reference, 100 ft of lit length typically costs $2,129 to $2,555 installed, tax extra.",
+          "Most homes are installed in one day. Before leaving, the crew sets up the My Home Lighting app on your phone and walks you through colours, scenes and schedules. Financing is available at 24 months and 10% APR, on approved credit."
+        ]
+      }
+    ],
+    "faqs": [
+      {
+        "q": "My Ilderton house is a new build. Is there any reason to wait?",
+        "a": "Not from the lighting side. The track fixes to finished soffit or fascia and plugs into an existing GFCI-protected outdoor receptacle. If the home is still under a builder's warranty, check with your builder about attaching anything to the exterior before you book."
+      },
+      {
+        "q": "My street in Ilderton is too new for satellite imagery. Can I still get a quote?",
+        "a": "Yes. The satellite step only gives a first estimate. When a street does not show up yet, we go straight to the on-site measure, which is what the written quote is based on anyway. It is free and there is no obligation."
+      },
+      {
+        "q": "Do you come to Ilderton for a short run, such as only the garage and front porch?",
+        "a": "Yes. The price guide starts at 50 ft of lit length, which typically costs $1,665 to $1,998 installed, tax extra. Ilderton is about 20 minutes north of London, and the quote is free for a short run the same as for a full roofline."
+      }
+    ],
+    "related": [
+      "/services/permanent-lighting-installation",
+      "/services/security-and-accent-lighting",
+      "/service-areas",
+      "/pricing",
+      "/contact"
+    ]
+  }
+]
