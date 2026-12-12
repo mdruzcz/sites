@@ -103,7 +103,7 @@ export function ProductPurchase({ productName, variants, optionLabel = "Choose o
               );
             })}
           </div>
-          <p className="mt-2 text-xs text-[var(--color-muted)]">Match the track to your soffit or fascia. It is the only part you see in daylight.</p>
+          <p className="mt-2 text-xs text-[var(--color-muted)]">Match the track to the soffit. It is the only part anyone sees in daylight.</p>
           {needColour && (
             <p role="alert" className="note mt-2 font-semibold">Choose a track colour first.</p>
           )}

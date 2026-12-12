@@ -11,22 +11,22 @@ import { BRAND, SITE_URL, formatCad } from "@/lib/utils";
 export const revalidate = 3600;
 
 const URL = `${SITE_URL}/diy-kits`;
-const DESCRIPTION = `Six complete 12V track lighting kits for 50 to 250 ft of roofline, from ${formatCad(kitFromPrice(staticKits), 0)}. Track, lights, controller and power included. Free shipping in Canada.`;
+const DESCRIPTION = `Permanent LED track lighting kits by run length, 50 to 250 ft, for contractors: part-by-part bill of materials, power injection from 100 ft. Retail list from ${formatCad(kitFromPrice(staticKits), 0)}; trade pricing by account.`;
 
 export const metadata: Metadata = {
-  title: "Track Lighting Kits, 50 to 250 ft",
+  title: "Track Lighting Kits by Run Length, 50 to 250 ft",
   description: DESCRIPTION,
   alternates: { canonical: URL },
-  openGraph: { title: "Track Lighting Kits, 50 to 250 ft | Illumi Track Lights", description: DESCRIPTION, url: URL, images: ["/images/photos/home-blue-night.webp"] },
-  twitter: { card: "summary_large_image", title: "Track Lighting Kits, 50 to 250 ft", description: DESCRIPTION }
+  openGraph: { title: "Track Lighting Kits by Run Length | Illumi Track Lights", description: DESCRIPTION, url: URL, images: ["/images/photos/home-blue-night.webp"] },
+  twitter: { card: "summary_large_image", title: "Track Lighting Kits by Run Length, 50 to 250 ft", description: DESCRIPTION }
 };
 
 const FAQ: { q: string; a: string }[] = [
-  { q: "How do I know which size to buy?", a: "Measure every edge you want lit, add them up and round up to the next kit. If you land between two sizes, take the larger one. Spare track and lights are useful; coming up six feet short is not." },
-  { q: "What if my house needs more than 250 feet?", a: "Buy the largest kit and add track, lights and a power supply from the parts shelf, or send us your measurements and we will put the list together for you." },
-  { q: "Is anything else needed to finish the job?", a: "A drill, a ladder and an outdoor GFCI outlet. The kit has the track, lights, controller, power supplies, connectors and screws. If your outlet is a long way from where the lights start, add a longer extension connector." },
-  { q: "Can I change the colour of the track later?", a: "The colour is the finish on the aluminum, so choose it when you order. Black, white, wicker and brown are all the same price." },
-  { q: "Does the kit price include shipping?", a: "Yes. Every order ships free to any address in Canada, and pickup in Woodstock, Ontario is free as well." }
+  { q: "How do I size a kit for a quote?", a: "Measure every edge the customer wants lit, total it, and quote the next kit up. If the total falls between two sizes, take the larger: leftover track and pucks cover returns, while coming up a few feet short means a second trip." },
+  { q: "The house needs more than 250 ft. What then?", a: "Quote the 250 ft kit and add track, pucks and a supply from the components shelf, or send us the run lengths and we will build the parts list, injection points included." },
+  { q: "What does the crew bring that is not in the box?", a: "Ladders or staging, a drill, and an outdoor GFCI receptacle within reach of where the run starts. If the receptacle is far from the run, add a longer jumper. New or relocated receptacles are electrical work for a licensed electrician." },
+  { q: "Can the track colour change after ordering?", a: "The colour is the finish on the aluminum, so confirm it with the customer before ordering. Black, white, wicker and brown are all the same price." },
+  { q: "Are these the trade prices?", a: "No. The prices on this page are retail list, with shipping in Canada included. Trade accounts get the contractor price list for every kit and component." }
 ];
 
 export default async function KitsPage() {
@@ -61,17 +61,17 @@ export default async function KitsPage() {
       <PageHero
         compact
         photo="home-blue-night"
-        eyebrow="Track lighting kits"
-        title="Six kits. Pick the one that fits your roofline."
-        intro="Each kit is the full parts list for one length: track, lights, controller, power, connectors and screws. The price includes shipping."
-        crumbs={[{ label: "Track lighting kits" }]}
+        eyebrow="Kits by run length"
+        title="One SKU per job, counted to the last screw."
+        intro="Six run lengths from 50 to 250 ft. Each kit carries the track, pucks, controller, power, jumpers, tees and screws for that run."
+        crumbs={[{ label: "Kits by run length" }]}
       />
 
       <section>
         <div className="shell section">
-          <h2 className="font-display h2-fluid track-title">Choose your kit</h2>
+          <h2 className="font-display h2-fluid track-title">Pick the run length</h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-text-soft)]">
-            Add up every edge you want lit and round up. Not sure? <Link href="/contact-us" className="text-link">Send us your measurements or a photo</Link> and we will size it for you.
+            Total the lit edges and round up. Unusual roofline? <Link href="/contact-us" className="text-link">Send the run lengths or photos</Link> and we will size it, or <Link href="/trade-account" className="text-link">apply for trade pricing</Link> first.
           </p>
           <PermanentLightsConfigurator options={options} />
         </div>
@@ -79,9 +79,9 @@ export default async function KitsPage() {
 
       <section className="border-t border-[var(--color-border)]">
         <div className="shell section">
-          <h2 className="font-display h2-fluid track-title">Every kit, part by part</h2>
+          <h2 className="font-display h2-fluid track-title">Bill of materials, every kit</h2>
           <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-text-soft)]">
-            The same hardware in different quantities. From 100 ft up, kits add a second or third power supply, a power injection T-connector and a data amplifier to keep a long run evenly bright.
+            One system in six quantities. From 100 ft up, kits step to two or three supplies and add injection tees, injection cable and data amplifiers, so brightness and timing hold to the end of the run.
           </p>
           <div className="mt-8 overflow-x-auto border border-[var(--color-border)]">
             <table className="table-clean min-w-[52rem]">
@@ -98,15 +98,15 @@ export default async function KitsPage() {
               </thead>
               <tbody>
                 <tr>
-                  <th scope="row" className="font-semibold">Price, shipping included</th>
+                  <th scope="row" className="font-semibold">Retail list, shipping included</th>
                   {kits.map((k) => <td key={k.slug} className="price text-center">{formatCad(k.price, 2)}</td>)}
                 </tr>
                 <tr>
-                  <th scope="row" className="font-normal">Works out to, per foot</th>
+                  <th scope="row" className="font-normal">Retail per foot</th>
                   {kits.map((k) => <td key={k.slug} className="text-center">{formatCad(kitPerFoot(k), 2)}</td>)}
                 </tr>
                 <tr>
-                  <th scope="row" className="font-normal">Lights</th>
+                  <th scope="row" className="font-normal">Pucks</th>
                   {kits.map((k) => <td key={k.slug} className="text-center">{kitLightCount(k)}</td>)}
                 </tr>
                 <tr>
@@ -123,7 +123,7 @@ export default async function KitsPage() {
             </table>
           </div>
           <p className="mt-2 text-sm text-[var(--color-muted)]">
-            Prices in Canadian dollars, before tax. Track comes in 42-inch pieces, so each kit supplies a little more than its nominal length.
+            Retail list prices in Canadian dollars, before tax; trade pricing by account. Track is cut in 42-inch pieces, so each kit supplies a little more than its nominal run.
             <span className="md:hidden"> Slide the table sideways to see every kit.</span>
           </p>
         </div>
@@ -131,7 +131,7 @@ export default async function KitsPage() {
 
       <section id="whats-included" className="scroll-mt-28 border-t border-[var(--color-border)] bg-[var(--color-bg-warm)]">
         <div className="shell section">
-          <h2 className="font-display h2-fluid track-title">What each part does</h2>
+          <h2 className="font-display h2-fluid track-title">What each component does on the job</h2>
           <ul className="mt-9 grid gap-x-8 gap-y-6 sm:grid-cols-2 lg:grid-cols-3">
             {kitComponents.map((c) => (
               <li key={c.key}>
@@ -155,10 +155,10 @@ export default async function KitsPage() {
           <Photo name="home-blue-app-control" ratio="aspect-[4/3]" sizes="(max-width: 768px) 100vw, 560px" />
           <div>
             <p className="eyebrow text-[var(--color-gold-text)]">The controller</p>
-            <h2 className="font-display h2-fluid mt-2">Set it from your phone. It keeps going without you.</h2>
+            <h2 className="font-display h2-fluid mt-2">Program it on install day. Hand it over at the door.</h2>
             <div className="mt-4 space-y-4 text-[var(--color-text-soft)]">
-              <p>The WiFi controller in every kit runs WLED, open lighting software with a free app for Android and iPhone. You pick colours, save scenes, set schedules and sunset timers, and split the house into zones.</p>
-              <p>Scenes are stored on the controller, not in the cloud. If your internet drops, the dusk-to-midnight routine you set still runs. There is no account to create and no subscription.</p>
+              <p>Every kit&rsquo;s controller runs WLED, open-source lighting firmware with a free Android and iPhone app. Set the zones, a few scenes and a sunset schedule before you pack up, then show the homeowner the app.</p>
+              <p>Scenes live on the controller, not in a cloud account, so nothing is tied to your phone or to ours, and the schedule keeps running if the internet drops. No subscription for you or the customer.</p>
             </div>
             <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-1.5 text-[0.95rem] text-[var(--color-text-soft)]">
               {["16 million colours and a warm white", "Saved scenes for each holiday", "Sunset and timer schedules", "Zones for each side of the house", "Works with Alexa and Google Home", "Runs offline once it is set"].map((t) => (
@@ -173,8 +173,8 @@ export default async function KitsPage() {
         <div className="shell section grid gap-10 md:grid-cols-2 md:items-center">
           <div>
             <p className="eyebrow text-[var(--color-gold-text)]">Track colours</p>
-            <h2 className="font-display h2-fluid mt-2">Match the soffit and it disappears by day.</h2>
-            <p className="mt-4 text-[var(--color-text-soft)]">The track sits on the underside of the eave, so it is the soffit colour it needs to match. Black, white, wicker and brown cover the common ones, and the screws come in the same colour as the track.</p>
+            <h2 className="font-display h2-fluid mt-2">Four finishes, matched to the soffit.</h2>
+            <p className="mt-4 text-[var(--color-text-soft)]">Confirm the soffit colour with the customer before ordering: the track mounts on the underside of the eave, so that is the surface it has to blend into. Black, white, wicker and brown cover most installed soffit, and screws ship in the matching colour.</p>
             <ul className="mt-5 flex flex-wrap gap-2">
               {kitColours.map((c) => (
                 <li key={c.key} className="inline-flex min-h-[40px] items-center gap-2 border border-[var(--color-border-strong)] px-3 text-sm">
@@ -191,7 +191,7 @@ export default async function KitsPage() {
       <section className="border-t border-[var(--color-border)] bg-[var(--color-bg-warm)]">
         <div className="shell section">
           <div className="mx-auto max-w-3xl">
-            <h2 className="font-display h2-fluid">Before you order</h2>
+            <h2 className="font-display h2-fluid">Before you quote</h2>
             <div className="mt-5 border-t border-[var(--color-border-strong)]">
               {FAQ.map((f) => (
                 <details key={f.q} className="group border-b border-[var(--color-border-strong)]">
@@ -205,9 +205,9 @@ export default async function KitsPage() {
             </div>
             <div className="mt-8 grid gap-6 sm:grid-cols-3">
               {[
-                ["Free shipping, or pickup", `Free to any address in Canada, or collect it at ${BRAND.street}, ${BRAND.city}.`, "/shipping-returns", "Shipping and pickup"],
-                ["Five years on parts", "If a part fails from a defect inside five years, we replace it.", "/warranty", "Read the warranty"],
-                ["Prefer it installed?", "Our crew installs across Southwestern Ontario.", "/installation", "Installation"]
+                ["Ship to the site, or pick up", `Free to any address in Canada, job site included, or collect from the counter at ${BRAND.street}, ${BRAND.city}.`, "/shipping-returns", "Shipping and pickup"],
+                ["Five years on parts", "A puck, controller or supply that fails from a defect inside five years is replaced.", "/warranty", "Read the warranty"],
+                ["Trade account", "Contractor price list for every kit and component, one business day.", "/trade-account", "Get trade pricing"]
               ].map(([t, b, h, l]) => (
                 <div key={t}>
                   <h3 className="font-display text-[1.1rem]">{t}</h3>

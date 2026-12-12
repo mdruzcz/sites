@@ -5,6 +5,7 @@ import { PageHero } from "@/components/page-hero";
 import { ProductCard } from "@/components/product-card";
 import { getCategories, listProducts } from "@/lib/catalog";
 import type { PhotoKey } from "@/lib/photos";
+import { SHELF_SPECS } from "@/lib/shelf-specs";
 import { SITE_URL } from "@/lib/utils";
 
 export const revalidate = 3600;
@@ -19,112 +20,126 @@ interface CategoryCopy {
   metaTitle: string;
   description: string;
   intro: string;
-  /** "More to know" block under the grid. */
+  /** Two-column spec sheet shown above the grid. */
+  specs: [string, string][];
+  /** "Field notes" block under the grid. */
   moreTitle: string;
   more: string[];
   qa: { q: string; a: string }[];
   guide?: { label: string; href: string };
 }
 
+/*
+ * Trade-desk copy for each shelf. Written for the installer choosing parts for
+ * a job, not the homeowner browsing. Every figure here is from the product
+ * data in this app (kits.json, the catalogue) or the supplier specs already
+ * published on this site.
+ */
 const CATEGORY_COPY: Record<string, CategoryCopy> = {
   "diy-kits": {
     photo: "home-blue-night",
-    title: "Track Lighting Kits",
-    metaTitle: "Track Lighting Kits, 50 to 250 ft",
-    description: "Complete 12V track lighting kits for 50 to 250 ft of roofline: track, lights, WiFi controller, power and connectors in one order. Free shipping in Canada.",
-    intro: "Six sizes. Each one has everything for that length of roofline.",
-    moreTitle: "More to know about kits",
-    more: ["A kit is the parts list for one length of roofline, counted out so you do not have to. The bigger kits add track and lights, then a second or third power supply and the parts that keep a long run evenly bright."],
+    title: "Kits by Run Length",
+    metaTitle: "Track Lighting Kits by Run Length, 50 to 250 ft (Trade)",
+    description: "Permanent LED track lighting kits counted out by run length, 50 to 250 ft: track, RGBW pucks, WLED controller, power and injection parts. Trade pricing for contractors.",
+    intro: "Six run lengths, each counted out to the last jumper and screw. Order one per job.",
+    specs: SHELF_SPECS["diy-kits"],
+    moreTitle: "Field notes on kits",
+    more: ["A kit removes the counting from a quote: one SKU per job, and nothing missing on the truck. Longer kits add supplies, injection tees and amplifiers in proportion, so a 250 ft run is wired the way a 100 ft run is, twice over."],
     qa: [],
-    guide: { label: "Compare all six kits part by part", href: "/diy-kits" }
+    guide: { label: "Kit contents side by side", href: "/diy-kits" }
   },
   lights: {
     photo: "detail-pucks-closeup",
-    title: "12V Lights",
-    metaTitle: "12V RGBW Puck Lights & Soffit Lights",
-    description: "12V RGBW puck lights for aluminum track, sold in strands of five, plus soffit downlights and outdoor string lights. Free shipping on every order in Canada.",
-    intro: "Puck lights for the track, plus downlights and string lights that run from the same controller.",
-    moreTitle: "More to know about the lights",
+    title: "RGBW Pucks & Lights",
+    metaTitle: "12V RGBW Puck Lights for Soffit Track (Contractor Supply)",
+    description: "12V RGBW puck lights in strands of five for aluminum soffit track, IP68 and tested to −40 °C, plus soffit downlights. Stocked for contractors; trade pricing by account.",
+    intro: "Five pucks to a strand, one strand to each 42-inch piece of track. Sold in 10-packs (two strands) for repairs and custom runs.",
+    specs: SHELF_SPECS["lights"],
+    moreTitle: "Field notes on pucks",
     more: [
-      "The puck light is the heart of the system. Each one has red, green, blue and warm white diodes, so the same light can run a saturated holiday colour or a plain warm white. They come in strands of five on a sealed lead, the strands join end to end with twist connectors, and each light presses into a hole in the aluminum track.",
-      "Every light is individually addressable, which means the controller can set each one to its own colour. That is what makes chasing patterns and split-colour scenes possible.",
-      "The soffit downlight is a different tool: a recessed fixture that puts a pool of light on the ground at an entry, a garage or a porch. It runs from the same controller as the track lights, so both change colour together."
+      "Each puck carries red, green and blue diodes plus a separate warm white, so the same install runs holiday colours in December and a clean architectural white the rest of the year. That second use is what most homeowners end up paying for.",
+      "Pucks are addressed one by one from the controller. That is what makes chases, split colours and per-zone scenes possible, and it is also why the data line needs an amplifier on long runs.",
+      "Soffit downlights run from the same controller and suit entries, garage aprons and porches where the customer wants light on the ground rather than on the wall."
     ],
     qa: [
-      { q: "How many lights do I need?", a: "Five for every 42-inch piece of track, which works out to roughly one and a half lights per foot of roofline. A 10 pack covers two pieces of track." },
-      { q: "Is the track included?", a: "No. Lights and track are sold separately so you can buy exactly what a repair or an extension needs. A kit includes both." }
-    ],
-    guide: { label: "How track lighting goes together", href: "/how-it-works" }
-  },
-  controllers: {
-    photo: "home-blue-app-control",
-    title: "WiFi Controllers & Amplifiers",
-    metaTitle: "12V WiFi LED Controllers (WLED)",
-    description: "12V WiFi controllers with WLED pre-installed, in 2 and 4 channel versions, plus data amplifiers for long runs. Free shipping on every order in Canada.",
-    intro: "The box that joins your WiFi and tells every light what colour to be.",
-    moreTitle: "More to know about controllers",
-    more: [
-      "The controller is the brain. It joins your 2.4 GHz WiFi, and you set colours, scenes, schedules and zones from the free WLED app on Android or iPhone. Scenes are stored on the controller itself, so a sunset-to-midnight routine keeps running if your internet goes down.",
-      "A 2-channel controller has two outputs and is the one in every kit. It suits most houses: one output runs left from the controller, the other runs right. The 4-channel version is for large homes, detached garages and commercial buildings where four separate runs meet at one point.",
-      "A data amplifier is not a controller. It sits partway along a long run and boosts the control signal so the lights at the far end stay in step with the ones at the start."
-    ],
-    qa: [
-      { q: "Do I need an account or a subscription?", a: "No. The WLED app is free and talks to the controller directly over your own WiFi." },
-      { q: "Which controller do I need?", a: "If one kit covers your house, the 2-channel controller that comes with it is enough. Ask us before buying a 4-channel unit; most homes do not need one." }
+      { q: "How many pucks per foot of roofline?", a: "Five per 42-inch piece of track, which is roughly one and a half per foot. A 10-pack fills two pieces of track." },
+      { q: "Is track included with the pucks?", a: "No. Pucks and track are separate SKUs so a service call or an extension is ordered exactly. Kits include both." }
     ],
     guide: { label: "Planning zones and segments", href: "/resources/planning-zones-and-segments-for-permanent-lighting" }
   },
-  connectors: {
-    photo: "soffit-lights-installed",
-    title: "Connectors & Cables",
-    metaTitle: "12V Extension Connectors & T-Connectors",
-    description: "Sealed 12V extension connectors in 1, 5, 10 and 20 ft, T-connectors and power injection cables for track lighting runs. Free shipping in Canada.",
-    intro: "The pieces that get a run around a corner, across a gap and back to power.",
-    moreTitle: "More to know about connectors",
+  controllers: {
+    photo: "home-blue-app-control",
+    title: "WLED Controllers & Amplifiers",
+    metaTitle: "12V WLED WiFi Controllers, 2 & 4 Channel (Trade Supply)",
+    description: "2- and 4-channel 12V WiFi controllers running WLED, plus data amplifiers for long runs. No subscription, no store-branded app. Contractor pricing by trade account.",
+    intro: "Open-source WLED on every controller, so the customer's app is not tied to a store.",
+    specs: SHELF_SPECS["controllers"],
+    moreTitle: "Field notes on controllers",
     more: [
-      "A roofline is rarely one straight line. Extension connectors are sealed male-to-female jumpers that carry the run across a stretch you are not lighting: one foot for a corner board or a downspout, five or ten for a recessed entry or a garage door, twenty to reach a separate elevation or bring the run back to the controller.",
-      "A light T-connector splits one run in two, so a single controller output can branch left and right. A power injection T-connector does a different job: it feeds extra 12V power into the middle of a long run so the far end stays as bright as the near end.",
-      "Power injection cables carry that extra power from a supply to the T-connector, which lets the supply sit somewhere sheltered such as inside the garage."
+      "The controller joins the homeowner's 2.4 GHz WiFi and is set up from the free WLED app on Android or iPhone. Schedules and scenes live on the controller itself, so a dusk-to-midnight routine survives an internet outage and nobody needs an account.",
+      "A 2-channel unit covers most houses: one output runs each way from where the controller is mounted. Use a 4-channel unit when four separate runs meet at one point, such as a large home, a detached garage or a small commercial frontage.",
+      "An amplifier is not a controller. It sits partway along a long run and regenerates the data signal so the pucks at the far end stay in step."
     ],
     qa: [
-      { q: "Which length do I need?", a: "Measure the gap and go one size up. A little slack is easier to deal with than a cable that will not reach." },
-      { q: "When do I need power injection?", a: "On long runs. Kits of 100 ft and up already include the injection parts. If you are extending a run yourself, read the guide below first." }
+      { q: "Is there a subscription or account?", a: "No. WLED is free and talks to the controller over the local WiFi." },
+      { q: "Can I hand the setup over to the homeowner?", a: "Yes. Set the scenes and schedules on install day, then show the homeowner the app; nothing is tied to your phone or ours." }
+    ],
+    guide: { label: "Wiring layouts: single run, T-branch and multi-zone", href: "/resources/wiring-layouts-single-run-t-branch-and-multi-zone" }
+  },
+  connectors: {
+    photo: "soffit-lights-installed",
+    title: "Jumpers, Tees & Injection",
+    metaTitle: "12V Extension Jumpers, T-Connectors & Power Injection",
+    description: "Sealed 12V extension jumpers in 1, 5, 10 and 20 ft, light and power-injection T-connectors and 20 ft injection cable for soffit track runs. Trade pricing for installers.",
+    intro: "The parts that take a run around corners, over garage doors and back to power.",
+    specs: SHELF_SPECS["connectors"],
+    moreTitle: "Field notes on jumpers and tees",
+    more: [
+      "Rooflines break at corner boards, downspouts, recessed entries and garage doors. A jumper carries the run across the unlit gap: 1 ft at a corner, 5 or 10 ft over a door or entry, 20 ft to jump to another elevation or back to the controller.",
+      "A light tee branches one controller output both ways from a mid-wall mounting point. A power-injection tee is different: it brings extra 12V into a long run so brightness holds to the end.",
+      "Injection cable lets the extra supply live somewhere dry, inside a garage or utility room, with only the cable run out to the tee."
+    ],
+    qa: [
+      { q: "Which jumper length?", a: "Measure the gap and take the next size up. Slack is easy to dress in the channel; a short jumper means a second trip." },
+      { q: "When is injection needed?", a: "On long runs. Kits from 100 ft up already include it. For custom layouts, send us the run lengths and we mark the injection points." }
     ],
     guide: { label: "What is power injection?", href: "/resources/what-is-power-injection" }
   },
   "power-supplies": {
     photo: "soffit-lights-day",
     title: "12V Power Supplies",
-    metaTitle: "12V LED Power Supplies, 60 W to 300 W",
-    description: "12V constant-voltage LED power supplies in 60 W, 150 W, 200 W and 300 W for track lighting controllers and power injection. Free shipping in Canada.",
-    intro: "Household power in, safe 12V out. One for the controller, more for long runs.",
-    moreTitle: "More to know about power supplies",
+    metaTitle: "12V LED Power Supplies 60 W to 300 W (Contractor Supply)",
+    description: "12V constant-voltage LED power supplies in 60, 150, 200 and 300 W for WLED controllers and mid-run power injection on soffit track. Trade pricing by account.",
+    intro: "Mains in, 12V out. One for the controller, more for injection on long runs.",
+    specs: SHELF_SPECS["power-supplies"],
+    moreTitle: "Field notes on power",
     more: [
-      "A power supply turns household power into 12V for the lights. The 150 W unit is the one in every kit: it has a standard plug, goes into an outdoor or garage GFCI outlet, and powers the controller and up to roughly 300 lights. Larger kits include two or three so power can be fed into the run from more than one point.",
-      "The 60 W supply has a sealed connector on its output and is made for one job, injecting power partway along a long run. The 300 W is for the largest runs and 4-channel controllers. The 200 W has a bare 12V lead that is cut to length and wired inside the controller.",
-      "All of them put out 12V, so none of them can damage a light by being the wrong voltage. If you are doing anything beyond plugging a supply into an existing outlet, talk to an electrician."
+      "The 150 W supply is the workhorse in every kit: standard plug, outdoor or garage GFCI receptacle, and enough for the controller and roughly 300 pucks. Longer kits ship two or three so power can enter the run at more than one point.",
+      "The 60 W unit is purpose-built for injection with a sealed output connector. The 300 W covers the biggest runs and 4-channel controllers. The 200 W has a bare 12V lead for wiring inside the controller enclosure.",
+      "Everything is 12V, so no supply can over-volt a puck. New receptacles, relocated receptacles or hard-wired supplies are electrical work for a licensed electrician."
     ],
     qa: [
-      { q: "How do I know if I need a second supply?", a: "As a rule, add a 60 W injection supply for every 120 lights or so on a long run. Kits already include what their length needs." },
-      { q: "Can it stay outside?", a: "The 60 W, 150 W and 300 W supplies have waterproof cases. Check the listing for the one you are buying, and plug it into a GFCI outlet." }
+      { q: "How many supplies does a run need?", a: "As a working rule, add a 60 W injection supply for about every 120 pucks on a long run. Kits already include what their length needs." },
+      { q: "Can supplies live outdoors?", a: "The 60, 150 and 300 W units have waterproof cases. Check the listing for the unit you order, and always feed from a GFCI receptacle." }
     ],
     guide: { label: "Choosing a power supply: 60 W, 150 W or 300 W", href: "/resources/choosing-led-power-supply-60w-150w-300w" }
   },
   hardware: {
     photo: "detail-tracks",
-    title: "Aluminum Track & Screws",
-    metaTitle: "Aluminum Lighting Track & Soffit Screws",
-    description: "42-inch aluminum lighting track pre-drilled for five lights, in black, white, wicker and brown, plus colour-matched soffit screws. Free shipping in Canada.",
-    intro: "The channel that holds the lights, and the screws that hold the channel.",
-    moreTitle: "More to know about track",
+    title: "Track & Fasteners",
+    metaTitle: "Aluminum Soffit Lighting Track & Colour-Matched Screws (Trade)",
+    description: "42-inch aluminum soffit track pre-drilled for five pucks, in black, white, wicker and brown, in 2-packs and white 40-packs, plus colour-matched screws. Trade pricing.",
+    intro: "Extruded aluminum channel and the screws that hold it. Sold in pairs or 40-packs.",
+    specs: SHELF_SPECS["hardware"],
+    moreTitle: "Field notes on track",
     more: [
-      "The track is what makes this a permanent install and not a string of lights. Each piece is a 42-inch aluminum channel, 1.5 inches wide and three quarters of an inch tall, with five holes already drilled for the lights. It screws up flat under the soffit, the cable sits inside it, and the aluminum carries heat away from the diodes.",
-      "It comes in black, white, wicker and brown, which covers the common soffit colours. Screws are sold in boxes of 100 in matching colours so the heads disappear against the track.",
-      "Track is sold in pairs for repairs and extensions, and white is also available as a 40 pack for bigger jobs, about 140 feet of channel."
+      "The track is what separates a permanent install from a string. It screws flat to the underside of the soffit, the cable lies inside the channel, and the aluminum draws heat off the diodes.",
+      "Match the track to the soffit, not the fascia: it sits on the underside, so the soffit is what it has to disappear into. Screws come in the same four colours so heads vanish against the channel.",
+      "For crews running several houses a season, the white 40-pack is about 140 feet of channel in one box."
     ],
     qa: [
-      { q: "Which colour should I pick?", a: "Match the soffit, not the fascia. The track sits on the underside, so it is the soffit colour it has to blend into." },
-      { q: "Are lights included with the track?", a: "No. Track is the channel only. Lights, connectors and screws are sold separately, or all together in a kit." }
+      { q: "Which colour should I order?", a: "The soffit colour. Track sits on the underside of the eave, so it blends with the soffit, not the fascia or gutter." },
+      { q: "Are pucks included?", a: "No. Track is the channel only. Pucks, jumpers and screws are separate, or all together in a kit." }
     ],
     guide: { label: "Mounting track on vinyl, aluminum and wood soffits", href: "/resources/mounting-track-on-vinyl-aluminum-and-wood-soffits" }
   }
@@ -172,7 +187,7 @@ export default async function CategoryPage({ params }: PageProps) {
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <PageHero compact photo={copy?.photo ?? "home-blue-night"} title={title} intro={copy?.intro ?? cat.description ?? undefined} crumbs={[{ label: "All parts", href: "/shop" }, { label: title }]} />
+      <PageHero compact photo={copy?.photo ?? "home-blue-night"} eyebrow="Contractor supply" title={title} intro={copy?.intro ?? cat.description ?? undefined} crumbs={[{ label: "Components", href: "/shop" }, { label: title }]} />
       <div className="shell section">
         <nav aria-label="Other shelves" className="border-b border-[var(--color-border)] pb-4">
           <ul className="flex flex-wrap items-center gap-y-1 text-[0.95rem]">
@@ -187,13 +202,33 @@ export default async function CategoryPage({ params }: PageProps) {
             ))}
           </ul>
         </nav>
-        <p className="mt-4 text-sm text-[var(--color-muted)]">{products.length} {products.length === 1 ? "product" : "products"}</p>
+        {copy && copy.specs.length > 0 && (
+          <div className="mt-6 grid gap-6 lg:grid-cols-[1.3fr_1fr] lg:items-start">
+            <table className="spec-table">
+              <caption className="eyebrow pb-2 text-left text-[var(--color-gold-text)]">Spec sheet: {title}</caption>
+              <tbody>
+                {copy.specs.map(([k, v]) => (
+                  <tr key={k}>
+                    <th scope="row">{k}</th>
+                    <td>{v}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+            <div className="border-l-4 border-[var(--color-gold)] bg-[var(--color-bg-warm)] p-5">
+              <p className="font-display text-[1.3rem]">Buying for jobs?</p>
+              <p className="mt-1 text-[0.95rem] text-[var(--color-text-soft)]">Prices below are retail list. Trade accounts get the contractor price list for this shelf and every other.</p>
+              <Link href="/trade-account" className="btn-primary btn-sm mt-3">Get trade pricing</Link>
+            </div>
+          </div>
+        )}
+        <p className="mt-6 text-sm text-[var(--color-muted)]">{products.length} {products.length === 1 ? "product" : "products"}</p>
         <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-9 md:grid-cols-3 lg:grid-cols-4">
           {products.map((p, i) => (
             <ProductCard key={p.id} product={p} priority={i < 4} />
           ))}
         </div>
-        {products.length === 0 && <p className="mt-8 text-[var(--color-muted)]">Nothing on this shelf yet. <Link href="/shop" className="text-link">See every part</Link>.</p>}
+        {products.length === 0 && <p className="mt-8 text-[var(--color-muted)]">Nothing on this shelf yet. <Link href="/shop" className="text-link">See every component</Link>.</p>}
 
         {copy && (
           <section className="mx-auto mt-16 max-w-[70ch] border-t border-[var(--color-border-strong)] pt-9">

@@ -8,7 +8,8 @@ import { ProductGallery } from "@/components/product-gallery";
 import { ProductCard } from "@/components/product-card";
 import { KitCoverage } from "@/components/kit-coverage";
 import { relatedProducts } from "@/lib/related";
-import { getKit, kitBom, kitLightCount, kitTrackFeet } from "@/lib/kits";
+import { getKit, kitBom, kitLightCount, kitTrackFeet, kitTradeDescription, kitTradeSummary } from "@/lib/kits";
+import { SHELF_META_LINE, SHELF_SPECS } from "@/lib/shelf-specs";
 import { getArticle } from "@/lib/resources";
 import { BRAND, SITE_URL, formatCad } from "@/lib/utils";
 
@@ -20,14 +21,31 @@ interface PageProps {
 
 const clean = (s: string) => s.replace(/\s*\|\s*Illumi Track Lights\s*$/i, "");
 
+/** Shelf (category slug) a product sits on, ignoring the kits shelf. */
+async function shelfOf(product: { ecom_product_categories?: { category_id: string }[] }) {
+  const categories = await getCategories();
+  const ids = new Set((product.ecom_product_categories ?? []).map((j) => j.category_id));
+  return categories.find((c) => ids.has(c.id) && c.slug !== "diy-kits") ?? null;
+}
+
+/**
+ * Titles and descriptions are written here, in the trade voice, rather than
+ * taken from the catalogue's meta fields (which are shared copy). Kits are
+ * described from kits.json; parts from their shelf's spec line.
+ */
 export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
   const { slug } = await params;
   const product = await getProduct(slug);
   if (!product) return { title: "Product not found" };
   const img = primaryImage(product)?.public_url;
   const url = `${SITE_URL}/product/${product.slug}`;
-  const title = clean(product.meta_title ?? product.name);
-  const description = product.meta_description ?? product.short_description ?? undefined;
+  const kit = getKit(product.slug);
+  const shelf = kit ? null : await shelfOf(product);
+  const name = clean(product.name);
+  const title = kit ? `${kit.feet} ft Track Lighting Kit for Contractors` : `${name} | Contractor Supply`;
+  const description = kit
+    ? `${kit.feet} ft permanent LED track lighting kit for installers: ${kitLightCount(kit)} RGBW pucks, ${kitTrackFeet(kit)} ft of soffit track, WLED controller and power. Trade pricing by account.`
+    : `${name}: ${shelf ? SHELF_META_LINE[shelf.slug] ?? "12V permanent track lighting part" : "12V permanent track lighting part"}. Stocked in Woodstock, ON for roofing, soffit and lighting crews. Trade pricing by account.`;
   return {
     title,
     description,
@@ -78,7 +96,7 @@ function perUnitFor(slug: string, kitFeet: number | null, kitLights: number): { 
 }
 
 const GUIDES_BY_SHELF: Record<string, string[]> = {
-  kit: ["how-to-install-permanent-soffit-lights", "mounting-track-on-vinyl-aluminum-and-wood-soffits", "gemstone-lights-vs-diy-track-lighting-kits"],
+  kit: ["mounting-track-on-vinyl-aluminum-and-wood-soffits", "what-is-power-injection", "wiring-layouts-single-run-t-branch-and-multi-zone"],
   lights: ["planning-zones-and-segments-for-permanent-lighting", "track-lights-vs-string-lights-permanent-outdoor-lighting", "permanent-lights-canadian-winter"],
   controllers: ["planning-zones-and-segments-for-permanent-lighting", "wiring-layouts-single-run-t-branch-and-multi-zone"],
   connectors: ["what-is-power-injection", "wiring-layouts-single-run-t-branch-and-multi-zone"],
@@ -97,9 +115,23 @@ export default async function ProductPage({ params }: PageProps) {
   const min = prices.length ? Math.min(...prices) : 0;
   const max = prices.length ? Math.max(...prices) : 0;
   const kit = getKit(product.slug);
-  const [related, categories] = await Promise.all([relatedProducts(product, 7), getCategories()]);
-  const catIds = new Set((product.ecom_product_categories ?? []).map((j) => j.category_id));
-  const category = categories.find((c) => catIds.has(c.id) && c.slug !== "diy-kits") ?? null;
+  const [related, category] = await Promise.all([relatedProducts(product, 7), shelfOf(product)]);
+  const specRows = kit
+    ? ([
+        ["Run length", `${kit.feet} ft`],
+        ["Pucks", `${kitLightCount(kit)} × 12V RGBW (${kit.bom.strand ?? 0} strands of 5)`],
+        ["Track supplied", `${kitTrackFeet(kit)} ft (${kit.bom.track ?? 0} × 42 in)`],
+        ["Controller", "1 × 2-channel WLED, 2.4 GHz WiFi"],
+        ["Power", `${kit.bom.powerSupply ?? 1} × 12V 150 W, plug-in`],
+        ["Power injection", (kit.bom.powerT ?? 0) > 0 ? `${kit.bom.powerT} tee(s), ${kit.bom.amplifier ?? 0} amplifier(s)` : "Not needed at this length"],
+        ["Sealing", "IP68; tested to −40 °C"],
+        ["Track colours", "Black, white, wicker, brown"]
+      ] as [string, string][])
+    : category
+      ? SHELF_SPECS[category.slug] ?? []
+      : [];
+  const leadText = kit ? kitTradeSummary(kit) : product.short_description;
+  const longDescription = kit ? kitTradeDescription(kit) : product.long_description;
   const url = `${SITE_URL}/product/${product.slug}`;
   const inStock = variants.some((v) => {
     const inv = Array.isArray(v.ecom_inventory) ? v.ecom_inventory[0] : v.ecom_inventory;
@@ -116,7 +148,7 @@ export default async function ProductPage({ params }: PageProps) {
       "@type": "Product",
       name: product.name,
       sku: variants[0]?.sku,
-      description: product.short_description ?? undefined,
+      description: leadText ?? undefined,
       image: images.map((i) => (i.public_url!.startsWith("http") ? i.public_url : `${SITE_URL}${i.public_url}`)),
       brand: { "@type": "Brand", name: BRAND.name },
       category: kit ? "Track lighting kits" : category?.name,
@@ -181,7 +213,8 @@ export default async function ProductPage({ params }: PageProps) {
 
         <div>
           <h1 className="font-display text-[1.75rem] leading-tight md:text-[2.1rem]">{product.name}</h1>
-          {product.short_description && <p className="mt-3 leading-relaxed text-[var(--color-text-soft)]">{product.short_description}</p>}
+          {kit && <p className="eyebrow mt-1 text-[var(--color-gold-text)]">Run-length kit · contractor supply</p>}
+          {leadText && <p className="mt-3 leading-relaxed text-[var(--color-text-soft)]">{leadText}</p>}
 
           <ProductPurchase
             productName={product.name}
@@ -192,9 +225,33 @@ export default async function ProductPage({ params }: PageProps) {
             })}
           />
 
+          <div className="mt-6 flex flex-col gap-3 border-l-4 border-[var(--color-gold)] bg-[var(--color-bg-warm)] p-4 sm:flex-row sm:items-center sm:justify-between">
+            <p className="text-[0.95rem] text-[var(--color-text-soft)]">
+              <strong className="text-[var(--color-text)]">Installing for a customer?</strong> The price above is retail list. Trade accounts get the contractor price list.
+            </p>
+            <Link href="/trade-account" className="btn-primary btn-sm shrink-0">Trade pricing</Link>
+          </div>
+
+          {specRows.length > 0 && (
+            <section className="mt-8" aria-labelledby="spec-sheet-title">
+              <h2 id="spec-sheet-title" className="eyebrow text-[var(--color-ink)]">Spec sheet</h2>
+              <table className="spec-table mt-2">
+                <tbody>
+                  {specRows.map(([k, v]) => (
+                    <tr key={k}>
+                      <th scope="row">{k}</th>
+                      <td>{v}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+              {!kit && <p className="mt-2 text-xs text-[var(--color-muted)]">Shelf-level specs for this part family. The listing below has the details for this item.</p>}
+            </section>
+          )}
+
           {pairs.length > 0 && (
             <section className="mt-8">
-              <h2 className="eyebrow text-[var(--color-ink)]">{kit ? "Often added to a kit" : "Pairs well with"}</h2>
+              <h2 className="eyebrow text-[var(--color-ink)]">{kit ? "Common add-ons for this run" : "Usually ordered with"}</h2>
               <ul className="mt-2 border-t border-[var(--color-border)]">
                 {pairs.map((p) => {
                   const pi = primaryImage(p);
@@ -222,8 +279,8 @@ export default async function ProductPage({ params }: PageProps) {
             <details className="group border-b border-[var(--color-border-strong)]">
               <summary className={summary}>Shipping &amp; pickup<span aria-hidden className="text-xl leading-none text-[var(--color-muted)] transition group-open:rotate-45">+</span></summary>
               <div className="space-y-2 pb-5 text-[0.95rem] text-[var(--color-text-soft)]">
-                <p>Ships free to any address in Canada. We pack orders within one to two business days and email the tracking number.</p>
-                <p>Or choose pickup at checkout and collect it at {BRAND.address} once we email that it is ready. <Link href="/shipping-returns" className="text-link">Shipping and pickup details</Link></p>
+                <p>Ships free to any address in Canada, including the job site. Orders are packed within one to two business days and the tracking number is emailed.</p>
+                <p>Or choose pickup at checkout and collect from the counter at {BRAND.address} once we email that it is ready. <Link href="/shipping-returns" className="text-link">Shipping and pickup details</Link></p>
               </div>
             </details>
             <details className="group border-b border-[var(--color-border-strong)]">
@@ -249,13 +306,13 @@ export default async function ProductPage({ params }: PageProps) {
 
       {kit && (
         <section className="mt-14 border-t border-[var(--color-border)] pt-10">
-          <h2 className="font-display h2-fluid track-title">Everything in the {kit.feet} ft kit</h2>
+          <h2 className="font-display h2-fluid track-title is-left">Bill of materials: {kit.feet} ft kit</h2>
           <div className="mt-8 grid gap-8 lg:grid-cols-[1fr_1.05fr] lg:items-start">
             <div>
               <div className="border border-[var(--color-border)]">
                 <table className="table-clean">
                   <thead>
-                    <tr><th scope="col">Part</th><th scope="col" className="text-right">In the box</th></tr>
+                    <tr><th scope="col">Part</th><th scope="col" className="text-right">Qty</th></tr>
                   </thead>
                   <tbody>
                     {kitBom(kit).map(({ component, qty }) => (
@@ -273,7 +330,7 @@ export default async function ProductPage({ params }: PageProps) {
                 </table>
               </div>
               <p className="mt-3 text-sm text-[var(--color-muted)]">
-                {kitLightCount(kit)} lights and {kitTrackFeet(kit)} ft of track in all. Track comes in 42-inch pieces, so you get a little more than the kit&rsquo;s nominal length. Track and screws arrive in the colour you choose.
+                {kitLightCount(kit)} pucks and {kitTrackFeet(kit)} ft of track in all. Track is cut in 42-inch pieces, so the kit supplies a little more than its nominal run length. Track and screws ship in the colour ordered.
               </p>
             </div>
             <KitCoverage footage={kit.feet} />
@@ -281,18 +338,18 @@ export default async function ProductPage({ params }: PageProps) {
         </section>
       )}
 
-      {product.long_description && (
+      {longDescription && (
         <section className="mt-14 border-t border-[var(--color-border)] pt-10">
-          <div className="mx-auto max-w-[70ch]">
-            <h2 className="font-display h2-fluid">{kit ? "About this kit" : "About this part"}</h2>
-            <article className="prose-clean mt-4 text-[1rem] text-[var(--color-text-soft)]">{renderMarkdown(product.long_description)}</article>
+          <div className="max-w-[70ch]">
+            <h2 className="font-display h2-fluid track-title is-left">{kit ? "Trade notes for this kit" : "Product notes"}</h2>
+            <article className="prose-clean mt-4 text-[1rem] text-[var(--color-text-soft)]">{renderMarkdown(longDescription)}</article>
           </div>
         </section>
       )}
 
       {more.length > 0 && (
         <section className="mt-14 border-t border-[var(--color-border)] pt-10">
-          <h2 className="font-display h3-fluid track-title">More from the shelf</h2>
+          <h2 className="font-display h3-fluid track-title is-left">More components</h2>
           <div className="mt-8 grid grid-cols-2 gap-x-5 gap-y-9 md:grid-cols-4">
             {more.map((p) => (
               <ProductCard key={p.id} product={p} />

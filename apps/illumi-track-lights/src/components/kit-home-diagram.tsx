@@ -438,9 +438,9 @@ export function KitHomeDiagram({ footage, scale = "fit", labels = true, classNam
     >
       <defs>
         <linearGradient id={`${uid}-sky`} x1="0" y1="0" x2="0" y2="1">
-          <stop offset="0" stopColor="#12163a" />
-          <stop offset="0.72" stopColor="#232b63" />
-          <stop offset="1" stopColor="#4a4279" />
+          <stop offset="0" stopColor="#0f1317" />
+          <stop offset="0.72" stopColor="#1e2731" />
+          <stop offset="1" stopColor="#3a4654" />
         </linearGradient>
         <filter id={`${uid}-glow`} x="-20%" y="-60%" width="140%" height="220%">
           <feGaussianBlur stdDeviation={Math.max(3, 0.55 * S)} />

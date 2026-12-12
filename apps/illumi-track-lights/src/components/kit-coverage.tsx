@@ -25,8 +25,8 @@ export function KitCoverage({ footage, className = "" }: { footage: number; clas
           ))}
         </ul>
         <p className="mt-3 text-[0.8rem] leading-relaxed text-[var(--color-muted)]">
-          A guide to scale, not a measurement of your house. On a smaller home the same footage also runs down the sides.{" "}
-          <Link href="/contact-us" className="underline underline-offset-2 hover:text-[var(--color-accent)]">Send us your measurements</Link> and we will check the size for you.
+          A guide to scale, not a site measurement. On a smaller home the same footage also runs down the sides.{" "}
+          <Link href="/contact-us" className="underline underline-offset-2 hover:text-[var(--color-accent)]">Send us the run lengths</Link> and we will check the size for the job.
         </p>
       </figcaption>
     </figure>

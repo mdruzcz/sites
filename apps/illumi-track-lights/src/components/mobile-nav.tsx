@@ -56,7 +56,7 @@ export function MobileNav({ storeId }: { storeId: string }) {
               ))}
             </ul>
 
-            <p className="eyebrow mt-7 text-[var(--color-gold-text)]">Straight to a shelf</p>
+            <p className="eyebrow mt-7 text-[var(--color-gold-text)]">Straight to a part</p>
             <ul className="mt-2 grid grid-cols-2 gap-x-4">
               {SHELF_LINKS.map((l) => (
                 <li key={l.href}>
@@ -75,7 +75,7 @@ export function MobileNav({ storeId }: { storeId: string }) {
             </ul>
 
             <p className="note mt-7">
-              <strong>Every order ships free</strong> anywhere in Canada, or pick it up free at 631 Peel Street, Woodstock.
+              <strong>Contractor?</strong> <Link href="/trade-account" onClick={close} className="text-link">Apply for a trade account</Link> and get the price list. Orders ship free in Canada, or pick up at the Woodstock counter.
             </p>
           </nav>
         </div>,

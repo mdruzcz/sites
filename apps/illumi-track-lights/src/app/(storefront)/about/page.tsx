@@ -8,9 +8,9 @@ import { photo } from "@/lib/photos";
 import { BRAND, POSTAL_ADDRESS, SITE_URL } from "@/lib/utils";
 
 const PAGE_URL = `${SITE_URL}/about`;
-const TITLE = "About the Shop in Woodstock, Ontario";
+const TITLE = "About Illumi: Track Lighting Supply in Woodstock, Ontario";
 const DESCRIPTION =
-  "Illumi Track Lights is a permanent track lighting shop in Woodstock, Ontario. We stock 12V kits and parts, ship them free in Canada and install them nearby.";
+  "Illumi Track Lights supplies permanent 12V LED track lighting to contractors from Woodstock, Ontario: run-length kits, every component, trade accounts and layout help.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -45,11 +45,13 @@ export default function AboutPage() {
 
   const facts: [string, React.ReactNode][] = [
     ["Where", BRAND.address],
-    ["What we sell", `${kits.length} track lighting kits, ${smallest} to ${largest} ft, and every part that goes in them`],
+    ["Who we supply", "Roofers, eavestrough and soffit crews, electricians, landscape and holiday lighting companies"],
+    ["What we stock", `${kits.length} run-length kits, ${smallest} to ${largest} ft, and every component in them`],
     ["Voltage", "12V. Every light, controller, power supply and connector"],
     ["Shipping", "Free on every order, to any address in Canada"],
     ["Pickup", `Free, by appointment, at ${BRAND.street}`],
     ["Warranty", `${BRAND.warrantyYears} years on parts. Workmanship is covered on our own installs`],
+    ["Trade pricing", <><Link href="/trade-account" className="text-link">Apply for a trade account</Link></>],
     ["How to reach us", <>The <Link href="/contact-us" className="text-link">contact form</Link> or <a href={`mailto:${BRAND.email}`} className="text-link">{BRAND.email}</a></>]
   ];
 
@@ -59,9 +61,9 @@ export default function AboutPage() {
       <PageHero
         compact
         photo="home-install"
-        eyebrow="About the shop"
-        title="We sell track lighting, and we put it up."
-        intro={`A lighting shop at ${BRAND.street} in ${BRAND.city}, ${BRAND.region}. Kits and parts go out by mail. Our own crew installs close to home.`}
+        eyebrow="About Illumi"
+        title="A track lighting supplier for the trades."
+        intro={`One permanent lighting system, kept in stock at ${BRAND.street} in ${BRAND.city}, ${BRAND.region}, and shipped to contractors across Canada.`}
         crumbs={[{ label: "About" }]}
       />
 
@@ -69,16 +71,16 @@ export default function AboutPage() {
         <div className="shell section grid gap-10 lg:grid-cols-[1.25fr_1fr] lg:gap-14">
           <div className="space-y-10">
             <div>
-              <h2 className="font-display h2-fluid">Why we sell the parts</h2>
+              <h2 className="font-display h2-fluid">Why we sell to contractors</h2>
               <div className="mt-4 space-y-4 text-[var(--color-text-soft)]">
                 <p>
-                  <strong className="text-[var(--color-text)]">Short answer:</strong> so you can skip the installer if you would rather do the work.
+                  <strong className="text-[var(--color-text)]">Short answer:</strong> the people best placed to install permanent lighting are already on the roofline for another reason.
                 </p>
                 <p>
-                  <strong className="text-[var(--color-text)]">Long answer:</strong> most permanent track lighting in Canada is sold through dealers. A dealer measures the house, quotes it and sends a crew. That suits plenty of people. It does not suit someone who owns a drill and a ladder and wants to buy the hardware outright. The hardware is not exotic: an aluminum channel, sealed 12V RGBW lights, a WiFi controller and a power supply. We started Illumi to sell those parts directly to homeowners, and to install them ourselves for neighbours who ask.
+                  <strong className="text-[var(--color-text)]">Long answer:</strong> a roofer replacing shingles, a crew hanging new eavestrough and soffit, an electrician adding an outdoor receptacle, a holiday lighting company tired of hanging and removing strings every year: each one has the ladders, the access and the customer. What they usually lack is a supplier that keeps the parts in stock, publishes the specs and answers wiring questions. That is the job Illumi does.
                 </p>
                 <p>
-                  If you are weighing us against a dealer brand or a retail string, <Link href="/brands" className="text-link">the brand comparison</Link> sets them side by side from each maker&rsquo;s own pages.
+                  We do not publish trade pricing. <Link href="/trade-account" className="text-link">Apply for a trade account</Link> and the price list comes by return, within one business day.
                 </p>
               </div>
             </div>
@@ -87,15 +89,15 @@ export default function AboutPage() {
               <h2 className="font-display h2-fluid">What is on the shelf</h2>
               <div className="mt-4 space-y-4 text-[var(--color-text-soft)]">
                 <p>
-                  {kits.length} complete kits, sized from {smallest} to {largest} feet of roofline. Every part in a kit is also sold by itself, so you can extend a run later or replace one strand. Nothing in the store is anything other than 12V, which means any part works with any other.
+                  {kits.length} run-length kits, from {smallest} to {largest} feet, each counted out to the last jumper. Every component is also sold loose for custom layouts, extensions and service calls. The whole line is 12V, so a part bought this season fits a run installed last season.
                 </p>
                 <p>
-                  The controller runs WLED. That is open lighting firmware with a free app, so your lights do not depend on one company keeping its app alive.
+                  The controller runs WLED, open-source lighting firmware with a free app. Your customer&rsquo;s lights do not depend on any one company keeping an app alive, ours included, and the customer relationship stays with you.
                 </p>
                 <p>
-                  <Link href="/diy-kits" className="text-link">See the kits</Link>
+                  <Link href="/diy-kits" className="text-link">Kits by run length</Link>
                   <span className="mx-2 text-[var(--color-border-strong)]">|</span>
-                  <Link href="/shop" className="text-link">Browse the parts</Link>
+                  <Link href="/shop" className="text-link">All components</Link>
                 </p>
               </div>
             </div>
@@ -132,7 +134,7 @@ export default function AboutPage() {
             </div>
 
             <div className="border border-[var(--color-border)] p-5 md:p-6">
-              <h2 className="eyebrow text-[var(--color-gold-text)]">The shop in brief</h2>
+              <h2 className="eyebrow text-[var(--color-gold-text)]">Illumi in brief</h2>
               <dl className="mt-3 text-[0.95rem]">
                 {facts.map(([k, v]) => (
                   <div key={k} className="border-t border-[var(--color-border)] py-3 first:border-t-0 first:pt-0">
@@ -155,7 +157,7 @@ export default function AboutPage() {
               Orders are packed within one to two business days and ship free anywhere in Canada. If you are near {BRAND.city}, choose pickup at checkout and wait for the email that says your order is ready. Pickups are by appointment and cost nothing.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
-              <Link href="/diy-kits" className="btn-primary">Shop the kits</Link>
+              <Link href="/trade-account" className="btn-primary">Get trade pricing</Link>
               <Link href="/contact-us" className="btn-secondary">Ask us a question</Link>
             </div>
           </div>

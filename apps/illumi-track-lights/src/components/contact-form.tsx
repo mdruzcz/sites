@@ -6,7 +6,7 @@ import { submitContact } from "@/lib/actions/contact";
 import { BRAND } from "@/lib/utils";
 
 const PROVINCES = ["ON", "QC", "BC", "AB", "MB", "SK", "NS", "NB", "NL", "PE", "NT", "YT", "NU"];
-const TOPICS = ["Help me size a kit", "Question before ordering", "Order or shipping question", "Warranty claim", "Installer program", "Something else"];
+const TOPICS = ["Parts list for a job", "Trade account or pricing", "Technical question", "Order or shipping question", "Warranty claim", "Installer program", "Find an installer near me", "Something else"];
 
 export function ContactForm({ defaultTopic }: { defaultTopic?: string }) {
   const [pending, startTransition] = useTransition();

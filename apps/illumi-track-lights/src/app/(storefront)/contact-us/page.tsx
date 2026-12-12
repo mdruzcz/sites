@@ -6,9 +6,9 @@ import { photo } from "@/lib/photos";
 import { BRAND, POSTAL_ADDRESS, SITE_URL } from "@/lib/utils";
 
 const PAGE_URL = `${SITE_URL}/contact-us`;
-const TITLE = "Contact: Sizing, Orders & Warranty";
+const TITLE = "Contact the Trade Desk: Layouts, Orders & Warranty";
 const DESCRIPTION =
-  "Contact Illumi Track Lights in Woodstock, Ontario to size a track lighting kit, ask about an order or start a warranty claim. We reply within one business day.";
+  "Contact the Illumi trade desk in Woodstock, Ontario: send a roofline layout for a parts list, ask about an order or start a warranty claim. Reply within one business day.";
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -19,6 +19,7 @@ export const metadata: Metadata = {
 };
 
 const QUICK_LINKS: [string, string][] = [
+  ["Apply for a trade account", "/trade-account"],
   ["How to measure, step by step", "/how-it-works#step-01"],
   ["Every question we get asked", "/faq"],
   ["Track an order", "/track-order"],
@@ -52,8 +53,8 @@ export default function ContactPage() {
         compact
         photo="install-track-mounting"
         eyebrow="Contact"
-        title="Tell us about the house and we will size the kit."
-        intro="Send the lengths of the edges you want lit, or a photo, and your soffit colour. We reply within one business day."
+        title="Send the layout. We send back the parts list."
+        intro="Run lengths or photos of the job, the soffit colour and where the receptacles are. The trade desk replies within one business day."
         crumbs={[{ label: "Contact" }]}
       />
 

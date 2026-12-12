@@ -19,7 +19,7 @@ export const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? "https://illumitrack
 export const BRAND = {
   name: "Illumi Track Lights",
   shortName: "ITL",
-  tagline: "Permanent LED track lighting kits and parts. Free shipping on every order, free pickup in Woodstock, Ontario.",
+  tagline: "Permanent LED track lighting supply for contractors. Kits by run length, every component on the shelf, trade accounts on request.",
   street: "631 Peel Street",
   city: "Woodstock",
   region: "Ontario",

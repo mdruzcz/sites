@@ -8,14 +8,14 @@ import { SITE_URL } from "@/lib/utils";
 export const revalidate = 3600;
 
 const DESCRIPTION =
-  "Every 12V track lighting part on one page: puck lights, aluminum track, WiFi controllers, power supplies, connectors and screws. Free shipping in Canada.";
+  "Permanent LED track lighting components for installers: 12V RGBW pucks, aluminum soffit track, WLED controllers, power supplies, jumpers and fasteners. Trade pricing by account.";
 
 export const metadata: Metadata = {
-  title: "All 12V Track Lighting Parts & Kits",
+  title: "12V Track Lighting Components & Kits for Contractors",
   description: DESCRIPTION,
   alternates: { canonical: `${SITE_URL}/shop` },
-  openGraph: { title: "All 12V Track Lighting Parts & Kits | Illumi Track Lights", description: DESCRIPTION, url: `${SITE_URL}/shop`, images: ["/images/photos/detail-tracks.webp"] },
-  twitter: { card: "summary_large_image", title: "All 12V Track Lighting Parts & Kits", description: DESCRIPTION }
+  openGraph: { title: "12V Track Lighting Components & Kits | Illumi Track Lights", description: DESCRIPTION, url: `${SITE_URL}/shop`, images: ["/images/photos/detail-tracks.webp"] },
+  twitter: { card: "summary_large_image", title: "12V Track Lighting Components & Kits for Contractors", description: DESCRIPTION }
 };
 
 interface PageProps {
@@ -57,12 +57,12 @@ export default async function ShopPage({ searchParams }: PageProps) {
       <nav aria-label="Breadcrumb" className="py-3 text-[0.8rem] text-[var(--color-muted)]">
         <Link href="/" className="hover:text-[var(--color-accent)] hover:underline">Home</Link>
         <span className="mx-1.5" aria-hidden>›</span>
-        <span className="text-[var(--color-text-soft)]">All parts</span>
+        <span className="text-[var(--color-text-soft)]">Components</span>
       </nav>
       <div className="flex flex-wrap items-end justify-between gap-3 border-b border-[var(--color-border)] pb-4">
         <div>
-          <h1 className="font-display h1-fluid">{q ? `Results for “${q}”` : "Every kit and part, on one shelf"}</h1>
-          {!q && <p className="mt-2 max-w-2xl text-[var(--color-text-soft)]">All of it is 12V, all of it ships free, and any part works with any other.</p>}
+          <h1 className="font-display h1-fluid">{q ? `Results for “${q}”` : "Components and run-length kits"}</h1>
+          {!q && <p className="mt-2 max-w-2xl text-[var(--color-text-soft)]">One 12V system, so every part fits every other. Prices shown are retail list; <Link href="/trade-account" className="text-link">trade accounts</Link> get the contractor price list.</p>}
         </div>
         <p className="text-sm text-[var(--color-muted)]">Showing {products.length} of {allProducts.length}</p>
       </div>

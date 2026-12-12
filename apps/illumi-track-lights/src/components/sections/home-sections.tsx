@@ -1,191 +1,299 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Photo } from "@/components/photo";
-import { KitHomeDiagram, kitHomeInfo } from "@/components/kit-home-diagram";
-import { kitLightCount, kitTrackFeet, kitPerFoot, type Kit } from "@/lib/kits";
+import { TradeAccountForm } from "@/components/trade-account-form";
+import { kitLightCount, kitTrackFeet, type Kit } from "@/lib/kits";
 import { ARTICLES } from "@/lib/resources";
+import { TRADE_CONTACT, telHref } from "@/lib/trade";
 import { BRAND, formatCad } from "@/lib/utils";
 
 /* ----------------------------------------------------------------------------
-   Hero: one wide photograph, the words set bottom-left like a caption.
+   Hero: the install photo, the trade offer set over it, a spec strip under it.
 ---------------------------------------------------------------------------- */
-export function Hero({ fromPrice }: { fromPrice: number }) {
+export function Hero() {
   return (
     <section className="on-dark relative isolate bg-[var(--color-ink-deep)] text-white">
-      <Photo name="hero-home-twilight" ratio="h-[30rem] sm:h-[34rem] lg:h-[38rem]" sizes="100vw" priority scrim="hero" />
+      <Photo name="install-eder" ratio="h-[36rem] sm:h-[36rem] lg:h-[38rem]" sizes="100vw" priority scrim="strong" imgClassName="object-[50%_40%]" alt="Installer on a ladder mounting a lighting controller under a dark soffit lined with lit puck lights" />
+      <div aria-hidden className="absolute inset-0 bg-[rgba(18,21,24,0.35)] md:bg-[rgba(18,21,24,0.15)]" />
       <div className="absolute inset-0 flex items-end">
         <div className="shell pb-8 md:pb-12">
-          <p className="eyebrow text-white/85">Permanent track lighting</p>
-          <h1 className="font-display display mt-2 max-w-2xl text-white">Put the lights up once.</h1>
-          <p className="mt-3 max-w-xl text-[1.0625rem] leading-relaxed text-white/90">
-            Complete 12V track lighting kits for 50 to 250 feet of roofline, from {formatCad(fromPrice, 0)}, and every part sold on its own. Shipping is free on every order in Canada.
+          <p className="eyebrow inline-block bg-[var(--color-gold)] px-2 py-1 text-[var(--color-ink-deep)]">Trade supply · Permanent LED track lighting</p>
+          <h1 className="font-display display mt-3 max-w-3xl text-white">Add permanent lighting to the jobs you already do.</h1>
+          <p className="mt-3 max-w-2xl text-[1.0625rem] leading-relaxed text-white/90">
+            Aluminum soffit track, 12V RGBW pucks, WiFi controllers and power, sold by the run length or by the part to roofers, eavestrough crews, electricians and lighting installers. Stocked in {BRAND.city}, Ontario and shipped free anywhere in Canada.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/diy-kits" className="btn-white">Shop the kits</Link>
-            <Link href="/how-it-works" className="btn-ghost-light">How it works</Link>
+            <Link href="/trade-account" className="btn-primary">Get the trade price list</Link>
+            <Link href="#kit-specs" className="btn-ghost-light">Kit spec table</Link>
           </div>
         </div>
       </div>
-      <p className="absolute bottom-3 right-4 hidden text-xs italic text-white/75 md:block">Shown in warm white</p>
+    </section>
+  );
+}
+
+const SPEC_CHIPS = ["12V Class 2 low voltage", "IP68 pucks, tested to −40 °C", "RGBW, individually addressable", "WLED controller, no subscription", "Track in 4 colours", "Kits for 50 to 250 ft runs"];
+
+export function SpecStrip() {
+  return (
+    <section aria-label="System at a glance" className="border-b border-[var(--color-border)] bg-[var(--color-bg-warm)]">
+      <ul className="shell flex flex-wrap gap-2 py-4">
+        {SPEC_CHIPS.map((c) => (
+          <li key={c} className="spec-chip">{c}</li>
+        ))}
+      </ul>
     </section>
   );
 }
 
 /* ----------------------------------------------------------------------------
-   Kits: six tiles, one plain price each, the per-foot maths spelled out.
+   Who we supply: one line each on why it fits that trade.
 ---------------------------------------------------------------------------- */
-export function KitShelf({ kits }: { kits: Kit[] }) {
+const TRADES: { name: string; body: string }[] = [
+  { name: "Roofers", body: "Your crew is already at the eave with ladders and staging. Track goes up under the soffit on the same visit, and it is a line item the homeowner did not expect you to offer." },
+  { name: "Eavestrough, soffit & fascia", body: "New soffit is the best moment to fit track. It comes in black, white, wicker and brown, with screws to match, so it reads as trim by day." },
+  { name: "Electricians", body: "The lighting side is 12V low voltage. Plug-in supplies feed from an outdoor GFCI receptacle, so the receptacle and the run are one tidy job." },
+  { name: "Landscape lighting", body: "Same customer, same evening walk-through. The roofline runs from its own WiFi controller with schedules and sunset timers, alongside the garden lighting you already sell." },
+  { name: "Holiday lighting companies", body: "Turn a yearly hang-and-take-down into an install that stays up. The customer still gets holiday colours, plus warm white the rest of the year." }
+];
+
+export function WhoWeSupply() {
   return (
     <section>
       <div className="shell section">
-        <h2 className="font-display h2-fluid track-title">Track lighting kits, 50 to 250 feet</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-text-soft)]">
-          Measure the edges you want lit, pick the next size up, and you are done shopping. Each kit has the track, the lights, the controller, the power and the connectors counted out for that length. The drawings show an example home for each size.
+        <h2 className="font-display h2-fluid track-title is-left">Built for crews that are already on the roofline</h2>
+        <p className="mt-4 max-w-2xl text-[var(--color-text-soft)]">
+          We supply contractors who add permanent lighting to a service they already sell. You do the install and own the customer; we keep the parts on the shelf and help you size the job.
         </p>
-        <ul className="mt-8 grid gap-x-6 gap-y-9 sm:mt-10 sm:grid-cols-2 sm:gap-y-10 lg:grid-cols-3">
-          {kits.map((k) => (
-            <li key={k.slug}>
-              <Link href={`/product/${k.slug}`} className="group block">
-                <div className="overflow-hidden bg-[var(--color-ink-deep)]">
-                  <KitHomeDiagram footage={k.feet} scale="shared" labels={false} className="aspect-[2/1]" />
-                </div>
-                <div>
-                  <h3 className="text-[1.0625rem] leading-snug text-[var(--color-ink)] group-hover:underline mt-3">Track Lighting Kit, {k.feet} ft</h3>
-                  <p className="price mt-1 text-[1.0625rem]">{formatCad(k.price, 2)}</p>
-                  <p className="mt-1 text-sm text-[var(--color-text-soft)]">
-                    Works out to {formatCad(kitPerFoot(k), 2)} a foot. {kitLightCount(k)} lights, {kitTrackFeet(k)} ft of track.
-                  </p>
-                  <p className="mt-1 text-sm text-[var(--color-muted)]">Drawn: {kitHomeInfo(k.feet)?.title.toLowerCase() ?? "example home"}. {k.suits}</p>
-                  <p className="mt-2 border-t border-[var(--color-border)] pt-2 text-[0.8rem] font-semibold text-[var(--color-accent)]">See everything in the kit</p>
-                </div>
-              </Link>
+        <ul className="mt-9 grid gap-px border border-[var(--color-border)] bg-[var(--color-border)] sm:grid-cols-2 lg:grid-cols-3">
+          {TRADES.map((t) => (
+            <li key={t.name} className="bg-white p-5 md:p-6">
+              <h3 className="font-display text-[1.35rem]">{t.name}</h3>
+              <p className="mt-2 text-[0.975rem] leading-relaxed text-[var(--color-text-soft)]">{t.body}</p>
             </li>
           ))}
+          <li className="flex flex-col justify-between bg-[var(--color-ink)] p-5 text-white md:p-6">
+            <p className="font-display text-[1.35rem] text-white">Another trade?</p>
+            <p className="mt-2 text-[0.975rem] leading-relaxed text-white/85">Property managers, exterior renovators, sign installers: tell us what you do on the form and we will tell you whether the system suits your work.</p>
+            <Link href="/trade-account" className="text-link mt-3 inline-flex min-h-[44px] items-center !text-[var(--color-accent-bright)]">Apply for an account</Link>
+          </li>
         </ul>
-        <p className="note mx-auto mt-10 max-w-3xl">
-          <strong>The price is the whole price.</strong> No shipping charge, no controller to add, no power supply sold separately. Pick black, white, wicker or brown track at no extra cost. <Link href="/diy-kits" className="text-link">Compare all six kits part by part</Link>.
-        </p>
       </div>
     </section>
   );
 }
 
 /* ----------------------------------------------------------------------------
-   Parts by type: the shelf, eight tiles.
+   What a trade account gets you. Only things we actually do.
 ---------------------------------------------------------------------------- */
-const PART_TILES: { name: string; note: string; href: string; image: string; alt: string }[] = [
-  { name: "Puck Lights", note: "12V RGBW, strands of five", href: "/product-category/lights", image: "/images/products/puck-lights.webp", alt: "12V RGBW puck light strand for permanent track lighting" },
-  { name: "Aluminum Track", note: "42-inch pieces in four colours", href: "/product/aluminum-track-12v-led-lights-2-pack", image: "/images/products/aluminum-track.webp", alt: "Aluminum soffit track pre-drilled for five puck lights" },
-  { name: "WiFi Controllers", note: "2 and 4 channel, app controlled", href: "/product-category/controllers", image: "/images/products/controller-2ch.webp", alt: "2-channel 12V WiFi LED controller" },
-  { name: "Power Supplies", note: "60 W to 300 W, all 12V", href: "/product-category/power-supplies", image: "/images/products/power-supply-150w.webp", alt: "12V 150 watt weatherproof LED power supply" },
-  { name: "Extension Connectors", note: "1, 5, 10 and 20 ft jumpers", href: "/product-category/connectors", image: "/images/products/connector-5ft.webp", alt: "5 ft extension connector cable for 12V puck lights" },
-  { name: "T-Connectors & Injection", note: "Branch a run or feed it mid-way", href: "/product/t-power-injection-connector-for-12-24v-led", image: "/images/products/t-power-injection.webp", alt: "Power injection T-connector for 12V LED track lighting" },
-  { name: "Data Amplifier", note: "Keeps long runs in step", href: "/product/amplifier-for-12v-led-lights", image: "/images/products/amplifier.webp", alt: "Data signal amplifier for long 12V LED lighting runs" },
-  { name: "Soffit Screws", note: "Colour-matched, 100 to a box", href: "/product-category/hardware", image: "/images/products/screws-white.webp", alt: "Box of 100 white colour-matched soffit screws" }
-];
-
-export function PartsByType() {
-  return (
-    <section className="border-t border-[var(--color-border)]">
-      <div className="shell section">
-        <h2 className="font-display h2-fluid track-title">Shop parts by type</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-text-soft)]">
-          Adding a run to the garage, replacing a strand or building your own layout? Everything in a kit is also on the shelf by itself, and it is all 12V, so any part works with any other.
-        </p>
-        <ul className="mx-auto mt-10 grid max-w-5xl grid-cols-2 gap-x-5 gap-y-9 md:grid-cols-4">
-          {PART_TILES.map((t) => (
-            <li key={t.name}>
-              <Link href={t.href} className="group block text-center">
-                <span className="relative block aspect-square overflow-hidden border border-[var(--color-border)] bg-white transition group-hover:border-[var(--color-accent)]">
-                  <Image src={t.image} alt={t.alt} fill sizes="(max-width: 768px) 50vw, 240px" className="object-contain p-5" />
-                </span>
-                <span className="mt-3 block text-[1.0625rem] text-[var(--color-ink)] group-hover:underline">{t.name}</span>
-                <span className="mt-0.5 block text-sm text-[var(--color-muted)]">{t.note}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-        <p className="mt-10 text-center">
-          <Link href="/shop" className="btn-secondary">See every part</Link>
-        </p>
-      </div>
-    </section>
-  );
-}
-
-/* ----------------------------------------------------------------------------
-   The three promises, stated once and plainly.
----------------------------------------------------------------------------- */
-export function Promises() {
-  const items: { title: string; body: string; href: string; link: string; icon: React.ReactNode }[] = [
-    {
-      title: "Free shipping, every order",
-      body: "A 250 ft kit or a single connector, to any address in Canada. There is no minimum and nothing is added at checkout but tax.",
-      href: "/shipping-returns",
-      link: "Shipping details",
-      icon: <path d="M2 7h11v9H2zM13 10h4l3 3v3h-7zM6.5 19.2a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4zM16.5 19.2a1.7 1.7 0 1 0 0-3.4 1.7 1.7 0 0 0 0 3.4z" />
-    },
-    {
-      title: "Free pickup in Woodstock",
-      body: `Close to Highway 401 or 403? Choose pickup at checkout and collect your order at ${BRAND.street} once we email that it is ready.`,
-      href: "/shipping-returns#pickup",
-      link: "How pickup works",
-      icon: <path d="M12 21s7-6.1 7-11.5A7 7 0 0 0 5 9.5C5 14.9 12 21 12 21zM12 12a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5z" />
-    },
-    {
-      title: "Five-year parts warranty",
-      body: "If a light, controller or power supply fails from a defect inside five years, we replace it. Send a photo and your order number.",
-      href: "/warranty",
-      link: "Read the warranty",
-      icon: <path d="M12 3 4.5 6v5.5c0 4.6 3.2 8 7.5 9.5 4.3-1.5 7.5-4.9 7.5-9.5V6zM8.8 12l2.3 2.3 4.2-4.5" />
-    }
+export function TradeReasons() {
+  const items: [string, string][] = [
+    ["Trade pricing by account", "Apply once and we send the trade price list for kits and every component. Pricing is set per account, so it is not published here."],
+    ["Stock on the shelf", `Track, puck strands and controllers are kept in ${BRAND.city} through the season. Orders are packed within one to two business days.`],
+    ["Ship to the job", "Shipping is free to any address in Canada, the job site included. Or collect from the counter by appointment."],
+    ["Layouts and parts lists", "Send a roofline sketch, measurements or photos. We send back the parts list, with where the power injection and amplifiers go."],
+    ["Your name on the job", "Controllers run open-source WLED with a free app, not a store-branded one, so the customer relationship stays with you."],
+    ["One 12V system", "Every puck, controller, supply and jumper works with every other. Your crew learns it once and repeats it on every house."]
   ];
   return (
     <section className="border-y border-[var(--color-border)] bg-[var(--color-bg-warm)]">
-      <div className="shell grid gap-8 py-10 md:grid-cols-3 md:gap-10">
-        {items.map((it) => (
-          <div key={it.title} className="text-center">
-            <svg aria-hidden width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.4" strokeLinecap="round" strokeLinejoin="round" className="mx-auto text-[var(--color-ink)]">{it.icon}</svg>
-            <h3 className="font-display mt-3 text-[1.2rem]">{it.title}</h3>
-            <p className="mx-auto mt-2 max-w-sm text-sm leading-relaxed text-[var(--color-text-soft)]">{it.body}</p>
-            <Link href={it.href} className="text-link mt-2 inline-flex min-h-[40px] items-center text-sm">{it.link}</Link>
-          </div>
-        ))}
+      <div className="shell section">
+        <h2 className="font-display h2-fluid track-title is-left">What a trade account gets you</h2>
+        <dl className="mt-9 grid gap-x-10 gap-y-7 sm:grid-cols-2 lg:grid-cols-3">
+          {items.map(([t, b]) => (
+            <div key={t} className="border-t-2 border-[var(--color-ink)] pt-3">
+              <dt className="font-display text-[1.3rem]">{t}</dt>
+              <dd className="mt-1.5 text-[0.975rem] leading-relaxed text-[var(--color-text-soft)]">{b}</dd>
+            </div>
+          ))}
+        </dl>
+        <p className="mt-9">
+          <Link href="/trade-account" className="btn-primary">Apply for a trade account</Link>
+        </p>
       </div>
     </section>
   );
 }
 
 /* ----------------------------------------------------------------------------
-   Day and night: the reason it is a track and not a string.
+   Kit spec table: run length down the side, parts across. Retail list price
+   shown because it is the public checkout price; trade is by account.
 ---------------------------------------------------------------------------- */
-export function DayNight() {
+export function KitSpecTable({ kits }: { kits: Kit[] }) {
+  const qty = (k: Kit, key: string) => k.bom[key] ?? 0;
+  const jumpers = (k: Kit) => qty(k, "conn1") + qty(k, "conn5") + qty(k, "conn10") + qty(k, "conn20");
   return (
-    <section>
+    <section id="kit-specs" className="scroll-mt-28">
       <div className="shell section">
-        <h2 className="font-display h2-fluid track-title">Why a track, and not a string?</h2>
+        <h2 className="font-display h2-fluid track-title is-left">Kits by run length</h2>
+        <p className="mt-4 max-w-2xl text-[var(--color-text-soft)]">
+          Each kit is one run length, counted out to the part: track, pucks, a 2-channel controller, power, jumpers, tees and screws. From 100 ft up the kit includes power injection and data amplifiers, so the far end of the run matches the near end.
+        </p>
+        <div className="mt-8 overflow-x-auto border border-[var(--color-border)]">
+          <table className="table-clean min-w-[46rem]">
+            <caption className="sr-only">Parts in each track lighting kit, by run length</caption>
+            <thead>
+              <tr>
+                <th scope="col">Run length</th>
+                <th scope="col" className="text-right">Pucks</th>
+                <th scope="col" className="text-right">Track supplied</th>
+                <th scope="col" className="text-right">150 W supplies</th>
+                <th scope="col" className="text-right">Injection tees</th>
+                <th scope="col" className="text-right">Amplifiers</th>
+                <th scope="col" className="text-right">Jumpers</th>
+                <th scope="col" className="text-right">Retail list</th>
+              </tr>
+            </thead>
+            <tbody>
+              {kits.map((k) => (
+                <tr key={k.slug}>
+                  <th scope="row">
+                    <Link href={`/product/${k.slug}`} className="font-bold text-[var(--color-ink)] underline decoration-[var(--color-gold)] decoration-2 underline-offset-4">{k.feet} ft kit</Link>
+                  </th>
+                  <td className="text-right">{kitLightCount(k)}</td>
+                  <td className="text-right">{kitTrackFeet(k)} ft</td>
+                  <td className="text-right">{qty(k, "powerSupply")}</td>
+                  <td className="text-right">{qty(k, "powerT") || "–"}</td>
+                  <td className="text-right">{qty(k, "amplifier") || "–"}</td>
+                  <td className="text-right">{jumpers(k)}</td>
+                  <td className="price text-right">{formatCad(k.price, 0)}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+        <p className="mt-2 text-sm text-[var(--color-muted)]">
+          Retail list prices in CAD, shipping included. Trade accounts get the trade price list. Every kit has one 2-channel WLED controller and colour-matched screws.
+          <span className="md:hidden"> Slide the table sideways for every column.</span>
+        </p>
+        <p className="mt-6 flex flex-wrap gap-3">
+          <Link href="/diy-kits" className="btn-secondary">Full part-by-part breakdown</Link>
+          <Link href="/trade-account" className="btn-primary">Get trade pricing</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ----------------------------------------------------------------------------
+   Component shelf: eight tiles with the data a buyer checks first.
+---------------------------------------------------------------------------- */
+const PART_TILES: { name: string; spec: string; href: string; image: string; alt: string }[] = [
+  { name: "RGBW pucks", spec: "12V · IP68 · strands of 5", href: "/product-category/lights", image: "/images/products/puck-lights.webp", alt: "12V RGBW puck light strand for permanent track lighting" },
+  { name: "Aluminum track", spec: "42 in · 5 holes · 4 colours", href: "/product/aluminum-track-12v-led-lights-2-pack", image: "/images/products/aluminum-track.webp", alt: "Aluminum soffit track pre-drilled for five puck lights" },
+  { name: "WLED controllers", spec: "2 or 4 channel · 2.4 GHz", href: "/product-category/controllers", image: "/images/products/controller-2ch.webp", alt: "2-channel 12V WiFi LED controller" },
+  { name: "Power supplies", spec: "12V · 60 to 300 W", href: "/product-category/power-supplies", image: "/images/products/power-supply-150w.webp", alt: "12V 150 watt weatherproof LED power supply" },
+  { name: "Jumpers", spec: "1, 5, 10 and 20 ft · sealed", href: "/product-category/connectors", image: "/images/products/connector-5ft.webp", alt: "5 ft extension connector cable for 12V puck lights" },
+  { name: "Injection tees", spec: "Feed power mid-run", href: "/product/t-power-injection-connector-for-12-24v-led", image: "/images/products/t-power-injection.webp", alt: "Power injection T-connector for 12V LED track lighting" },
+  { name: "Data amplifier", spec: "Signal boost on long runs", href: "/product/amplifier-for-12v-led-lights", image: "/images/products/amplifier.webp", alt: "Data signal amplifier for long 12V LED lighting runs" },
+  { name: "Soffit screws", spec: "Colour-matched · box of 100", href: "/product-category/hardware", image: "/images/products/screws-white.webp", alt: "Box of 100 white colour-matched soffit screws" }
+];
+
+export function ComponentShelf() {
+  return (
+    <section className="border-t border-[var(--color-border)]">
+      <div className="shell section">
+        <h2 className="font-display h2-fluid track-title is-left">Every component, sold loose</h2>
+        <p className="mt-4 max-w-2xl text-[var(--color-text-soft)]">
+          For custom layouts, extensions and call-backs. Everything is 12V, so a strand from this season plugs into a controller from last season.
+        </p>
+        <ul className="mt-9 grid grid-cols-2 gap-px border border-[var(--color-border)] bg-[var(--color-border)] md:grid-cols-4">
+          {PART_TILES.map((t) => (
+            <li key={t.name} className="bg-white">
+              <Link href={t.href} className="group block p-4">
+                <span className="relative block aspect-square overflow-hidden bg-[var(--color-surface-2)]">
+                  <Image src={t.image} alt={t.alt} fill sizes="(max-width: 768px) 50vw, 260px" className="object-contain p-5" />
+                </span>
+                <span className="font-display mt-3 block text-[1.15rem] group-hover:underline">{t.name}</span>
+                <span className="mt-0.5 block text-[0.8rem] font-semibold tracking-[0.02em] text-[var(--color-muted)]">{t.spec}</span>
+              </Link>
+            </li>
+          ))}
+        </ul>
+        <p className="mt-8">
+          <Link href="/shop" className="btn-secondary">All components</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ----------------------------------------------------------------------------
+   Selling it: the before/after a contractor shows a homeowner.
+---------------------------------------------------------------------------- */
+export function SellItSection() {
+  return (
+    <section className="border-t border-[var(--color-border)]">
+      <div className="shell section">
+        <h2 className="font-display h2-fluid track-title is-left">The two photos that sell the job</h2>
         <div className="mt-9 grid gap-4 md:grid-cols-2">
           <figure>
             <Photo name="home-day-hidden" ratio="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 560px" />
-            <figcaption className="mt-2 text-sm text-[var(--color-text-soft)]"><strong className="text-[var(--color-text)]">By day.</strong> The track is painted to match the soffit, so the roofline reads as trim.</figcaption>
+            <figcaption className="mt-2 text-sm text-[var(--color-text-soft)]"><strong className="text-[var(--color-text)]">Noon.</strong> Track colour-matched to the soffit. From the street it passes for trim.</figcaption>
           </figure>
           <figure>
             <Photo name="home-night-lit" ratio="aspect-[16/10]" sizes="(max-width: 768px) 100vw, 560px" />
-            <figcaption className="mt-2 text-sm text-[var(--color-text-soft)]"><strong className="text-[var(--color-text)]">By night.</strong> The same house, every light pointed down the wall and set from your phone.</figcaption>
+            <figcaption className="mt-2 text-sm text-[var(--color-text-soft)]"><strong className="text-[var(--color-text)]">Dusk.</strong> Same house, every puck aimed down the wall, colours set from the homeowner&rsquo;s phone.</figcaption>
           </figure>
         </div>
-        <div className="mx-auto mt-8 max-w-3xl space-y-4 text-[var(--color-text-soft)]">
-          <p>
-            <strong className="text-[var(--color-text)]">Short answer:</strong> a track holds every light at the same spacing and the same angle, hides the wire, and comes apart if you ever need to swap a light.
-          </p>
-          <p>
-            <strong className="text-[var(--color-text)]">Long answer:</strong> string-style permanent lights stick or clip to the fascia one light at a time, and the wire between them is in plain view all day. A track is a rigid aluminum channel that screws up under the soffit. The lights press into pre-drilled holes, the cable sits inside the channel, and from the street you see a straight, even row at night and very little at noon. It takes a drill and more time on the ladder than a stick-on string does.
-          </p>
-          <p>
-            <Link href="/how-it-works" className="text-link">How track lighting goes together</Link>
-            <span className="mx-2 text-[var(--color-border-strong)]">|</span>
-            <Link href="/brands" className="text-link">How the big brands compare</Link>
-          </p>
+        <div className="mt-8 grid gap-6 md:grid-cols-3">
+          {[
+            ["Nothing on the fascia", "The cable sits inside the channel, so there is no exposed wire and nothing clipped to the gutter line."],
+            ["Serviceable", "Pucks press into pre-drilled holes. A failed puck or strand is swapped from a ladder, not re-run."],
+            ["One more line on the quote", "Homeowners already paying for a roof, eaves or soffit are the easiest people to show these photos to."]
+          ].map(([t, b]) => (
+            <div key={t}>
+              <h3 className="font-display text-[1.2rem]">{t}</h3>
+              <p className="mt-1 text-[0.95rem] leading-relaxed text-[var(--color-text-soft)]">{b}</p>
+            </div>
+          ))}
+        </div>
+        <p className="mt-6">
+          <Link href="/gallery" className="text-link inline-flex min-h-[44px] items-center">More job photos</Link>
+          <span className="mx-2 text-[var(--color-border-strong)]">|</span>
+          <Link href="/how-it-works" className="text-link inline-flex min-h-[44px] items-center">System overview</Link>
+        </p>
+      </div>
+    </section>
+  );
+}
+
+/* ----------------------------------------------------------------------------
+   Opening an account: three steps and the form, side by side.
+---------------------------------------------------------------------------- */
+export function OpenAccount() {
+  const tel = telHref();
+  const steps: [string, string][] = [
+    ["Send the form", "Company, a contact and an email or phone. Trade, area and volume are optional."],
+    ["Get the price list", "Within one business day a person at the trade desk replies with the trade price list and sets up your account."],
+    ["Order for the job", "Place the order, then ship it straight to the site or collect it from the counter in Woodstock."]
+  ];
+  return (
+    <section id="open-account" className="scroll-mt-28 on-dark bg-[var(--color-ink)] text-white">
+      <div className="hazard" aria-hidden />
+      <div className="shell section grid gap-10 lg:grid-cols-[1fr_1.1fr] lg:gap-14">
+        <div>
+          <p className="eyebrow text-[var(--color-accent-bright)]">Trade account</p>
+          <h2 className="font-display h2-fluid mt-2 text-white">Three fields to the trade price list.</h2>
+          <ol className="mt-7 space-y-5">
+            {steps.map(([t, b], i) => (
+              <li key={t} className="flex gap-4">
+                <span aria-hidden className="font-display grid size-10 shrink-0 place-items-center bg-[var(--color-gold)] text-[1.3rem] text-[var(--color-ink-deep)]">{i + 1}</span>
+                <span>
+                  <span className="block font-semibold text-white">{t}</span>
+                  <span className="mt-0.5 block text-[0.95rem] leading-relaxed text-white/80">{b}</span>
+                </span>
+              </li>
+            ))}
+          </ol>
+          {tel && (
+            <p className="mt-7 text-white/85">
+              Rather talk it through? <a href={tel} className="font-semibold text-[var(--color-accent-bright)] underline underline-offset-2">Call the trade desk at {TRADE_CONTACT.phone}</a>.
+            </p>
+          )}
+        </div>
+        <div className="text-[var(--color-text)]">
+          <TradeAccountForm id="trade-form-home" />
         </div>
       </div>
     </section>
@@ -193,30 +301,28 @@ export function DayNight() {
 }
 
 /* ----------------------------------------------------------------------------
-   Guides: a plain list, grouped the way people ask.
+   Technical guides: the reading a crew lead does before the first job.
 ---------------------------------------------------------------------------- */
 export function GuideList({ slugs }: { slugs: string[] }) {
   const picks = slugs.map((s) => ARTICLES.find((a) => a.slug === s)).filter((a): a is (typeof ARTICLES)[number] => !!a);
   return (
     <section className="border-t border-[var(--color-border)]">
       <div className="shell section">
-        <h2 className="font-display h2-fluid track-title">Guides &amp; how-to</h2>
-        <p className="mx-auto mt-4 max-w-2xl text-center text-[var(--color-text-soft)]">
-          We would rather you order the right thing once. These are the questions we answer most, written down.
-        </p>
-        <ul className="mx-auto mt-9 grid max-w-5xl gap-x-10 md:grid-cols-2">
+        <h2 className="font-display h2-fluid track-title is-left">Technical reading for crew leads</h2>
+        <p className="mt-4 max-w-2xl text-[var(--color-text-soft)]">Power, wiring and mounting, written down so the first install goes like the tenth.</p>
+        <ul className="mt-9 grid gap-x-10 md:grid-cols-2">
           {picks.map((a) => (
             <li key={a.slug} className="border-t border-[var(--color-border)] py-4">
               <Link href={`/resources/${a.slug}`} className="group block">
                 <span className="eyebrow text-[var(--color-gold-text)]">{a.category}</span>
-                <span className="font-display mt-1 block text-[1.15rem] leading-snug group-hover:underline">{a.title}</span>
+                <span className="mt-1 block text-[1.1rem] font-semibold leading-snug text-[var(--color-ink)] group-hover:underline">{a.title}</span>
                 <span className="mt-1 line-clamp-2 block text-sm text-[var(--color-text-soft)]">{a.excerpt}</span>
               </Link>
             </li>
           ))}
         </ul>
-        <p className="mt-8 text-center">
-          <Link href="/resources" className="btn-secondary">All guides</Link>
+        <p className="mt-8">
+          <Link href="/resources" className="btn-secondary">All install guides</Link>
         </p>
       </div>
     </section>
@@ -224,18 +330,18 @@ export function GuideList({ slugs }: { slugs: string[] }) {
 }
 
 /* ----------------------------------------------------------------------------
-   Questions: short answers.
+   Trade questions, short answers.
 ---------------------------------------------------------------------------- */
 export function homeFaq(low: number, high: number): { q: string; a: string }[] {
   return [
-    { q: "What is permanent track lighting?", a: "An aluminum channel that screws up under your soffit and holds a row of 12V colour-changing LED lights. It stays on the house all year. By day it looks like part of the trim, and at night you pick the colour from an app on your phone." },
-    { q: "How much does a kit cost?", a: `Kits run from ${formatCad(low, 0)} for 50 feet to ${formatCad(high, 0)} for 250 feet, before tax. That price includes the track, the lights, the WiFi controller, the power supplies, the connectors, the screws and the shipping.` },
-    { q: "Is shipping really free on everything?", a: "Yes. Every order ships free to any address in Canada, whether it is a full kit or one connector. There is no minimum order and no flat rate. If you are near Woodstock, Ontario you can also choose free pickup at checkout." },
-    { q: "Can I pick up my order?", a: `Yes. Choose pickup at checkout and collect it at ${BRAND.address}. Please wait for our "ready for pickup" email before you drive over; it usually comes within one to two business days.` },
-    { q: "Can I install it myself?", a: "If you are comfortable on a ladder with a drill, yes. The track screws to the soffit, the lights press in, the connectors twist together and the power supply plugs into an outdoor GFCI outlet. A bungalow front is an afternoon. Two storeys is a harder job and worth a second person or an installer." },
-    { q: "How is this different from Gemstone or Govee?", a: "Gemstone and similar dealer brands use a track like this one but are sold only through installers at a per-foot installed price. Govee and similar retail kits are low-cost light strings that stick or clip to the fascia. Our kits are track hardware sold direct for you to install. The brand comparison page lays out the differences." },
-    { q: "Are all your parts 12V?", a: "Yes. Every light, controller, power supply and connector in the store is 12V, so any part works with any other and nothing can be plugged into the wrong supply." },
-    { q: "Will it survive a Canadian winter?", a: "The lights and connectors are sealed to IP68 and the hardware is tested to −40 °C. The aluminum track sheds snow and ice. Nothing comes down in January." }
+    { q: "Who can open a trade account?", a: "Contractors who install for customers: roofers, eavestrough and soffit installers, electricians, landscape and holiday lighting companies, exterior renovators and property managers. Send the short form and a person at the trade desk replies within one business day." },
+    { q: "Why isn't trade pricing on the website?", a: "Trade pricing is set per account, so it goes out with the trade price list after you apply. The prices you see on the site are retail list prices, which any customer pays at checkout." },
+    { q: "What are the retail list prices for kits?", a: `Kits list from ${formatCad(low, 0)} for a 50 ft run to ${formatCad(high, 0)} for 250 ft, in Canadian dollars before tax, with shipping included. Each kit covers track, pucks, controller, power supplies, jumpers, tees and screws for that length.` },
+    { q: "Can you ship straight to the job site?", a: "Yes. Shipping is free to any address in Canada, so the order can go to the site instead of your shop. Orders are packed within one to two business days. You can also collect from the counter in Woodstock, Ontario by appointment." },
+    { q: "Do I need an electrician to install it?", a: "The lighting side is 12V Class 2 low voltage, and the 150 W supply plugs into an outdoor GFCI receptacle. Adding or moving a receptacle, or hard-wiring a supply, is electrical work and should be done by a licensed electrician." },
+    { q: "How do you handle long runs?", a: "Kits from 100 ft up include power injection tees, injection cable and data amplifiers. For custom layouts, send a sketch with lengths and where the receptacles are, and we return the parts list with the injection points marked." },
+    { q: "What happens when a part fails?", a: "Lights, controllers and power supplies carry a five-year parts warranty against defects. Send a photo and the order number and we replace the part. Pucks press out of the track, so a swap is a ladder job, not a re-run." },
+    { q: "Does it hold up in a Canadian winter?", a: "The pucks and connectors are sealed to IP68 and the hardware is tested to −40 °C. The aluminum track sheds snow and ice." }
   ];
 }
 
@@ -243,8 +349,8 @@ export function FaqList({ faq }: { faq: { q: string; a: string }[] }) {
   return (
     <section className="border-t border-[var(--color-border)] bg-[var(--color-bg-warm)]">
       <div className="shell section">
-        <h2 className="font-display h2-fluid track-title">Questions, short answers</h2>
-        <div className="mx-auto mt-9 max-w-3xl border-t border-[var(--color-border-strong)]">
+        <h2 className="font-display h2-fluid track-title is-left">Trade questions</h2>
+        <div className="mt-9 max-w-3xl border-t-2 border-[var(--color-ink)]">
           {faq.map((f) => (
             <details key={f.q} className="group border-b border-[var(--color-border-strong)]">
               <summary className="flex min-h-[56px] cursor-pointer list-none items-center justify-between gap-4 py-3 text-[1.0625rem] font-semibold text-[var(--color-ink)]">
@@ -255,8 +361,8 @@ export function FaqList({ faq }: { faq: { q: string; a: string }[] }) {
             </details>
           ))}
         </div>
-        <p className="mt-8 text-center">
-          <Link href="/faq" className="text-link">Every question we get asked</Link>
+        <p className="mt-8">
+          <Link href="/faq" className="text-link">More questions and answers</Link>
         </p>
       </div>
     </section>
@@ -264,44 +370,45 @@ export function FaqList({ faq }: { faq: { q: string; a: string }[] }) {
 }
 
 /* ----------------------------------------------------------------------------
-   Who we are and where to find us.
+   The counter: where stock lives and how pickup works.
 ---------------------------------------------------------------------------- */
-export function VisitUs() {
+export function CounterVisit() {
   return (
     <section>
       <div className="shell section grid gap-10 md:grid-cols-[1.2fr_1fr] md:items-start">
         <div>
           <p className="eyebrow text-[var(--color-gold-text)]">About Illumi</p>
-          <h2 className="font-display h2-fluid mt-2">A lighting shop in Woodstock, Ontario.</h2>
+          <h2 className="font-display h2-fluid mt-2">One product line, kept in stock.</h2>
           <div className="mt-4 space-y-4 text-[var(--color-text-soft)]">
             <p>
-              We sell one kind of lighting: 12V LED lights that sit in an aluminum track under the eaves and stay there. We stock the kits and every part that goes in them, we ship all of it free, and we install it ourselves around Southwestern Ontario.
+              We carry one system: 12V RGBW pucks in an aluminum channel under the eave, the controllers and power that run them, and every jumper and fastener in between. Keeping to one system is what lets us keep it on the shelf and answer technical questions properly.
             </p>
             <p>
-              Not sure what size you need? Send us the lengths of the edges you want lit, or a photo of the house, and we will tell you which kit fits and whether you need anything else. If the honest answer is a smaller kit, that is the answer you will get.
+              Sizing a job you have not done before? Send the lengths of each run or a few photos, and we will come back with the parts list and the injection points. If a smaller order covers it, that is what we will tell you.
             </p>
           </div>
           <div className="mt-6 flex flex-wrap gap-3">
-            <Link href="/contact-us" className="btn-primary">Ask us a question</Link>
-            <Link href="/about" className="btn-secondary">About the shop</Link>
+            <Link href="/contact-us" className="btn-ink">Send us a layout</Link>
+            <Link href="/about" className="btn-secondary">About the company</Link>
           </div>
         </div>
-        <div className="border border-[var(--color-border)] p-6">
-          <h3 className="eyebrow text-[var(--color-gold-text)]">Pickup address</h3>
-          <address className="font-display mt-2 text-[1.35rem] not-italic leading-snug">
+        <div className="border border-[var(--color-border)] border-t-[6px] border-t-[var(--color-ink)] p-6">
+          <h3 className="eyebrow text-[var(--color-gold-text)]">Counter pickup</h3>
+          <address className="font-display mt-2 text-[1.5rem] not-italic leading-snug">
             {BRAND.street}
             <br />
             {BRAND.city}, {BRAND.regionCode} {BRAND.postal}
           </address>
           <p className="mt-3 text-sm leading-relaxed text-[var(--color-text-soft)]">
-            Pickups are by appointment. Choose pickup at checkout, wait for the email that says your order is ready, then come by. There is no charge.
+            By appointment. Choose pickup at checkout, wait for the email that says the order is ready, then come by. No charge.
           </p>
           <p className="mt-4 flex flex-wrap gap-x-5 gap-y-1 text-sm">
-            <a href={BRAND.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-link inline-flex min-h-[40px] items-center">Open in Google Maps</a>
-            <Link href="/shipping-returns#pickup" className="text-link inline-flex min-h-[40px] items-center">Pickup details</Link>
+            <a href={BRAND.mapsUrl} target="_blank" rel="noopener noreferrer" className="text-link inline-flex min-h-[44px] items-center">Open in Google Maps</a>
+            <Link href="/shipping-returns#pickup" className="text-link inline-flex min-h-[44px] items-center">Pickup details</Link>
           </p>
         </div>
       </div>
     </section>
   );
 }
+

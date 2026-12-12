@@ -9,6 +9,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const now = new Date();
   const pages: [string, number, MetadataRoute.Sitemap[number]["changeFrequency"]][] = [
     ["", 1, "weekly"],
+    ["/trade-account", 0.95, "monthly"],
     ["/diy-kits", 0.95, "weekly"],
     ["/shop", 0.9, "weekly"],
     ["/brands", 0.9, "monthly"],

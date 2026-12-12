@@ -77,6 +77,9 @@ export default function ProfessionalInstallerPage() {
                 We read every application ourselves. Within one business day you get an email that confirms your tier and sets up your account.
               </p>
               <p>
+                Only after the price list for now? The <Link href="/trade-account" className="text-link">three-field trade account form</Link> is quicker.
+              </p>
+              <p>
                 New to the hardware? <Link href="/how-it-works" className="text-link">How it goes together</Link> and <Link href="/shop" className="text-link">the parts list</Link> show what your crew would be working with, and <Link href="/brands" className="text-link">the brand comparison</Link> shows where it sits beside the dealer systems.
               </p>
             </div>

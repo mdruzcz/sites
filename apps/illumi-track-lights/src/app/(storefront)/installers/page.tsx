@@ -57,7 +57,7 @@ export default function InstallersPage() {
               </p>
             </div>
             <div className="mt-6">
-              <ContactForm defaultTopic="Help me size a kit" />
+              <ContactForm defaultTopic="Find an installer near me" />
             </div>
           </div>
 

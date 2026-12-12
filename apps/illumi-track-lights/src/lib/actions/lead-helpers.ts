@@ -44,7 +44,8 @@ export async function checkCaptcha(token: string | null, verb = "send"): Promise
 
 export interface LeadEmail {
   subject: string;
-  replyTo: string;
+  /** Omitted when the visitor left only a phone number. */
+  replyTo?: string;
   lines: (string | null)[];
 }
 
@@ -67,7 +68,7 @@ export async function sendLeadEmail(mail: LeadEmail): Promise<boolean> {
       body: JSON.stringify({
         from: configuredFrom?.endsWith("@masterdecker.com") ? configuredFrom : "noreply@masterdecker.com",
         to: process.env.CONTACT_TO_EMAIL ?? "service@masterdecker.com",
-        reply_to: mail.replyTo,
+        ...(mail.replyTo ? { reply_to: mail.replyTo } : {}),
         subject: `${BRAND} — ${mail.subject}`,
         text: [...mail.lines.filter((l): l is string => l !== null), "", `— ${SITE_HOSTNAME}`].join("\n")
       })

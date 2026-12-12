@@ -1,40 +1,40 @@
 import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Source_Sans_3, Source_Serif_4 } from "next/font/google";
+import { Barlow, Barlow_Condensed } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
 import { UIProvider } from "@/components/ui-context";
 import { MiniCartDrawer } from "@/components/mini-cart-drawer";
+import { MobileActionBar } from "@/components/mobile-action-bar";
+import { TradePopup } from "@/components/trade-popup";
 import { INSTALL_CITIES } from "@/lib/installation";
-import { kits } from "@/lib/kits";
-import { BRAND, POSTAL_ADDRESS, SITE_URL, formatCad } from "@/lib/utils";
+import { BRAND, POSTAL_ADDRESS, SITE_URL } from "@/lib/utils";
 
-const sans = Source_Sans_3({ subsets: ["latin"], variable: "--font-sans-loaded", display: "swap" });
-const display = Source_Serif_4({ subsets: ["latin"], variable: "--font-display-loaded", display: "swap", weight: ["400", "600", "700"] });
+const sans = Barlow({ subsets: ["latin"], variable: "--font-sans-loaded", display: "swap", weight: ["400", "500", "600", "700"] });
+const display = Barlow_Condensed({ subsets: ["latin"], variable: "--font-display-loaded", display: "swap", weight: ["600", "700"] });
 
-const fromPrice = formatCad(Math.min(...kits.map((k) => k.price)), 0);
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: "Illumi Track Lights | Permanent LED Track Lighting Kits, Free Shipping",
+    default: "Illumi Track Lights | Permanent LED Track Lighting Supply for Contractors",
     template: "%s | Illumi Track Lights"
   },
-  description: `Permanent LED track lighting kits from ${fromPrice} and every 12V part sold separately. Free shipping on every order in Canada, or free pickup in Woodstock, Ontario.`,
+  description: "Trade supply of permanent 12V LED track lighting for roofers, eavestrough and soffit crews, electricians and lighting installers. Run-length kits and parts, stocked in Woodstock, Ontario.",
   openGraph: {
     type: "website",
     siteName: BRAND.name,
     url: SITE_URL,
     locale: "en_CA",
-    images: [{ url: "/images/photos/hero-home-twilight.webp", width: 2200, height: 1650, alt: "Home outlined in warm white permanent LED track lighting at twilight" }]
+    images: [{ url: "/images/photos/install-eder.webp", alt: "Installer on a ladder mounting a lighting controller under a dark soffit lined with lit puck lights" }]
   },
   twitter: { card: "summary_large_image" },
   alternates: { canonical: SITE_URL },
   robots: { index: true, follow: true, "max-image-preview": "large" }
 };
 
-export const viewport: Viewport = { themeColor: "#232b63" };
+export const viewport: Viewport = { themeColor: "#1b1f24", viewportFit: "cover" };
 
 const siteJsonLd = {
   "@context": "https://schema.org",
@@ -46,7 +46,8 @@ const siteJsonLd = {
       url: SITE_URL,
       email: BRAND.email,
       logo: { "@type": "ImageObject", url: `${SITE_URL}/images/logo.jpg` },
-      description: "Permanent LED track lighting kits and 12V parts, shipped free across Canada from Woodstock, Ontario.",
+      description: "Trade supplier of permanent 12V LED track lighting kits and parts for contractors: roofers, eavestrough and soffit installers, electricians, landscape and holiday lighting companies. Stocked in Woodstock, Ontario and shipped across Canada.",
+      slogan: "Permanent lighting stock for the trades.",
       address: POSTAL_ADDRESS,
       areaServed: { "@type": "Country", name: "Canada" },
       currenciesAccepted: "CAD",
@@ -84,6 +85,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main className="min-h-[60vh]">{children}</main>
           <Footer />
           <MiniCartDrawer />
+          <MobileActionBar />
+          <TradePopup />
         </UIProvider>
         <Script defer src="https://analytics.masterdecker.com/script.js" data-website-id="edace73f-1d92-424c-a877-8c2c71212636" strategy="afterInteractive" />
       </body>

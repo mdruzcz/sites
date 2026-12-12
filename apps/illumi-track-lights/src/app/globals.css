@@ -9,38 +9,38 @@
 }
 
 /* ---------------------------------------------------------------------------
-   Illumi Track Lights — catalogue system (2026-11).
-   A white, flat parts-counter catalogue: dusk indigo for everything that acts
-   or leads, the logo's amber only for the moon and the little "pucks" on the
-   track rule. Serif headings, sans body, square corners, hairlines, no shadows.
+   Illumi Track Lights — trade counter system (2026-12).
+   Graphite and safety amber, condensed sans headings, square corners,
+   spec-table-first layouts. Built for contractors reading part numbers on a
+   phone in a truck, not for a living-room browse.
    Every token lives on :root so an arbitrary var() can never resolve to nothing.
    The older token names (ink, accent, gold, brand …) are kept because every page
-   uses them; only their values changed.
+   uses them; only their values changed. Contrast (WCAG AA) is noted per token.
 --------------------------------------------------------------------------- */
 :root {
   --color-bg:              #ffffff;
-  --color-bg-warm:         #f4f5f9;   /* mist band */
-  --color-bg-tint:         #f4f5f9;
+  --color-bg-warm:         #f2f3f4;   /* concrete band */
+  --color-bg-tint:         #f2f3f4;
   --color-surface:         #ffffff;
-  --color-surface-2:       #fafbfd;
-  --color-text:            #1c2130;
-  --color-text-soft:       #444c5e;
-  --color-muted:           #687083;
-  --color-border:          #dfe2ea;
-  --color-border-strong:   #bcc2d0;
+  --color-surface-2:       #f8f9fa;
+  --color-text:            #1b1f24;   /* 16.5:1 on white */
+  --color-text-soft:       #3f464f;   /* 9.9:1 */
+  --color-muted:           #5d656f;   /* 5.9:1 */
+  --color-border:          #dcdfe3;
+  --color-border-strong:   #b3b9c0;
 
-  --color-ink:             #232b63;   /* dusk indigo: bands, footer, headings */
-  --color-ink-soft:        #303a7c;
-  --color-ink-deep:        #181e49;
+  --color-ink:             #1b1f24;   /* graphite: bands, footer, headings */
+  --color-ink-soft:        #2a3038;
+  --color-ink-deep:        #121518;
 
-  --color-accent:          #283270;   /* actions */
-  --color-accent-dark:     #1b2352;
-  --color-accent-bright:   #f5c46a;   /* amber on indigo */
-  --color-accent-soft:     #eef0f8;
+  --color-accent:          #8f5200;   /* burnt amber for links and focus: 6.2:1 on white */
+  --color-accent-dark:     #6b3d00;
+  --color-accent-bright:   #ffb81c;   /* amber on graphite: 9.5:1 */
+  --color-accent-soft:     #fff4dc;
 
-  --color-gold:            #e5a93c;   /* logo amber */
-  --color-gold-text:       #8a5f14;
-  --color-gold-soft:       #fdf4e3;
+  --color-gold:            #f5a400;   /* safety amber fills, always with graphite text (8:1) */
+  --color-gold-text:       #8f5200;
+  --color-gold-soft:       #fff4dc;
 
   --color-red:             #b3261e;
   --color-red-soft:        #fcecea;
@@ -71,24 +71,26 @@
   --color-rainbow-purple:  #a855f7;
   --color-rainbow-pink:    #ec4899;
 
-  /* The catalogue is flat. Shadows survive only on things that float. */
+  /* Flat. Shadows survive only on things that float. */
   --shadow-xs:  none;
   --shadow-sm:  none;
-  --shadow-md:  0 6px 18px -10px rgba(24, 30, 73, 0.28);
-  --shadow-lg:  0 18px 40px -18px rgba(24, 30, 73, 0.35);
-  --shadow-xl:  0 30px 70px -28px rgba(24, 30, 73, 0.5);
+  --shadow-md:  0 6px 18px -10px rgba(18, 21, 24, 0.3);
+  --shadow-lg:  0 18px 40px -18px rgba(18, 21, 24, 0.38);
+  --shadow-xl:  0 30px 70px -28px rgba(18, 21, 24, 0.55);
   --shadow-accent: none;
 
-  --fs-display: clamp(2.15rem, 1.5rem + 2.6vw, 3.4rem);
-  --fs-h1:      clamp(1.9rem, 1.45rem + 1.9vw, 2.75rem);
-  --fs-h2:      clamp(1.6rem, 1.3rem + 1.3vw, 2.2rem);
-  --fs-h3:      clamp(1.25rem, 1.1rem + 0.6vw, 1.5rem);
+  --fs-display: clamp(2.4rem, 1.6rem + 3.2vw, 4rem);
+  --fs-h1:      clamp(2.05rem, 1.5rem + 2.2vw, 3rem);
+  --fs-h2:      clamp(1.75rem, 1.4rem + 1.5vw, 2.4rem);
+  --fs-h3:      clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
   --fs-lead:    clamp(1.0625rem, 1rem + 0.3vw, 1.175rem);
 
-  --radius:     3px;
-  --radius-lg:  4px;
-  /* Phone header: the 1.75rem shipping strip plus the 4.25rem bar. */
+  --radius:     2px;
+  --radius-lg:  2px;
+  /* Phone header: the 1.75rem trade strip plus the 4.25rem bar. */
   --header-h:   6rem;
+  /* Phone action bar height, excluding the safe-area inset. */
+  --action-bar-h: 3.75rem;
 }
 
 @layer base {
@@ -123,7 +125,7 @@
 @keyframes twinkle { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
 
 @layer components {
-  .font-display { font-family: var(--font-display); font-weight: 600; letter-spacing: -0.012em; line-height: 1.14; color: var(--color-ink); }
+  .font-display { font-family: var(--font-display); font-weight: 700; letter-spacing: 0.005em; line-height: 1.04; text-transform: uppercase; color: var(--color-ink); }
   /* Headings on an indigo band or over a photo take the band's text colour. */
   .text-white .font-display, .on-dark .font-display { color: inherit; }
   h1, h2, h3, h4 { text-wrap: balance; }
@@ -136,27 +138,33 @@
   .lead     { font-size: var(--fs-lead); line-height: 1.6; }
 
   /* Small letter-spaced caps: kickers, labels, nav. */
-  .eyebrow { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.17em; text-transform: uppercase; }
+  .eyebrow { font-size: 0.74rem; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase; }
   .eyebrow-rule::after { content: none; }
   .eyebrow-dot { display: inline-flex; align-items: center; gap: 0.55rem; }
   .eyebrow-dot::before { content: ""; width: 0.45rem; height: 0.45rem; border-radius: 999px; background: var(--color-gold); flex: none; }
 
-  /* The track rule: a hairline with a puck every 26px, the product drawn as a divider. */
+  /* The track rule: a graphite hairline with an amber block at the start, like a
+     length of channel with its end cap. */
   .track-rule {
-    height: 9px; border: 0; width: 100%;
+    height: 6px; border: 0; width: 100%;
     background:
-      radial-gradient(circle at center, var(--color-gold) 0 2.5px, transparent 3px) center / 26px 9px repeat-x,
+      linear-gradient(var(--color-gold), var(--color-gold)) left center / 3.5rem 6px no-repeat,
       linear-gradient(var(--color-border-strong), var(--color-border-strong)) center / 100% 1px no-repeat;
   }
-  /* Centred section heading with the track running out to both sides. */
-  .track-title { display: flex; align-items: center; gap: 1.25rem; text-align: center; }
-  .track-title::before, .track-title::after {
-    content: ""; flex: 1 1 0; min-width: 1.5rem; height: 9px;
-    background:
-      radial-gradient(circle at center, var(--color-gold) 0 2.5px, transparent 3px) center / 26px 9px repeat-x,
-      linear-gradient(var(--color-border-strong), var(--color-border-strong)) center / 100% 1px no-repeat;
-  }
-  @media (max-width: 640px) { .track-title { gap: 0.75rem; } }
+  /* Section heading with an amber bar above it. Centred by default (older
+     pages centre the paragraph under it); add .is-left for the left-set
+     trade layouts. */
+  .track-title { display: block; text-align: center; }
+  .track-title::before { content: ""; display: block; width: 3.5rem; height: 6px; margin: 0 auto 0.85rem; background: var(--color-gold); }
+  .track-title::after { content: none; }
+  .track-title.is-left { text-align: left; }
+  .track-title.is-left::before { margin-left: 0; }
+
+  /* Hazard tape: a thin diagonal amber/graphite stripe used as a band edge. */
+  .hazard { height: 8px; background: repeating-linear-gradient(-45deg, var(--color-gold) 0 12px, var(--color-ink) 12px 24px); }
+
+  /* Spec chip: small mono-style label for part data. */
+  .spec-chip { display: inline-flex; align-items: center; min-height: 28px; padding: 0.15rem 0.55rem; border: 1px solid var(--color-border-strong); font-size: 0.78rem; font-weight: 600; letter-spacing: 0.04em; font-variant-numeric: tabular-nums; color: var(--color-text); background: var(--color-surface); }
 
   .hairline { height: 1px; border: 0; background: var(--color-border); }
 
@@ -170,14 +178,14 @@
   .btn-primary, .btn-accent, .btn-gold, .btn-amber, .btn-ink, .btn-secondary, .btn-ghost-light, .btn-green, .btn-white {
     display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem;
     min-height: 46px; padding: 0.8rem 1.4rem; border-radius: var(--radius);
-    font-weight: 700; font-size: 0.8125rem; letter-spacing: 0.13em; text-transform: uppercase; text-align: center;
+    font-weight: 700; font-size: 0.875rem; letter-spacing: 0.08em; text-transform: uppercase; text-align: center;
     border: 1px solid transparent;
     transition: background 0.16s ease, color 0.16s ease, border-color 0.16s ease;
   }
-  .btn-primary, .btn-accent, .btn-green, .btn-ink { background: var(--color-accent); color: #fff; }
-  .btn-primary:hover, .btn-accent:hover, .btn-green:hover, .btn-ink:hover { background: var(--color-accent-dark); color: #fff; }
-  .btn-gold, .btn-amber { background: var(--color-gold); color: var(--color-ink-deep); }
-  .btn-gold:hover, .btn-amber:hover { background: #f0bd5c; }
+  .btn-primary, .btn-accent, .btn-gold, .btn-amber { background: var(--color-gold); color: var(--color-ink-deep); border-color: var(--color-gold); }
+  .btn-primary:hover, .btn-accent:hover, .btn-gold:hover, .btn-amber:hover { background: var(--color-accent-bright); border-color: var(--color-accent-bright); color: var(--color-ink-deep); }
+  .btn-green, .btn-ink { background: var(--color-ink); color: #fff; }
+  .btn-green:hover, .btn-ink:hover { background: var(--color-ink-soft); color: #fff; }
   .btn-white { background: #fff; color: var(--color-ink-deep); }
   .btn-white:hover { background: var(--color-accent-soft); }
   .btn-secondary { border-color: var(--color-text); background: transparent; color: var(--color-text); }
@@ -185,7 +193,7 @@
   .btn-ghost-light { border-color: rgba(255,255,255,0.7); background: transparent; color: #fff; }
   .btn-ghost-light:hover { background: #fff; color: var(--color-ink-deep); }
   .btn-sm { min-height: 40px; padding: 0.55rem 1rem; font-size: 0.75rem; }
-  .text-link { font-weight: 600; color: var(--color-accent); text-decoration: underline; text-decoration-color: rgba(40,50,112,0.35); text-underline-offset: 3px; }
+  .text-link { font-weight: 600; color: var(--color-accent); text-decoration: underline; text-decoration-color: rgba(143,82,0,0.4); text-underline-offset: 3px; }
   .text-link:hover { text-decoration-color: currentColor; }
 
   /* -------------------------------- Cards -------------------------------- */
@@ -201,14 +209,14 @@
   .glass { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.2); border-radius: var(--radius); }
 
   /* The note under a price or a title: one plain sentence of maths or a caveat. */
-  .note { border-left: 3px solid var(--color-ink); background: var(--color-bg-warm); padding: 0.7rem 0.9rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-text-soft); }
+  .note { border-left: 4px solid var(--color-gold); background: var(--color-bg-warm); padding: 0.7rem 0.9rem; font-size: 0.9rem; line-height: 1.5; color: var(--color-text-soft); }
   .note strong { color: var(--color-text); font-weight: 700; }
   .note-amber { border-left-color: var(--color-gold); background: var(--color-gold-soft); }
 
   /* --------------------------- Photo scrims ------------------------------ */
-  .photo-scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,17,40,0.82) 0%, rgba(14,17,40,0.45) 42%, rgba(14,17,40,0.1) 78%, rgba(14,17,40,0) 100%); }
-  .photo-scrim-soft { position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,17,40,0.6) 0%, rgba(14,17,40,0.1) 55%, transparent 100%); }
-  .photo-scrim-hero { position: absolute; inset: 0; background: linear-gradient(to top, rgba(14,17,40,0.78) 0%, rgba(14,17,40,0.3) 45%, rgba(14,17,40,0) 75%); }
+  .photo-scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,21,24,0.82) 0%, rgba(18,21,24,0.45) 42%, rgba(18,21,24,0.1) 78%, rgba(18,21,24,0) 100%); }
+  .photo-scrim-soft { position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,21,24,0.6) 0%, rgba(18,21,24,0.1) 55%, transparent 100%); }
+  .photo-scrim-hero { position: absolute; inset: 0; background: linear-gradient(to top, rgba(18,21,24,0.78) 0%, rgba(18,21,24,0.3) 45%, rgba(18,21,24,0) 75%); }
 
   /* ----------------------------- Form controls --------------------------- */
   .input {
@@ -217,7 +225,7 @@
     background: var(--color-surface); color: var(--color-text); font-size: 0.95rem;
     transition: border-color 0.15s, box-shadow 0.15s;
   }
-  .input:focus { border-color: var(--color-accent); box-shadow: 0 0 0 3px rgba(40,50,112,0.14); outline: none; }
+  .input:focus { border-color: var(--color-ink); box-shadow: 0 0 0 3px rgba(245,164,0,0.35); outline: none; }
   .label { display: block; font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-soft); margin-bottom: 0.35rem; }
 
   /* ------------------------------ Misc ----------------------------------- */
@@ -227,11 +235,11 @@
   .reveal-1 { animation-delay: 0.06s; } .reveal-2 { animation-delay: 0.12s; } .reveal-3 { animation-delay: 0.18s; }
   .skeleton { position: relative; overflow: hidden; background: var(--color-bg-warm); }
   .skeleton::after { content: ""; position: absolute; inset: 0; transform: translateX(-100%); background: linear-gradient(90deg, transparent, rgba(255,255,255,0.7), transparent); animation: shimmer 1.4s infinite; }
-  .drawer-overlay { position: fixed; inset: 0; z-index: 60; display: flex; align-items: stretch; justify-content: flex-end; background: rgba(14,17,40,0.5); animation: fade-in 0.15s ease; }
+  .drawer-overlay { position: fixed; inset: 0; z-index: 60; display: flex; align-items: stretch; justify-content: flex-end; background: rgba(18,21,24,0.5); animation: fade-in 0.15s ease; }
   .drawer-panel { display: flex; flex-direction: column; height: 100%; width: 100%; max-width: 26rem; background: var(--color-surface); box-shadow: var(--shadow-xl); animation: slide-in 0.22s cubic-bezier(0.2, 0.7, 0.2, 1); }
 
-  .prose-clean h2, .prose-clean h3 { font-family: var(--font-display); font-weight: 600; color: var(--color-ink); margin-top: 1.75rem; margin-bottom: 0.5rem; letter-spacing: -0.01em; }
-  .prose-clean h2 { font-size: 1.4rem; } .prose-clean h3 { font-size: 1.15rem; }
+  .prose-clean h2, .prose-clean h3 { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; color: var(--color-ink); margin-top: 1.75rem; margin-bottom: 0.5rem; letter-spacing: 0.01em; }
+  .prose-clean h2 { font-size: 1.55rem; } .prose-clean h3 { font-size: 1.25rem; }
   .prose-clean p { margin-bottom: 0.9rem; line-height: 1.7; }
   .prose-clean ul { margin: 0.5rem 0 1rem 1.2rem; list-style: disc; } .prose-clean li { margin-bottom: 0.35rem; line-height: 1.6; }
   .prose-clean strong { font-weight: 700; color: var(--color-text); }
@@ -240,21 +248,34 @@
   /* Spec and comparison tables: zebra rows, small-caps labels. */
   .table-clean { width: 100%; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; }
   .table-clean th, .table-clean td { padding: 0.7rem 0.9rem; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
-  .table-clean thead th { font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--color-text-soft); font-weight: 700; background: var(--color-bg-warm); border-bottom-color: var(--color-border-strong); }
+  .table-clean thead th { font-size: 0.74rem; letter-spacing: 0.1em; text-transform: uppercase; color: #fff; font-weight: 700; background: var(--color-ink); border-bottom-color: var(--color-ink); }
+  .table-clean thead th a { color: #fff; }
+  /* Two-column spec sheet: label left, value right. */
+  .spec-table { width: 100%; border-collapse: collapse; font-size: 0.9375rem; font-variant-numeric: tabular-nums; border-top: 2px solid var(--color-ink); }
+  .spec-table th, .spec-table td { padding: 0.6rem 0.75rem; text-align: left; border-bottom: 1px solid var(--color-border); vertical-align: top; }
+  .spec-table th { width: 42%; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--color-text-soft); background: var(--color-surface-2); }
+  .spec-table td { color: var(--color-text); font-weight: 600; }
   .table-clean tbody tr:nth-child(even) { background: var(--color-surface-2); }
 
-  .link-underline { color: var(--color-accent); text-decoration: underline; text-decoration-color: rgba(40,50,112,0.35); text-underline-offset: 3px; }
+  .link-underline { color: var(--color-accent); text-decoration: underline; text-decoration-color: rgba(143,82,0,0.4); text-underline-offset: 3px; }
   .link-underline:hover { text-decoration-color: currentColor; }
 
   /* Header nav rows */
-  .nav-caps { font-size: 0.72rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-text); padding: 0.55rem 0; border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s; white-space: nowrap; }
-  .nav-caps:hover { color: var(--color-accent); border-bottom-color: var(--color-gold); }
+  .nav-caps { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--color-text); padding: 0.55rem 0; border-bottom: 2px solid transparent; transition: color 0.15s, border-color 0.15s; white-space: nowrap; }
+  .nav-caps:hover { color: var(--color-ink); border-bottom-color: var(--color-gold); }
   .nav-link { position: relative; font-size: 0.875rem; color: var(--color-text-soft); transition: color 0.15s; white-space: nowrap; }
   .nav-link:hover { color: var(--color-accent); text-decoration: underline; text-underline-offset: 4px; }
   .price { font-variant-numeric: tabular-nums; font-weight: 700; color: var(--color-text); }
 }
 
+/* Modal (trade price-list popup). */
+@layer components {
+  .modal-overlay { position: fixed; inset: 0; z-index: 70; display: flex; align-items: flex-end; justify-content: center; background: rgba(18,21,24,0.6); animation: fade-in 0.15s ease; padding: 0; }
+  @media (min-width: 640px) { .modal-overlay { align-items: center; padding: 1.5rem; } }
+  .modal-panel { position: relative; width: 100%; max-width: 30rem; max-height: 92vh; overflow-y: auto; background: var(--color-surface); border-top: 6px solid var(--color-gold); box-shadow: var(--shadow-xl); padding-bottom: env(safe-area-inset-bottom); }
+}
+
 @media (prefers-reduced-motion: reduce) {
-  .twinkle, .reveal, .skeleton::after, .drawer-panel, .drawer-overlay { animation: none; }
+  .twinkle, .reveal, .skeleton::after, .drawer-panel, .drawer-overlay, .modal-overlay { animation: none; }
   html { scroll-behavior: auto; }
 }

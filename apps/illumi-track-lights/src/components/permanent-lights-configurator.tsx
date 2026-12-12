@@ -88,7 +88,7 @@ export function PermanentLightsConfigurator({ options }: { options: ConfigOption
                 );
               })}
             </div>
-            <p className="mt-2 text-sm text-[var(--color-muted)]">Match your soffit. Every colour is the same price.</p>
+            <p className="mt-2 text-sm text-[var(--color-muted)]">Match the customer&rsquo;s soffit. Every colour is the same price.</p>
           </fieldset>
         )}
 
@@ -125,7 +125,7 @@ export function PermanentLightsConfigurator({ options }: { options: ConfigOption
                 </li>
               ))}
             </ul>
-            <p className="mt-3 text-[0.8rem] text-[var(--color-muted)]">A guide to scale, not a measurement of your house. Add up your own edges before you order.</p>
+            <p className="mt-3 text-[0.8rem] text-[var(--color-muted)]">A guide to scale, not a site measurement. Total the lit edges on the job before you order.</p>
           </figcaption>
         )}
       </figure>

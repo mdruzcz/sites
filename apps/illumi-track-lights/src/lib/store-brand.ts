@@ -11,7 +11,7 @@ export const BILLER_PHONE = "(519) 266-6796";
 export const EMAIL_BRAND: StoreEmailBrand = {
   name: BRAND.name,
   siteUrl: SITE_URL,
-  accent: "#283270",
+  accent: "#1b1f24",
   phone: BILLER_PHONE,
   // Set STORE_REPLY_TO_EMAIL once this store's own address forwards to the shop
   // inbox; until then customer replies go to CONTACT_TO_EMAIL.

@@ -86,3 +86,38 @@ export function kitDescription(kit: Kit): string {
     "- Ships free anywhere in Canada, or pick it up free in Woodstock, Ontario"
   ].join("\n");
 }
+
+/** One-paragraph trade summary for a kit page (replaces the catalogue blurb). */
+export function kitTradeSummary(kit: Kit): string {
+  const ps = kit.bom.powerSupply ?? 1;
+  const inj = (kit.bom.powerT ?? 0) > 0 ? ", with power injection and data amplifiers for the long run" : "";
+  return `One SKU for a ${kit.feet} ft run: ${kitLightCount(kit)} RGBW pucks, ${kitTrackFeet(kit)} ft of aluminum soffit track, a 2-channel WLED controller and ${ps === 1 ? "a 12V 150 W supply" : `${ps} × 12V 150 W supplies`}${inj}. Jumpers, tees and colour-matched screws are counted in.`;
+}
+
+/**
+ * Trade-desk write-up for a kit page, rendered in place of the catalogue's
+ * long description. Built from kits.json so the numbers always match the BOM.
+ */
+export function kitTradeDescription(kit: Kit): string {
+  const ps = kit.bom.powerSupply ?? 1;
+  const injection = (kit.bom.powerT ?? 0) > 0;
+  return [
+    `## Quoting a ${kit.feet} ft job`,
+    `Typical fit: ${kit.suits.charAt(0).toLowerCase()}${kit.suits.slice(1)} Measure every edge the customer wants lit, add them up and quote the next kit size up; spare track and pucks cover returns and a future extension.`,
+    "",
+    "## Install notes for the crew",
+    `- ${kitTrackFeet(kit)} ft of track arrives as ${kit.bom.track ?? 0} pieces of 42 in, pre-drilled for five pucks each`,
+    "- Track screws flat to the underside of the soffit; match the soffit colour, not the fascia",
+    `- ${ps === 1 ? "The 150 W supply plugs into" : `The ${ps} × 150 W supplies plug into`} an outdoor or garage GFCI receptacle; adding or moving a receptacle is a job for a licensed electrician`,
+    injection
+      ? `- Feed power in at more than one point: the kit includes ${kit.bom.powerT} injection ${kit.bom.powerT === 1 ? "tee" : "tees"}, ${kit.bom.powerExt20 ?? 0} × 20 ft injection cable and ${kit.bom.amplifier ?? 0} data ${kit.bom.amplifier === 1 ? "amplifier" : "amplifiers"}`
+      : "- At this length the single 150 W supply powers the whole run; no injection needed",
+    "- Set scenes and schedules in the WLED app on install day, then hand the app over to the homeowner",
+    "",
+    "## Hand-over facts for the homeowner",
+    "- RGBW pucks: 16 million colours plus a dedicated warm white",
+    "- Sealed to IP68 and tested to −40 °C",
+    "- No account or subscription; scenes run from the controller even if the internet drops",
+    "- 5-year parts warranty from Illumi on pucks, controllers and supplies"
+  ].join("\n");
+}

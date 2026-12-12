@@ -5,17 +5,19 @@ import { MobileNav } from "@/components/mobile-nav";
 import { Logo } from "@/components/logo";
 import { getStore } from "@/lib/catalog";
 import { PRIMARY_LINKS, SHELF_LINKS, UTILITY_LINKS } from "@/lib/nav";
+import { TRADE_CONTACT, telHref } from "@/lib/trade";
 
 /**
- * Four rows on desktop, the way a parts catalogue is laid out: a utility strip
- * (help links left, the shipping promise right), the brand row (search, centred
- * wordmark, order tracking and cart), a small-caps row for where to start, and
- * a grey shelf strip that jumps straight to a product. On phones it folds to
- * one sticky bar under the shipping line.
+ * Four rows on desktop, laid out like a supplier's counter: a graphite utility
+ * strip (help links left, the trade-account line right), the brand row (search,
+ * centred wordmark, trade pricing, order tracking and cart), a caps row for
+ * where a contractor starts, and a shelf strip that jumps straight to a part.
+ * On phones it folds to one sticky bar under the trade line.
  */
 export async function Header() {
   const store = await getStore();
   const storeId = store?.id ?? "";
+  const tel = telHref();
   return (
     <header className="sticky top-0 z-30 bg-white lg:static">
       {/* Utility strip */}
@@ -31,10 +33,13 @@ export async function Header() {
             </ul>
           </nav>
           <p className="truncate">
-            <Link href="/shipping-returns" className="hover:underline">
-              <span className="font-semibold text-[var(--color-accent-bright)]">Every order ships free</span>
-              <span className="text-white/90"> in Canada · Free pickup in Woodstock, ON</span>
+            <Link href="/trade-account" className="hover:underline">
+              <span className="font-semibold text-[var(--color-accent-bright)]">Contractors: trade accounts open</span>
+              <span className="text-white/90"> · Get the price list</span>
             </Link>
+            {tel && (
+              <a href={tel} className="ml-3 hidden border-l border-white/30 pl-3 font-semibold text-white hover:underline lg:inline">Trade desk {TRADE_CONTACT.phone}</a>
+            )}
           </p>
         </div>
       </div>
@@ -55,7 +60,8 @@ export async function Header() {
           </Link>
 
           <div className="flex items-center justify-end gap-1 lg:gap-5">
-            <Link href="/track-order" className="hidden flex-col items-center gap-1 text-[0.72rem] text-[var(--color-text-soft)] transition hover:text-[var(--color-accent)] lg:flex">
+            <Link href="/trade-account" className="btn-primary btn-sm hidden lg:inline-flex">Trade pricing</Link>
+            <Link href="/track-order" className="hidden flex-col items-center gap-1 text-[0.72rem] text-[var(--color-text-soft)] transition hover:text-[var(--color-ink)] lg:flex">
               <svg aria-hidden width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M2 7h11v9H2z" /><path d="M13 10h4l3 3v3h-7z" /><circle cx="6.5" cy="17.5" r="1.7" /><circle cx="16.5" cy="17.5" r="1.7" /></svg>
               Track Order
             </Link>
