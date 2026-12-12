@@ -4,6 +4,7 @@ import { Manrope, Outfit } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/header";
 import { Footer } from "@/components/footer";
+import { ScratchPopup } from "@/components/scratch-popup";
 import { UIProvider } from "@/components/ui-context";
 import { MiniCartDrawer } from "@/components/mini-cart-drawer";
 import { BRAND, SITE_URL } from "@/lib/utils";
@@ -82,6 +83,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <main className="min-h-[60vh]">{children}</main>
           <Footer />
           <MiniCartDrawer />
+          <ScratchPopup />
         </UIProvider>
         <Script defer src="https://analytics.masterdecker.com/script.js" data-website-id="19f0f503-8b87-401e-8dd9-916ae1bd08c0" strategy="afterInteractive" />
         <Script src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`} strategy="afterInteractive" />

@@ -13,8 +13,26 @@ type State = { phase: "loading" | "hidden" | "ready" | "revealed"; pct: number |
 
 const CLEAR_TO_REVEAL = 0.45;
 
-export function ScratchCard({ className = "", compact = false }: { className?: string; compact?: boolean }) {
+export type ScratchPhase = State["phase"];
+
+export function ScratchCard({
+  className = "",
+  compact = false,
+  variant = "card",
+  onPhase,
+}: {
+  className?: string;
+  compact?: boolean;
+  /** "popup": no frame or footer link; the popup supplies both. */
+  variant?: "card" | "popup";
+  /** Tells a wrapper (the popup) when the card is hidden, ready or revealed. */
+  onPhase?: (phase: ScratchPhase, pct: number | null) => void;
+}) {
   const [s, setS] = useState<State>({ phase: "loading", pct: null });
+
+  useEffect(() => {
+    onPhase?.(s.phase, s.pct);
+  }, [s.phase, s.pct, onPhase]);
   const canvasRef = useRef<HTMLCanvasElement>(null);
   const wrapRef = useRef<HTMLDivElement>(null);
   const drawing = useRef(false);
@@ -121,6 +139,55 @@ export function ScratchCard({ className = "", compact = false }: { className?: s
 
   if (s.phase === "hidden" || s.phase === "loading") return null;
   const ends = s.endsLabel ?? "December 31";
+
+  if (variant === "popup") {
+    return (
+      <div className={className}>
+        <div ref={wrapRef} className="relative h-32 select-none overflow-hidden rounded-xl border-2 border-dashed border-amber-300 bg-gradient-to-br from-amber-50 via-white to-red-50">
+          <div className="absolute inset-0 flex flex-col items-center justify-center text-center">
+            {s.pct != null ? (
+              <>
+                <p className="text-5xl font-extrabold leading-none text-red-700">{s.pct}% OFF</p>
+                <p className="mt-1.5 text-sm font-medium text-emerald-800">any complete permanent lighting kit</p>
+              </>
+            ) : (
+              <p className="text-sm text-slate-400">…</p>
+            )}
+          </div>
+          {s.phase === "ready" && (
+            <canvas
+              ref={canvasRef}
+              className="absolute inset-0 h-full w-full cursor-grab touch-none"
+              onPointerDown={(e) => {
+                drawing.current = true;
+                last.current = null;
+                e.currentTarget.setPointerCapture(e.pointerId);
+                void claim();
+                scratch(point(e));
+              }}
+              onPointerMove={(e) => drawing.current && scratch(point(e))}
+              onPointerUp={() => {
+                drawing.current = false;
+                last.current = null;
+                checkCleared();
+              }}
+              onPointerCancel={() => {
+                drawing.current = false;
+                last.current = null;
+              }}
+            />
+          )}
+        </div>
+        {s.phase === "ready" ? (
+          <button type="button" onClick={() => void reveal()} className="mt-2 text-xs font-medium text-slate-500 underline underline-offset-2 hover:text-slate-700">
+            Can&rsquo;t scratch? Reveal my discount
+          </button>
+        ) : (
+          <p className="mt-2 text-xs text-slate-600">Locked in on this device until {ends}. Taken off automatically at checkout.</p>
+        )}
+      </div>
+    );
+  }
 
   return (
     <section
