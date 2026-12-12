@@ -1,16 +1,19 @@
 "use client";
 
-import { useState, useRef } from "react";
-import { Turnstile } from "@marsidev/react-turnstile";
-import { site } from "@/lib/site";
-import { PhoneIcon, MapPinIcon, CheckIcon } from "./icons";
+import { useId, useRef, useState } from "react";
+import { Turnstile, type TurnstileInstance } from "@marsidev/react-turnstile";
+import { pricing, site } from "@/lib/site";
+import { estimateFor, formatRange } from "@/lib/estimate";
+import { rememberLeadSubmitted, submitLead } from "@/lib/submitLead";
+import { trackEvent, trackLead } from "@/lib/track";
+import { PhoneIcon, CheckIcon } from "./icons";
 
 const services = [
   "New Installation",
-  "Repair Service",
   "Consultation",
-  "Maintenance",
   "Replace Existing Lights",
+  "Repair Service",
+  "Maintenance",
   "Other",
 ];
 
@@ -23,15 +26,31 @@ const heardOptions = [
   "Other",
 ];
 
+const footagePresets = [50, 100, 150, 200, 250, 300];
+const SLIDER_MAX = 400;
 const MAX_FILE_SIZE_MB = 10;
 
+type Channel = "phone" | "email";
+
+const inputClass =
+  "w-full min-h-12 px-4 py-3 rounded-sm border text-base outline-none transition bg-white/[0.04] border-white/20 text-white placeholder-white/50 focus:border-[var(--gold)] focus:ring-1 focus:ring-[var(--gold)]";
+const labelClass = "block text-[13px] font-medium mb-1.5 text-white/80";
+
+/**
+ * Instant price range + short lead form (one submit, one lead row).
+ * Required: name · phone or email · address or footage. Everything else is in
+ * the optional "Add details" disclosure of the same form.
+ */
 export function Contact() {
+  const uid = useId();
+  const [feet, setFeet] = useState<number>(pricing.defaultFeet);
+  const [feetTouched, setFeetTouched] = useState(false);
+  const [channel, setChannel] = useState<Channel>("phone");
   const [form, setForm] = useState({
-    first_name: "",
-    last_name: "",
-    email: "",
-    phone: "",
+    name: "",
+    contact: "",
     address: "",
+    other_contact: "",
     city: "",
     service: "",
     heard_about: "",
@@ -40,23 +59,35 @@ export function Contact() {
   });
   const [files, setFiles] = useState<File[]>([]);
   const [status, setStatus] = useState<"idle" | "sending" | "success" | "error">("idle");
-  const [errorMsg, setErrorMsg] = useState<string>("");
+  const [errorMsg, setErrorMsg] = useState("");
   const [token, setToken] = useState<string | null>(null);
+  const [submittedName, setSubmittedName] = useState("");
   const fileInputRef = useRef<HTMLInputElement>(null);
+  const turnstileRef = useRef<TurnstileInstance | undefined>(undefined);
   const loadedAt = useRef(Date.now());
+  const trackedEstimate = useRef(false);
+
+  const estimate = estimateFor(feet);
+  const fill = `${(Math.min(feet, SLIDER_MAX) - pricing.minFeet) / (SLIDER_MAX - pricing.minFeet) * 100}%`;
+
+  const touchFeet = (n: number) => {
+    setFeet(n);
+    setFeetTouched(true);
+    if (!trackedEstimate.current) {
+      trackedEstimate.current = true;
+      trackEvent("estimate-used");
+    }
+  };
 
   const handleChange = (
     e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement | HTMLSelectElement>
-  ) => {
-    setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
-  };
+  ) => setForm((prev) => ({ ...prev, [e.target.name]: e.target.value }));
 
   const handleFileChange = (e: React.ChangeEvent<HTMLInputElement>) => {
-    const selected = Array.from(e.target.files ?? []);
     const valid: File[] = [];
-    for (const f of selected) {
+    for (const f of Array.from(e.target.files ?? [])) {
       if (f.size > MAX_FILE_SIZE_MB * 1024 * 1024) {
-        setErrorMsg(`"${f.name}" is larger than ${MAX_FILE_SIZE_MB} MB. Please upload smaller photos.`);
+        setErrorMsg(`"${f.name}" is larger than ${MAX_FILE_SIZE_MB} MB.`);
         continue;
       }
       if (!f.type.startsWith("image/")) {
@@ -69,397 +100,399 @@ export function Contact() {
     if (valid.length) setErrorMsg("");
   };
 
-  const removeFile = (i: number) => {
-    setFiles((prev) => prev.filter((_, idx) => idx !== i));
-  };
-
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!token) { setErrorMsg("Please complete the captcha."); setStatus("error"); return; }
+    if (!token) {
+      setErrorMsg("Please complete the security check above the button.");
+      setStatus("error");
+      return;
+    }
     setStatus("sending");
     setErrorMsg("");
-    try {
-      const fd = new FormData();
-      Object.entries(form).forEach(([k, v]) => fd.append(k, v));
-      fd.append("_loaded", String(loadedAt.current));
-      fd.append("token", token);
-      files.forEach((f) => fd.append("photos", f));
 
-      const res = await fetch("/api/contact", { method: "POST", body: fd });
-      const data = await res.json().catch(() => ({}));
-      if (!res.ok) {
-        setErrorMsg(data.error || "Something went wrong. Please call us directly.");
-        setStatus("error");
-        return;
-      }
-      setStatus("success");
-      setForm({
-        first_name: "", last_name: "", email: "", phone: "",
-        address: "", city: "", service: "", heard_about: "",
-        message: "", website: "",
-      });
-      setFiles([]);
-      loadedAt.current = Date.now();
-    } catch {
-      setErrorMsg("Network error. Please try again or call us directly.");
+    // Respect what was typed even if the toggle was left on the other option.
+    const primaryIsEmail = channel === "email" || form.contact.includes("@");
+    const phone = primaryIsEmail ? form.other_contact : form.contact;
+    const email = primaryIsEmail ? form.contact : form.other_contact;
+
+    const fd = new FormData();
+    fd.append("lead_type", "estimate");
+    fd.append("name", form.name);
+    fd.append("phone", phone);
+    fd.append("email", email);
+    fd.append("address", form.address);
+    fd.append("city", form.city);
+    fd.append("service", form.service);
+    fd.append("heard_about", form.heard_about);
+    fd.append("message", form.message);
+    fd.append("website", form.website);
+    if (feetTouched) fd.append("footage", String(estimate.feet));
+    fd.append("_loaded", String(loadedAt.current));
+    fd.append("token", token);
+    files.forEach((f) => fd.append("photos", f));
+
+    const result = await submitLead(fd);
+    if (!result.ok) {
+      setErrorMsg(result.error);
       setStatus("error");
+      turnstileRef.current?.reset();
+      setToken(null);
+      return;
     }
+
+    trackLead("instant_estimate", feetTouched
+      ? { footage: estimate.feet, estimate_low: estimate.low, estimate_high: estimate.high }
+      : { footage: "not_provided" });
+    rememberLeadSubmitted();
+    setSubmittedName(form.name.trim().split(/\s+/)[0] || "");
+    setStatus("success");
+    setForm({ name: "", contact: "", address: "", other_contact: "", city: "", service: "", heard_about: "", message: "", website: "" });
+    setFiles([]);
+    setToken(null);
+    loadedAt.current = Date.now();
   };
 
-  const inputClass =
-    "w-full px-4 py-3 rounded-lg border text-sm outline-none focus:ring-2 focus:ring-[var(--gold)] transition bg-white/5 border-white/15 text-white placeholder-white/40";
-  const labelClass =
-    "block text-xs font-semibold uppercase tracking-wider mb-1.5 text-white/65";
+  const contactIsPhone = channel === "phone";
 
   return (
     <section
       id="contact"
-      className="relative py-20 lg:py-28"
+      className="relative py-20 lg:py-28 scroll-mt-16"
       style={{ backgroundColor: "var(--night-deep)" }}
     >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="grid lg:grid-cols-2 gap-12 lg:gap-16">
-          <div>
-            <p
-              className="text-xs font-bold uppercase tracking-[0.25em] mb-3"
-              style={{ color: "var(--gold-bright)" }}
-            >
-              Get In Touch
-            </p>
-            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-5 leading-tight">
-              Request Your{" "}
-              <span className="text-gradient-gold">Free Estimate</span>
-            </h2>
-            <p className="text-lg text-white/65 leading-relaxed mb-10">
-              Ready to light up your home year-round? Fill out the form and
-              we'll be in touch within 24 hours with your free, no-obligation
-              quote. Optional: attach a photo of your home and we can rough in
-              a quote before we visit.
-            </p>
+      <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-2xl mb-10 lg:mb-14">
+          <p className="eyebrow mb-4">Typical investment</p>
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white leading-[1.08] mb-4">
+            Your price range, <span className="text-gradient-gold">in a moment.</span>
+          </h2>
+          <p className="text-lg text-white/75 leading-relaxed">
+            Slide to the length of roofline you&apos;d like lit for a typical
+            installed investment. We confirm the exact figure after measuring
+            your home at a private design consultation.
+          </p>
+        </div>
 
-            <div className="space-y-5">
-              <a
-                href={site.phoneHref}
-                className="flex items-center gap-4 group min-h-11"
-              >
-                <div
-                  className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                  style={{
-                    background:
-                      "linear-gradient(135deg, var(--gold-bright), var(--amber))",
-                    color: "var(--night-deep)",
-                  }}
-                >
-                  <PhoneIcon />
-                </div>
-                <div>
-                  <p className="text-xs uppercase tracking-wider mb-0.5 text-white/45">
-                    Phone
-                  </p>
-                  <p className="font-semibold text-white group-hover:text-[var(--gold-bright)] transition">
-                    {site.phone}
-                  </p>
-                </div>
-              </a>
-
-              <div className="flex items-center gap-4 min-h-11">
-                <div
-                  className="w-12 h-12 rounded-xl flex items-center justify-center flex-shrink-0"
-                  style={{
-                    background:
-                      "linear-gradient(135deg, var(--gold-bright), var(--amber))",
-                    color: "var(--night-deep)",
-                  }}
-                >
-                  <MapPinIcon />
-                </div>
-                <div>
-                  <p className="text-xs uppercase tracking-wider mb-0.5 text-white/45">
-                    Service Area
-                  </p>
-                  <p className="font-semibold text-white">
-                    Burlington · Oakville · Halton Region
-                  </p>
-                </div>
+        <div className="grid lg:grid-cols-[1fr_1.1fr] gap-6 lg:gap-10 items-start">
+          {/* ── Estimator ─────────────────────────────── */}
+          <div
+            className="rounded-sm border p-6 sm:p-8"
+            style={{ backgroundColor: "var(--night)", borderColor: "var(--hairline)" }}
+          >
+            <div className="flex items-end justify-between gap-4 mb-1">
+              <label htmlFor={`${uid}-feet`} className="text-[13px] font-medium text-white/80">
+                Roofline to be lit
+              </label>
+              <div className="flex items-baseline gap-1.5">
+                <input
+                  type="number"
+                  inputMode="numeric"
+                  min={pricing.minFeet}
+                  max={pricing.maxFeet}
+                  step={5}
+                  value={feet}
+                  onChange={(e) => touchFeet(Number(e.target.value) || 0)}
+                  onBlur={() => setFeet(estimate.feet)}
+                  aria-label="Roofline length in feet"
+                  className="w-20 text-right bg-transparent border-b border-white/25 font-display text-3xl font-semibold text-white outline-none focus:border-[var(--gold)]"
+                />
+                <span className="text-white/70 text-sm">ft</span>
               </div>
             </div>
-
-            <div
-              className="mt-10 p-5 rounded-xl border"
-              style={{
-                borderColor: "rgba(245,194,107,0.2)",
-                backgroundColor: "rgba(245,194,107,0.05)",
-              }}
-            >
-              <p className="font-semibold mb-1 text-white">Hours of Operation</p>
-              <p className="text-sm text-white/65">Mon – Fri: 8:00 AM – 8:00 PM</p>
-              <p className="text-sm text-white/65">Saturday: 9:00 AM – 6:00 PM</p>
-              <p className="text-sm text-white/65">Sunday: 10:00 AM – 4:00 PM</p>
+            <input
+              id={`${uid}-feet`}
+              type="range"
+              className="hg-range"
+              min={pricing.minFeet}
+              max={SLIDER_MAX}
+              step={5}
+              value={Math.min(feet, SLIDER_MAX)}
+              onChange={(e) => touchFeet(Number(e.target.value))}
+              style={{ ["--fill" as string]: fill }}
+              aria-valuetext={`${feet} feet`}
+            />
+            <div className="flex flex-wrap gap-2 mt-2" role="group" aria-label="Common roofline lengths">
+              {footagePresets.map((p) => (
+                <button
+                  key={p}
+                  type="button"
+                  onClick={() => touchFeet(p)}
+                  aria-pressed={feetTouched && feet === p}
+                  className={`min-h-10 px-3.5 rounded-sm border text-sm transition ${
+                    feetTouched && feet === p
+                      ? "border-[var(--gold)] text-[var(--gold-bright)] bg-[rgba(217,192,141,0.1)]"
+                      : "border-white/20 text-white/75 hover:border-white/45"
+                  }`}
+                >
+                  {p} ft
+                </button>
+              ))}
             </div>
+
+            <div className="mt-8 pt-6 border-t" style={{ borderColor: "var(--hairline)" }} aria-live="polite">
+              <p className="text-[11px] font-semibold uppercase tracking-[0.24em] text-[var(--gold)] mb-2">
+                Typical investment · installed
+              </p>
+              <p className="font-display text-4xl sm:text-5xl font-semibold text-white leading-none">
+                {formatRange(estimate)}
+              </p>
+              <p className="text-sm text-white/70 mt-3">
+                CAD for about {estimate.feet} ft of permanent roofline lighting.
+              </p>
+            </div>
+
+            <p className="text-sm text-white/70 leading-relaxed mt-6">
+              A starting point, not a quote. Not sure of your footage? Leave it
+              — share your address and we&apos;ll measure for you.
+            </p>
           </div>
 
+          {/* ── Short lead form ───────────────────────── */}
           <div
-            className="rounded-2xl p-8 shadow-2xl border"
-            style={{
-              backgroundColor: "rgba(31,40,73,0.45)",
-              borderColor: "rgba(245,194,107,0.15)",
-            }}
+            className="rounded-sm border p-6 sm:p-8"
+            style={{ backgroundColor: "rgba(19,33,58,0.6)", borderColor: "var(--hairline)" }}
           >
             {status === "success" ? (
-              <div className="h-full flex flex-col items-center justify-center text-center py-12">
+              <div className="py-8 text-center" role="status">
                 <div
-                  className="w-16 h-16 rounded-full flex items-center justify-center mb-5 gold-glow"
-                  style={{
-                    background:
-                      "linear-gradient(135deg, var(--gold-bright), var(--amber))",
-                    color: "var(--night-deep)",
-                  }}
+                  className="w-14 h-14 mx-auto rounded-full flex items-center justify-center mb-5 border"
+                  style={{ borderColor: "var(--gold)", color: "var(--gold)" }}
                 >
-                  <CheckIcon className="w-8 h-8" />
+                  <CheckIcon className="w-7 h-7" />
                 </div>
-                <h3 className="font-display text-2xl font-extrabold text-white mb-2">
-                  Estimate Request Sent!
+                <h3 className="font-display text-3xl font-semibold text-white mb-3">
+                  Thank you{submittedName ? `, ${submittedName}` : ""}.
                 </h3>
-                <p className="text-sm text-white/65 mb-6 max-w-sm">
-                  Thanks — we'll get back to you within 24 hours with your free,
-                  no-obligation estimate.
+                <p className="text-white/75 max-w-sm mx-auto mb-6">
+                  Your request is with us. We&apos;ll be in touch within{" "}
+                  {site.responseTime} to arrange your private design consultation.
                 </p>
-                <button
-                  onClick={() => setStatus("idle")}
-                  className="px-6 py-2.5 rounded-full text-sm font-semibold text-[var(--night-deep)] bg-gradient-to-r from-[var(--gold-bright)] to-[var(--gold)] hover:from-[var(--gold)] hover:to-[var(--amber)] transition"
-                >
-                  Submit Another
-                </button>
+                <a href={site.phoneHref} className="btn-ghost">
+                  <PhoneIcon className="w-4 h-4" /> Prefer to talk now? {site.phone}
+                </a>
+                <div className="mt-6">
+                  <button
+                    type="button"
+                    onClick={() => setStatus("idle")}
+                    className="text-sm text-white/70 underline underline-offset-4 hover:text-white min-h-11"
+                  >
+                    Send another request
+                  </button>
+                </div>
               </div>
             ) : (
-              <form onSubmit={handleSubmit} className="space-y-4">
-                <h3 className="font-display text-xl font-bold text-white mb-2">
-                  Tell us about your project
-                </h3>
-                <p className="text-sm text-white/55 mb-5">
-                  We respond within 24 hours.
-                </p>
-
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className={labelClass}>First Name *</label>
-                    <input
-                      type="text" name="first_name" required
-                      autoComplete="given-name"
-                      value={form.first_name} onChange={handleChange}
-                      className={inputClass} placeholder="Jane"
-                    />
-                  </div>
-                  <div>
-                    <label className={labelClass}>Last Name *</label>
-                    <input
-                      type="text" name="last_name" required
-                      autoComplete="family-name"
-                      value={form.last_name} onChange={handleChange}
-                      className={inputClass} placeholder="Smith"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className={labelClass}>Email *</label>
-                    <input
-                      type="email" name="email" required
-                      autoComplete="email"
-                      value={form.email} onChange={handleChange}
-                      className={inputClass} placeholder="jane@email.com"
-                    />
-                  </div>
-                  <div>
-                    <label className={labelClass}>Phone *</label>
-                    <input
-                      type="tel" name="phone" required
-                      inputMode="tel" autoComplete="tel"
-                      value={form.phone} onChange={handleChange}
-                      className={inputClass} placeholder="(289) 000-0000"
-                    />
-                  </div>
-                </div>
-
-                <div className="grid grid-cols-2 gap-4">
-                  <div>
-                    <label className={labelClass}>Home Address</label>
-                    <input
-                      type="text" name="address"
-                      autoComplete="street-address"
-                      value={form.address} onChange={handleChange}
-                      className={inputClass} placeholder="123 Main St"
-                    />
-                  </div>
-                  <div>
-                    <label className={labelClass}>City</label>
-                    <input
-                      type="text" name="city"
-                      autoComplete="address-level2"
-                      value={form.city} onChange={handleChange}
-                      className={inputClass} placeholder="Burlington"
-                    />
-                  </div>
+              <form onSubmit={handleSubmit} className="space-y-5">
+                <div>
+                  <h3 className="font-display text-2xl sm:text-3xl font-semibold text-white">
+                    Request your private consultation
+                  </h3>
+                  <p className="text-sm text-white/70 mt-1.5">
+                    Three details. We reply within {site.responseTime}.
+                  </p>
                 </div>
 
                 <div>
-                  <label className={labelClass}>Service Type *</label>
-                  <select
-                    name="service" required
-                    value={form.service} onChange={handleChange}
-                    className={inputClass}
-                  >
-                    <option value="" className="bg-[var(--midnight)] text-white">
-                      Select a service…
-                    </option>
-                    {services.map((s) => (
-                      <option key={s} value={s} className="bg-[var(--midnight)] text-white">
-                        {s}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label className={labelClass}>How did you hear about us? <span className="opacity-50 normal-case font-normal">(optional)</span></label>
-                  <select
-                    name="heard_about"
-                    value={form.heard_about} onChange={handleChange}
-                    className={inputClass}
-                  >
-                    <option value="" className="bg-[var(--midnight)] text-white">
-                      Select an option…
-                    </option>
-                    {heardOptions.map((h) => (
-                      <option key={h} value={h} className="bg-[var(--midnight)] text-white">
-                        {h}
-                      </option>
-                    ))}
-                  </select>
-                </div>
-
-                <div>
-                  <label className={labelClass}>
-                    Photos of your home <span className="opacity-50 normal-case font-normal">(optional · up to 5)</span>
-                  </label>
-                  <div
-                    className="rounded-lg border border-dashed p-4 transition cursor-pointer hover:border-[var(--gold)]/60 hover:bg-white/[0.03]"
-                    style={{ borderColor: "rgba(255,255,255,0.2)" }}
-                    onClick={() => fileInputRef.current?.click()}
-                  >
-                    <input
-                      ref={fileInputRef}
-                      type="file"
-                      name="photos"
-                      accept="image/jpeg,image/png,image/webp,image/heic"
-                      multiple
-                      onChange={handleFileChange}
-                      className="hidden"
-                    />
-                    {files.length === 0 ? (
-                      <div className="text-center py-3">
-                        <svg className="w-7 h-7 mx-auto mb-2 text-white/40" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                        </svg>
-                        <p className="text-sm text-white/70">
-                          <span className="font-semibold text-[var(--gold-bright)]">Click to attach photos</span>
-                          {" "}or drop them here
-                        </p>
-                        <p className="text-xs text-white/40 mt-1">
-                          JPG, PNG, WebP — max {MAX_FILE_SIZE_MB} MB each
-                        </p>
-                      </div>
-                    ) : (
-                      <div className="space-y-2">
-                        {files.map((f, i) => (
-                          <div
-                            key={`${f.name}-${i}`}
-                            className="flex items-center justify-between gap-3 rounded-md bg-white/5 px-3 py-2 text-sm"
-                            onClick={(e) => e.stopPropagation()}
-                          >
-                            <span className="truncate text-white/80">{f.name}</span>
-                            <span className="text-xs text-white/40 flex-shrink-0">
-                              {(f.size / 1024 / 1024).toFixed(1)} MB
-                            </span>
-                            <button
-                              type="button"
-                              onClick={(e) => { e.stopPropagation(); removeFile(i); }}
-                              className="text-white/50 hover:text-red-400 transition flex-shrink-0"
-                              aria-label={`Remove ${f.name}`}
-                            >
-                              <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />
-                              </svg>
-                            </button>
-                          </div>
-                        ))}
-                        {files.length < 5 && (
-                          <p className="text-xs text-white/50 text-center pt-1">
-                            Click to add more
-                          </p>
-                        )}
-                      </div>
-                    )}
-                  </div>
-                </div>
-
-                <div>
-                  <label className={labelClass}>Project Details</label>
-                  <textarea
-                    name="message" rows={4}
-                    value={form.message} onChange={handleChange}
-                    className={`${inputClass} resize-none`}
-                    placeholder="Tell us about your home, what areas you want lit, or any questions…"
-                  />
-                </div>
-
-                <div
-                  aria-hidden="true"
-                  style={{
-                    position: "absolute", left: "-9999px", top: "-9999px",
-                    height: 0, overflow: "hidden",
-                  }}
-                >
-                  <label htmlFor="website">Website</label>
+                  <label htmlFor={`${uid}-name`} className={labelClass}>Your name</label>
                   <input
-                    type="text" id="website" name="website"
-                    autoComplete="off" tabIndex={-1}
-                    value={form.website} onChange={handleChange}
+                    id={`${uid}-name`}
+                    type="text"
+                    name="name"
+                    required
+                    minLength={2}
+                    autoComplete="name"
+                    value={form.name}
+                    onChange={handleChange}
+                    className={inputClass}
                   />
                 </div>
 
-                {status === "error" && (
-                  <p className="text-sm text-red-400 bg-red-500/10 border border-red-500/30 rounded-lg p-3">
-                    {errorMsg || "Something went wrong. Please call us directly."}
+                <div>
+                  <div className="flex items-center justify-between mb-1.5">
+                    <label htmlFor={`${uid}-contact`} className="text-[13px] font-medium text-white/80">
+                      Best way to reach you
+                    </label>
+                    <div className="inline-flex rounded-sm border border-white/20 p-0.5" role="group" aria-label="Contact method">
+                      {(["phone", "email"] as Channel[]).map((c) => (
+                        <button
+                          key={c}
+                          type="button"
+                          onClick={() => setChannel(c)}
+                          aria-pressed={channel === c}
+                          className={`min-h-9 px-3 text-[13px] rounded-sm transition ${
+                            channel === c ? "bg-[var(--gold)] text-[var(--night-deep)] font-semibold" : "text-white/75"
+                          }`}
+                        >
+                          {c === "phone" ? "Phone" : "Email"}
+                        </button>
+                      ))}
+                    </div>
+                  </div>
+                  <input
+                    id={`${uid}-contact`}
+                    key={channel}
+                    type={contactIsPhone ? "tel" : "email"}
+                    name="contact"
+                    required
+                    inputMode={contactIsPhone ? "tel" : "email"}
+                    autoComplete={contactIsPhone ? "tel" : "email"}
+                    placeholder={contactIsPhone ? "Mobile or home number" : "you@example.com"}
+                    value={form.contact}
+                    onChange={handleChange}
+                    className={inputClass}
+                  />
+                </div>
+
+                <div>
+                  <label htmlFor={`${uid}-address`} className={labelClass}>
+                    Home address{" "}
+                    <span className="text-white/65 font-normal">
+                      {feetTouched ? `(optional — we have your ${estimate.feet} ft)` : "(or set your footage)"}
+                    </span>
+                  </label>
+                  <input
+                    id={`${uid}-address`}
+                    type="text"
+                    name="address"
+                    required={!feetTouched}
+                    autoComplete="street-address"
+                    value={form.address}
+                    onChange={handleChange}
+                    className={inputClass}
+                  />
+                </div>
+
+                <details className="group rounded-sm border border-white/15">
+                  <summary className="flex items-center justify-between cursor-pointer list-none min-h-12 px-4 text-sm text-white/85 [&::-webkit-details-marker]:hidden">
+                    Add details <span className="text-white/65">(optional)</span>
+                    <span aria-hidden className="ml-auto pl-3 text-[var(--gold)] transition group-open:rotate-45 text-xl leading-none">+</span>
+                  </summary>
+                  <div className="px-4 pb-5 pt-1 space-y-4">
+                    <div className="grid sm:grid-cols-2 gap-4">
+                      <div>
+                        <label htmlFor={`${uid}-other`} className={labelClass}>
+                          {contactIsPhone ? "Email" : "Phone"}
+                        </label>
+                        <input
+                          id={`${uid}-other`}
+                          key={`other-${channel}`}
+                          type={contactIsPhone ? "email" : "tel"}
+                          name="other_contact"
+                          inputMode={contactIsPhone ? "email" : "tel"}
+                          autoComplete={contactIsPhone ? "email" : "tel"}
+                          value={form.other_contact}
+                          onChange={handleChange}
+                          className={inputClass}
+                        />
+                      </div>
+                      <div>
+                        <label htmlFor={`${uid}-city`} className={labelClass}>City</label>
+                        <select id={`${uid}-city`} name="city" value={form.city} onChange={handleChange} className={inputClass}>
+                          <option value="" className="bg-[var(--night)]">Select…</option>
+                          {site.serviceAreas.map((c) => (
+                            <option key={c} value={c} className="bg-[var(--night)]">{c}</option>
+                          ))}
+                          <option value="Other" className="bg-[var(--night)]">Other</option>
+                        </select>
+                      </div>
+                    </div>
+                    <div className="grid sm:grid-cols-2 gap-4">
+                      <div>
+                        <label htmlFor={`${uid}-service`} className={labelClass}>I&apos;m interested in</label>
+                        <select id={`${uid}-service`} name="service" value={form.service} onChange={handleChange} className={inputClass}>
+                          <option value="" className="bg-[var(--night)]">Select…</option>
+                          {services.map((s) => (
+                            <option key={s} value={s} className="bg-[var(--night)]">{s}</option>
+                          ))}
+                        </select>
+                      </div>
+                      <div>
+                        <label htmlFor={`${uid}-heard`} className={labelClass}>How did you hear about us?</label>
+                        <select id={`${uid}-heard`} name="heard_about" value={form.heard_about} onChange={handleChange} className={inputClass}>
+                          <option value="" className="bg-[var(--night)]">Select…</option>
+                          {heardOptions.map((h) => (
+                            <option key={h} value={h} className="bg-[var(--night)]">{h}</option>
+                          ))}
+                        </select>
+                      </div>
+                    </div>
+                    <div>
+                      <label htmlFor={`${uid}-message`} className={labelClass}>Anything we should know?</label>
+                      <textarea
+                        id={`${uid}-message`}
+                        name="message"
+                        rows={3}
+                        value={form.message}
+                        onChange={handleChange}
+                        className={`${inputClass} resize-none`}
+                        placeholder="Stonework or features to highlight, timing, gate code…"
+                      />
+                    </div>
+                    <div>
+                      <span className={labelClass}>Photos of your home <span className="text-white/65 font-normal">(up to 5)</span></span>
+                      <input
+                        ref={fileInputRef}
+                        type="file"
+                        accept="image/jpeg,image/png,image/webp,image/heic"
+                        multiple
+                        onChange={handleFileChange}
+                        className="sr-only"
+                        id={`${uid}-photos`}
+                      />
+                      <label
+                        htmlFor={`${uid}-photos`}
+                        className="flex items-center justify-center min-h-12 rounded-sm border border-dashed border-white/25 text-sm text-white/80 cursor-pointer hover:border-[var(--gold)]"
+                      >
+                        {files.length ? `Add more (${files.length}/5 attached)` : "Attach photos"}
+                      </label>
+                      {files.length > 0 && (
+                        <ul className="mt-2 space-y-1.5">
+                          {files.map((f, i) => (
+                            <li key={`${f.name}-${i}`} className="flex items-center justify-between gap-3 text-sm text-white/80 bg-white/[0.04] px-3 py-2 rounded-sm">
+                              <span className="truncate">{f.name}</span>
+                              <button
+                                type="button"
+                                onClick={() => setFiles((prev) => prev.filter((_, idx) => idx !== i))}
+                                className="text-white/70 hover:text-white min-h-8 px-1"
+                                aria-label={`Remove ${f.name}`}
+                              >
+                                ×
+                              </button>
+                            </li>
+                          ))}
+                        </ul>
+                      )}
+                    </div>
+                  </div>
+                </details>
+
+                {/* Honeypot */}
+                <div aria-hidden="true" style={{ position: "absolute", left: "-9999px", top: "-9999px", height: 0, overflow: "hidden" }}>
+                  <label htmlFor={`${uid}-website`}>Website</label>
+                  <input type="text" id={`${uid}-website`} name="website" autoComplete="off" tabIndex={-1} value={form.website} onChange={handleChange} />
+                </div>
+
+                {status === "error" && errorMsg && (
+                  <p role="alert" className="text-sm text-[#FFD2CC] bg-[rgba(220,80,60,0.12)] border border-[rgba(220,80,60,0.4)] rounded-sm p-3">
+                    {errorMsg}
                   </p>
                 )}
 
                 <Turnstile
+                  ref={turnstileRef}
                   siteKey={process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY ?? "1x00000000000000000000AA"}
                   onSuccess={setToken}
+                  onExpire={() => setToken(null)}
+                  options={{ theme: "dark" }}
                 />
 
-                <button
-                  type="submit"
-                  disabled={status === "sending" || !token}
-                  className="w-full py-4 rounded-full font-semibold text-[var(--night-deep)] bg-gradient-to-r from-[var(--gold-bright)] to-[var(--gold)] hover:from-[var(--gold)] hover:to-[var(--amber)] transition-all hover:scale-[1.01] hover:shadow-[0_10px_30px_rgba(245,194,107,0.4)] disabled:opacity-60 disabled:cursor-not-allowed min-h-11 flex items-center justify-center gap-2"
-                >
-                  {status === "sending" ? (
-                    <>
-                      <svg className="w-4 h-4 animate-spin" viewBox="0 0 24 24" fill="none">
-                        <circle cx="12" cy="12" r="10" stroke="currentColor" strokeWidth="3" opacity="0.25" />
-                        <path d="M12 2a10 10 0 0110 10" stroke="currentColor" strokeWidth="3" strokeLinecap="round" />
-                      </svg>
-                      Sending…
-                    </>
-                  ) : (
-                    "Send My Free Estimate Request"
-                  )}
+                <button type="submit" disabled={status === "sending" || !token} className="btn-primary w-full min-h-12 text-base">
+                  {status === "sending" ? "Sending…" : feetTouched ? "Send my estimate request" : "Request my consultation"}
                 </button>
 
-                <p className="text-xs text-center text-white/45">
-                  No obligation. We'll get back to you within 24 hours.
+                <p className="text-xs text-center text-white/65">
+                  {feetTouched
+                    ? `Your ${formatRange(estimate)} estimate for ${estimate.feet} ft is included. No obligation.`
+                    : "No obligation. Your details are used only to reply to you."}
                 </p>
               </form>
             )}

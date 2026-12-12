@@ -5,12 +5,32 @@ import { notFound } from "next/navigation";
 import Script from "next/script";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { CtaBand } from "@/components/CtaBand";
 import { getPostBySlug, posts } from "@/content/blog";
 import { site } from "@/lib/site";
 
 export const revalidate = 3600;
+
+/** Makes any mention of the business phone number in article copy click-to-call. */
+function withPhoneLinks(text: string) {
+  const parts = text.split(site.phone);
+  if (parts.length === 1) return text;
+  return parts.flatMap((part, i) =>
+    i === 0
+      ? [part]
+      : [
+          <a
+            key={`tel-${i}`}
+            href={site.phoneHref}
+            className="underline underline-offset-2 hover:text-white"
+            style={{ color: "var(--gold-bright)" }}
+          >
+            {site.phone}
+          </a>,
+          part,
+        ]
+  );
+}
 
 export async function generateStaticParams() {
   return posts.map((p) => ({ slug: p.slug }));
@@ -113,7 +133,7 @@ export default async function BlogPost({
           className="pt-32 pb-12 lg:pt-40"
           style={{
             background:
-              "radial-gradient(ellipse at top, rgba(31,40,73,0.6) 0%, rgba(5,8,22,1) 70%)",
+              "radial-gradient(ellipse at top, rgba(29,46,74,0.6) 0%, rgba(10,18,32,1) 70%)",
           }}
         >
           <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -128,17 +148,17 @@ export default async function BlogPost({
             </Link>
             <div className="flex items-center gap-3 text-xs mb-4">
               <span
-                className="px-2.5 py-1 rounded-full font-semibold"
+                className="px-2.5 py-1 rounded-sm font-semibold"
                 style={{
-                  backgroundColor: "rgba(245,194,107,0.12)",
+                  backgroundColor: "rgba(217,192,141,0.12)",
                   color: "var(--gold-bright)",
                 }}
               >
                 {post.category}
               </span>
-              <span className="text-white/40">{post.readMinutes} min read</span>
-              <span className="text-white/40">·</span>
-              <time className="text-white/40">
+              <span className="text-white/65">{post.readMinutes} min read</span>
+              <span className="text-white/65">·</span>
+              <time className="text-white/65">
                 {new Date(post.publishedAt).toLocaleDateString("en-CA", {
                   year: "numeric",
                   month: "long",
@@ -146,7 +166,7 @@ export default async function BlogPost({
                 })}
               </time>
             </div>
-            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+            <h1 className="font-display text-3xl sm:text-4xl lg:text-5xl font-semibold text-white leading-tight">
               {post.title}
             </h1>
             <p className="mt-5 text-lg text-white/70 leading-relaxed">
@@ -154,7 +174,7 @@ export default async function BlogPost({
             </p>
 
             {post.hero && (
-              <div className="relative mt-10 aspect-[16/9] rounded-2xl overflow-hidden shadow-2xl">
+              <div className="relative mt-10 aspect-[16/9] rounded-md overflow-hidden shadow-2xl">
                 <Image
                   src={post.hero.src}
                   alt={post.hero.alt}
@@ -176,12 +196,12 @@ export default async function BlogPost({
             <div className="prose-content space-y-5 text-white/80 text-[17px] leading-[1.75]">
               {post.sections.map((s, i) => {
                 if (s.type === "p")
-                  return <p key={i}>{s.text}</p>;
+                  return <p key={i}>{withPhoneLinks(s.text)}</p>;
                 if (s.type === "h2")
                   return (
                     <h2
                       key={i}
-                      className="font-display text-2xl lg:text-3xl font-extrabold text-white pt-6 leading-tight"
+                      className="font-display text-2xl lg:text-3xl font-semibold text-white pt-6 leading-tight"
                     >
                       {s.text}
                     </h2>
@@ -190,7 +210,7 @@ export default async function BlogPost({
                   return (
                     <h3
                       key={i}
-                      className="font-display text-xl font-bold text-white pt-3"
+                      className="font-display text-xl font-semibold text-white pt-3"
                       style={{ color: "var(--gold-bright)" }}
                     >
                       {s.text}
@@ -214,14 +234,14 @@ export default async function BlogPost({
                   return (
                     <aside
                       key={i}
-                      className="my-7 p-5 rounded-xl border-l-4"
+                      className="my-7 p-5 rounded-md border-l-4"
                       style={{
                         background:
-                          "linear-gradient(135deg, rgba(245,194,107,0.08), rgba(232,163,61,0.03))",
+                          "linear-gradient(135deg, rgba(217,192,141,0.08), rgba(184,149,90,0.03))",
                         borderColor: "var(--gold-bright)",
                       }}
                     >
-                      <p className="text-white/90 font-medium leading-relaxed">{s.text}</p>
+                      <p className="text-white/90 font-medium leading-relaxed">{withPhoneLinks(s.text)}</p>
                     </aside>
                   );
                 return null;
@@ -241,13 +261,13 @@ export default async function BlogPost({
                     <Link
                       key={p.slug}
                       href={`/blog/${p.slug}`}
-                      className="block p-5 rounded-xl border hover:border-[var(--gold)]/40 transition"
+                      className="block p-5 rounded-md border hover:border-[var(--gold)]/40 transition"
                       style={{
                         backgroundColor: "rgba(255,255,255,0.025)",
                         borderColor: "rgba(255,255,255,0.08)",
                       }}
                     >
-                      <h3 className="font-display font-bold text-white mb-1 leading-snug">
+                      <h3 className="font-display font-semibold text-white mb-1 leading-snug">
                         {p.title}
                       </h3>
                       <p className="text-sm text-white/55 line-clamp-2">{p.excerpt}</p>
@@ -261,7 +281,6 @@ export default async function BlogPost({
 
         <CtaBand />
         <Footer />
-        <CallNowFab />
       </main>
     </>
   );

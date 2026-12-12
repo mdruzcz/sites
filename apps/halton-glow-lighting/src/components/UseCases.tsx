@@ -34,7 +34,7 @@ export function UseCases() {
           >
             Built For Modern Homes
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-4 leading-tight">
             One System.{" "}
             <span className="text-gradient-gold">Every Occasion.</span>
           </h2>
@@ -48,20 +48,20 @@ export function UseCases() {
           {cases.map((c, i) => (
             <div
               key={c.title}
-              className="p-7 rounded-2xl border relative overflow-hidden"
+              className="p-7 rounded-md border relative overflow-hidden"
               style={{
                 backgroundColor: "rgba(255,255,255,0.025)",
                 borderColor: "rgba(255,255,255,0.08)",
               }}
             >
               <span
-                className="absolute -top-3 -right-3 font-display text-7xl font-extrabold opacity-10"
+                className="absolute -top-3 -right-3 font-display text-7xl font-semibold opacity-10"
                 style={{ color: "var(--gold-bright)" }}
                 aria-hidden
               >
                 {String(i + 1).padStart(2, "0")}
               </span>
-              <h3 className="relative font-display text-lg font-bold text-white mb-3">
+              <h3 className="relative font-display text-lg font-semibold text-white mb-3">
                 {c.title}
               </h3>
               <p className="relative text-sm text-white/60 leading-relaxed">

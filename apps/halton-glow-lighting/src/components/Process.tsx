@@ -1,8 +1,8 @@
 const steps = [
   {
     number: "01",
-    title: "Site Visit & Measurements",
-    desc: "We come to your home, confirm every measurement, and design a layout that frames your home's best features.",
+    title: "Private Design Consultation",
+    desc: "We visit your home, confirm every measurement, and design a layout that frames your home's best architectural features.",
   },
   {
     number: "02",
@@ -31,13 +31,13 @@ export function Process() {
           >
             How It Works
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
-            Simple. Stress-Free.{" "}
-            <span className="text-gradient-gold">Done in a Day.</span>
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-4 leading-tight">
+            A considered process,{" "}
+            <span className="text-gradient-gold">handled for you.</span>
           </h2>
           <p className="text-lg text-white/65">
-            From the first consultation to the final smart-app pairing, we make
-            the whole experience effortless.
+            From the first walk-through to the final app pairing, every detail
+            is looked after for you.
           </p>
         </div>
 
@@ -46,7 +46,7 @@ export function Process() {
             className="hidden md:block absolute top-12 left-[16%] right-[16%] h-px"
             style={{
               background:
-                "linear-gradient(90deg, transparent, rgba(245,194,107,0.4), transparent)",
+                "linear-gradient(90deg, transparent, rgba(217,192,141,0.4), transparent)",
             }}
             aria-hidden
           />
@@ -54,29 +54,22 @@ export function Process() {
           {steps.map((s) => (
             <div
               key={s.number}
-              className="relative p-7 rounded-2xl border text-center md:text-left"
+              className="relative p-7 rounded-md border text-center md:text-left"
               style={{
                 backgroundColor: "rgba(255,255,255,0.03)",
                 borderColor: "rgba(255,255,255,0.08)",
               }}
             >
               <div
-                className="w-14 h-14 rounded-full mx-auto md:mx-0 mb-5 flex items-center justify-center font-display text-xl font-extrabold relative"
+                className="w-14 h-14 rounded-full mx-auto md:mx-0 mb-5 flex items-center justify-center font-display text-2xl font-semibold relative border"
                 style={{
-                  background:
-                    "linear-gradient(135deg, var(--gold-bright), var(--amber))",
-                  color: "var(--night-deep)",
+                  borderColor: "var(--gold)",
+                  color: "var(--gold)",
                 }}
               >
                 {s.number}
-                <span
-                  className="absolute inset-0 rounded-full animate-pulse-glow"
-                  style={{
-                    boxShadow: "0 0 20px rgba(245,194,107,0.4)",
-                  }}
-                />
               </div>
-              <h3 className="font-display text-xl font-bold text-white mb-3">
+              <h3 className="font-display text-xl font-semibold text-white mb-3">
                 {s.title}
               </h3>
               <p className="text-sm text-white/60 leading-relaxed">{s.desc}</p>

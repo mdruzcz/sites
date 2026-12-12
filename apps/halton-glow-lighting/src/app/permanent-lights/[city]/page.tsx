@@ -12,13 +12,12 @@ import { ColorShowcase } from "@/components/ColorShowcase";
 import { Process } from "@/components/Process";
 import { Gallery } from "@/components/Gallery";
 import { UseCases } from "@/components/UseCases";
-import { Testimonials } from "@/components/Testimonials";
+import { Reviews } from "@/components/Reviews";
 import { OtherCitiesNav } from "@/components/OtherCitiesNav";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
 import { CtaBand } from "@/components/CtaBand";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 
 export const revalidate = 3600;
 
@@ -142,13 +141,12 @@ export default async function CityPage({
         <Process />
         <Gallery />
         <UseCases />
-        <Testimonials />
+        <Reviews />
         <OtherCitiesNav currentSlug={city.slug} />
         <FAQ />
         <Contact />
         <CtaBand />
         <Footer />
-        <CallNowFab />
       </main>
     </>
   );

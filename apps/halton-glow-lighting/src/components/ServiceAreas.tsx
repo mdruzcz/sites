@@ -17,7 +17,7 @@ export function ServiceAreas() {
           >
             Service Areas
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-4 leading-tight">
             Proudly Serving{" "}
             <span className="text-gradient-gold">Halton Region</span>
           </h2>
@@ -32,7 +32,7 @@ export function ServiceAreas() {
             <Link
               key={c.slug}
               href={`/permanent-lights/${c.slug}`}
-              className="group p-7 rounded-2xl border transition-all hover:translate-y-[-2px] hover:border-[var(--gold)]/40"
+              className="group p-7 rounded-md border transition-all hover:translate-y-[-2px] hover:border-[var(--gold)]/40"
               style={{
                 backgroundColor: "rgba(255,255,255,0.03)",
                 borderColor: "rgba(255,255,255,0.08)",
@@ -43,7 +43,7 @@ export function ServiceAreas() {
                 style={{ color: "var(--gold-bright)" }}
               >
                 <MapPinIcon />
-                <h3 className="font-display text-2xl font-bold">{c.name}</h3>
+                <h3 className="font-display text-2xl font-semibold">{c.name}</h3>
               </div>
               <p className="text-sm text-white/60 leading-relaxed mb-5">
                 {c.description}
@@ -52,11 +52,11 @@ export function ServiceAreas() {
                 {c.neighbourhoods.slice(0, 4).map((n) => (
                   <span
                     key={n}
-                    className="text-xs px-3 py-1 rounded-full"
+                    className="text-xs px-3 py-1 rounded-sm"
                     style={{
-                      backgroundColor: "rgba(245,194,107,0.08)",
+                      backgroundColor: "rgba(217,192,141,0.08)",
                       color: "var(--gold-bright)",
-                      border: "1px solid rgba(245,194,107,0.18)",
+                      border: "1px solid rgba(217,192,141,0.18)",
                     }}
                   >
                     {n}

@@ -1,6 +1,9 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import Script from "next/script";
-import { Inter, Poppins } from "next/font/google";
+import { Inter, Cormorant_Garamond } from "next/font/google";
+import { site } from "@/lib/site";
+import { MobileActionBar } from "@/components/MobileActionBar";
+import { ConsultationPopup } from "@/components/ConsultationPopup";
 import "./globals.css";
 
 const inter = Inter({
@@ -9,12 +12,18 @@ const inter = Inter({
   display: "swap",
 });
 
-const poppins = Poppins({
+const serif = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
-  variable: "--font-poppins",
+  weight: ["500", "600", "700"],
+  style: ["normal", "italic"],
+  variable: "--font-serif",
   display: "swap",
 });
+
+export const viewport: Viewport = {
+  themeColor: "#0A1220",
+  viewportFit: "cover",
+};
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://haltonglowlighting.ca"),
@@ -66,8 +75,23 @@ export default function RootLayout({
   children: React.ReactNode;
 }) {
   return (
-    <html lang="en" className={`${inter.variable} ${poppins.variable}`}>
-      <body>{children}        <Script defer src="https://analytics.masterdecker.com/script.js" data-website-id="7f40596a-3648-4415-b012-3ba8dd50c235" strategy="afterInteractive" />
+    <html lang="en" className={`${inter.variable} ${serif.variable}`}>
+      <body>
+        {children}
+        <MobileActionBar />
+        <ConsultationPopup />
+        {/* Google tag (gtag.js) — Google Ads */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${site.googleAdsId}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-ads-gtag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${site.googleAdsId}');`}
+        </Script>
+        <Script defer src="https://analytics.masterdecker.com/script.js" data-website-id="7f40596a-3648-4415-b012-3ba8dd50c235" strategy="afterInteractive" />
       </body>
     </html>
   );

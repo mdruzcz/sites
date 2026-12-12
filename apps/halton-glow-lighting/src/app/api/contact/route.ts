@@ -1,12 +1,23 @@
 import { NextRequest, NextResponse } from "next/server";
+import { estimateFor, formatRange } from "@/lib/estimate";
+import { MARKETING_CONSENT_TEXT } from "@/lib/consent";
 
 /**
  * POST /api/contact
  *
  * Accepts multipart/form-data with fields:
- *   first_name, last_name, email, phone, address, city, service,
+ *   name (or first_name + last_name), email, phone, address, city, service,
  *   heard_about, message, website (honeypot), _loaded (page-load ms),
- *   photos[] (0–5 image files, ≤10MB each)
+ *   photos[] (0–5 image files, ≤10MB each), token (Turnstile)
+ *   lead_type: "estimate" (default) | "consultation"
+ *   footage: roofline feet from the instant estimator (optional)
+ *   marketing_consent: "yes" when the CASL checkbox was ticked (popup)
+ *
+ * Validation (short form):
+ *   estimate      → name + (phone or email) + (address or footage)
+ *   consultation  → email
+ * The instant estimate and consent are written into `message` so they reach
+ * the same single row in halton_glow_quote_requests (no extra columns needed).
  *
  * Spam protection:
  * 1. Honeypot "website" field — silent 200 if filled.
@@ -33,6 +44,14 @@ type Lead = {
   heard_about: string;
   message: string;
 };
+
+function escapeHtml(v: string): string {
+  return v
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;")
+    .replace(/"/g, "&quot;");
+}
 
 function pickString(form: FormData, key: string): string {
   const v = form.get(key);
@@ -77,7 +96,8 @@ async function sendEmailViaResend(lead: Lead, photoUrls: string[]): Promise<void
   }
 
   const fullName = `${lead.first_name} ${lead.last_name}`.trim();
-  const subject = `Halton Glow Lead: ${lead.service || "Estimate"} — ${fullName}`;
+  const subject = `Halton Glow Lead: ${lead.service || "Estimate"} — ${fullName || lead.email || lead.phone}`;
+  const e = (v: string) => escapeHtml(v);
 
   const photoHtml = photoUrls.length
     ? `<p style="margin-top:16px;"><strong>Customer-provided photos (${photoUrls.length}):</strong></p>
@@ -97,16 +117,16 @@ async function sendEmailViaResend(lead: Lead, photoUrls: string[]): Promise<void
   const html = `
     <h2 style="font-family:sans-serif;color:#0A0E1F;">New Halton Glow Quote Request</h2>
     <table style="font-family:sans-serif;font-size:14px;line-height:1.6;color:#333;border-collapse:collapse;">
-      <tr><td style="padding-right:10px;"><strong>Name:</strong></td><td>${fullName}</td></tr>
-      <tr><td style="padding-right:10px;"><strong>Phone:</strong></td><td><a href="tel:${lead.phone}">${lead.phone}</a></td></tr>
-      <tr><td style="padding-right:10px;"><strong>Email:</strong></td><td><a href="mailto:${lead.email}">${lead.email}</a></td></tr>
-      <tr><td style="padding-right:10px;"><strong>Address:</strong></td><td>${lead.address || "—"}</td></tr>
-      <tr><td style="padding-right:10px;"><strong>City:</strong></td><td>${lead.city || "—"}</td></tr>
-      <tr><td style="padding-right:10px;"><strong>Service:</strong></td><td>${lead.service}</td></tr>
-      <tr><td style="padding-right:10px;"><strong>Heard via:</strong></td><td>${lead.heard_about || "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Name:</strong></td><td>${e(fullName) || "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Phone:</strong></td><td>${lead.phone ? `<a href="tel:${e(lead.phone)}">${e(lead.phone)}</a>` : "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Email:</strong></td><td>${lead.email ? `<a href="mailto:${e(lead.email)}">${e(lead.email)}</a>` : "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Address:</strong></td><td>${e(lead.address) || "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>City:</strong></td><td>${e(lead.city) || "—"}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Service:</strong></td><td>${e(lead.service)}</td></tr>
+      <tr><td style="padding-right:10px;"><strong>Heard via:</strong></td><td>${e(lead.heard_about) || "—"}</td></tr>
     </table>
     <p style="font-family:sans-serif;font-size:14px;line-height:1.6;color:#333;margin-top:14px;">
-      <strong>Message:</strong><br/>${(lead.message || "None").replace(/\n/g, "<br/>")}
+      <strong>Message:</strong><br/>${e(lead.message || "None").replace(/\n/g, "<br/>")}
     </p>
     ${photoHtml}
   `;
@@ -149,27 +169,78 @@ export async function POST(req: NextRequest) {
     }
   }
 
-  const lead: Lead = {
-    first_name: pickString(form, "first_name"),
-    last_name: pickString(form, "last_name"),
-    email: pickString(form, "email"),
-    phone: pickString(form, "phone"),
-    address: pickString(form, "address"),
-    city: pickString(form, "city"),
-    service: pickString(form, "service"),
-    heard_about: pickString(form, "heard_about"),
-    message: pickString(form, "message"),
-  };
+  const leadType = pickString(form, "lead_type") === "consultation" ? "consultation" : "estimate";
+
+  // Name: single "name" field (short form) or legacy first_name/last_name.
+  const fullNameInput = pickString(form, "name").replace(/\s+/g, " ");
+  let first_name = pickString(form, "first_name");
+  let last_name = pickString(form, "last_name");
+  if (fullNameInput && !first_name) {
+    const [first, ...rest] = fullNameInput.split(" ");
+    first_name = first;
+    last_name = rest.join(" ");
+  }
+
+  const email = pickString(form, "email");
+  const phone = pickString(form, "phone");
+  const address = pickString(form, "address");
+
+  const footageRaw = Number(pickString(form, "footage"));
+  const estimate = Number.isFinite(footageRaw) && footageRaw > 0 ? estimateFor(footageRaw) : null;
+
+  const consent = pickString(form, "marketing_consent") === "yes";
+
+  const emailValid = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email);
+  const phoneValid = phone.replace(/\D/g, "").length >= 7;
 
   const errors: string[] = [];
-  if (lead.first_name.length < 2) errors.push("First name is required.");
-  if (lead.last_name.length < 2) errors.push("Last name is required.");
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(lead.email)) errors.push("Valid email is required.");
-  if (lead.phone.length < 7) errors.push("Phone is required.");
-  if (!lead.service) errors.push("Select a service.");
+  if (email && !emailValid) errors.push("Please check your email address.");
+  if (phone && !phoneValid) errors.push("Please check your phone number.");
+  if (leadType === "consultation") {
+    if (!email) errors.push("Your email is required.");
+  } else {
+    if (`${first_name} ${last_name}`.trim().length < 2) errors.push("Your name is required.");
+    if (!email && !phone) errors.push("Please add a phone number or email so we can reach you.");
+    if (!address && !estimate) errors.push("Please add your address or roofline footage.");
+  }
   if (errors.length) {
     return NextResponse.json({ error: errors.join(" ") }, { status: 400 });
   }
+
+  // Everything the CRM needs lands in the one `message` column of the one row.
+  const notes: string[] = [];
+  if (leadType === "consultation") {
+    notes.push("[Source: website popup — private design consultation / spring install planning]");
+    notes.push(
+      consent
+        ? `Email marketing consent (CASL): YES — box ticked ${new Date().toISOString()}. Consent text: "${MARKETING_CONSENT_TEXT}"`
+        : "Email marketing consent (CASL): NOT given — reply to the consultation request only."
+    );
+  } else {
+    notes.push("[Source: website instant estimate]");
+    notes.push(
+      estimate
+        ? `Roofline footage (customer-entered): ${estimate.feet} ft — typical investment shown: ${formatRange(estimate)} CAD installed`
+        : "Roofline footage: not provided — measure from the address."
+    );
+  }
+  const customerMessage = pickString(form, "message");
+  if (customerMessage) notes.push("", "Customer notes:", customerMessage);
+
+  const defaultService =
+    leadType === "consultation" ? "Design Consultation (popup)" : "Instant Price Estimate";
+
+  const lead: Lead = {
+    first_name,
+    last_name,
+    email,
+    phone,
+    address,
+    city: pickString(form, "city"),
+    service: pickString(form, "service") || defaultService,
+    heard_about: pickString(form, "heard_about"),
+    message: notes.join("\n"),
+  };
 
   const token = pickString(form, "token");
   if (!token) {

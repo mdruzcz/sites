@@ -13,7 +13,7 @@ export function Footer() {
       className="border-t"
       style={{
         backgroundColor: "var(--night-deep)",
-        borderColor: "rgba(245,194,107,0.1)",
+        borderColor: "rgba(217,192,141,0.1)",
       }}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14">
@@ -100,7 +100,7 @@ export function Footer() {
                 <span>Burlington & Oakville, ON</span>
               </li>
             </ul>
-            <div className="mt-5 text-xs text-white/35">
+            <div className="mt-5 text-xs text-white/65">
               <p>Mon – Fri: 8 AM – 8 PM</p>
               <p>Sat: 9 AM – 6 PM · Sun: 10 AM – 4 PM</p>
             </div>
@@ -111,10 +111,10 @@ export function Footer() {
           className="border-t pt-8 flex flex-col sm:flex-row items-center justify-between gap-4"
           style={{ borderColor: "rgba(255,255,255,0.05)" }}
         >
-          <p className="text-xs text-white/35">
+          <p className="text-xs text-white/65">
             © {new Date().getFullYear()} {site.name}. All rights reserved.
           </p>
-          <p className="text-xs text-white/30">
+          <p className="text-xs text-white/65">
             Permanent Outdoor LED Lighting · Burlington · Oakville · Halton Region
           </p>
         </div>

@@ -58,7 +58,7 @@ export function FAQ() {
           >
             Got Questions?
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white leading-tight">
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white leading-tight">
             Frequently Asked{" "}
             <span className="text-gradient-gold">Questions</span>
           </h2>
@@ -68,11 +68,11 @@ export function FAQ() {
           {faqs.map((faq, i) => (
             <div
               key={i}
-              className="rounded-xl border overflow-hidden"
+              className="rounded-md border overflow-hidden"
               style={{
                 borderColor: "rgba(255,255,255,0.08)",
                 backgroundColor:
-                  open === i ? "rgba(245,194,107,0.05)" : "rgba(255,255,255,0.025)",
+                  open === i ? "rgba(217,192,141,0.05)" : "rgba(255,255,255,0.025)",
               }}
             >
               <button

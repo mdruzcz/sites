@@ -15,13 +15,13 @@ export function SmartControl() {
         className="absolute inset-0"
         style={{
           background:
-            "linear-gradient(180deg, #050816 0%, #0A0E1F 50%, #050816 100%)",
+            "linear-gradient(180deg, #0A1220 0%, #0F1A2C 50%, #0A1220 100%)",
         }}
       />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div className="order-2 lg:order-1">
-            <div className="relative rounded-2xl overflow-hidden aspect-[3/2] shadow-2xl gold-glow">
+            <div className="relative rounded-md overflow-hidden aspect-[3/2] shadow-2xl gold-glow">
               <Image
                 src="/images/uploads/red-canada-day-barn.jpg"
                 alt="Permanent LED roofline lighting set to red on a luxury Halton property at night"
@@ -29,7 +29,7 @@ export function SmartControl() {
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 ring-1 ring-inset ring-[var(--gold)]/20 rounded-2xl pointer-events-none" />
+              <div className="absolute inset-0 ring-1 ring-inset ring-[var(--gold)]/20 rounded-md pointer-events-none" />
             </div>
           </div>
 
@@ -40,7 +40,7 @@ export function SmartControl() {
             >
               Our Key Feature
             </p>
-            <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-5 leading-tight">
+            <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-5 leading-tight">
               Smart Control
               <br />
               <span className="text-gradient-gold">From Your Pocket</span>
@@ -56,7 +56,7 @@ export function SmartControl() {
                   <span
                     className="flex-shrink-0 w-6 h-6 rounded-full flex items-center justify-center mt-0.5"
                     style={{
-                      backgroundColor: "rgba(245,194,107,0.18)",
+                      backgroundColor: "rgba(217,192,141,0.18)",
                       color: "var(--gold-bright)",
                     }}
                   >
@@ -69,7 +69,7 @@ export function SmartControl() {
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 mt-9 px-7 py-3.5 rounded-full font-semibold text-[#0A0E1F] bg-gradient-to-r from-[var(--gold-bright)] to-[var(--gold)] hover:from-[var(--gold)] hover:to-[var(--amber)] transition-all hover:scale-105 hover:shadow-[0_10px_30px_rgba(245,194,107,0.4)] min-h-11"
+              className="inline-flex items-center gap-2 mt-9 px-7 py-3.5 rounded-sm font-semibold text-[#0F1A2C] bg-[var(--gold)] hover:bg-[var(--gold-bright)] transition-all min-h-11"
             >
               Get Your Free Quote
               <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">

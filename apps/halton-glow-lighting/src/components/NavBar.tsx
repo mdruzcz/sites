@@ -28,8 +28,8 @@ export function NavBar() {
     <header
       className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         scrolled
-          ? "bg-[#0A0E1F]/95 backdrop-blur-md shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
-          : "bg-gradient-to-b from-[#0A0E1F]/80 to-transparent"
+          ? "bg-[#0F1A2C]/95 backdrop-blur-md shadow-[0_4px_30px_rgba(0,0,0,0.5)]"
+          : "bg-gradient-to-b from-[#0F1A2C]/80 to-transparent"
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -63,9 +63,9 @@ export function NavBar() {
             </a>
             <a
               href="/#contact"
-              className="px-5 py-2.5 rounded-full text-sm font-semibold text-[#0A0E1F] bg-gradient-to-r from-[var(--gold-bright)] to-[var(--gold)] hover:from-[var(--gold)] hover:to-[var(--amber)] transition-all hover:scale-105 hover:shadow-[0_8px_30px_rgba(245,194,107,0.4)]"
+              className="px-5 py-2.5 rounded-sm text-sm font-semibold text-[#0F1A2C] bg-[var(--gold)] hover:bg-[var(--gold-bright)] transition-all"
             >
-              Free Estimate
+              Get my price
             </a>
           </div>
 
@@ -80,7 +80,7 @@ export function NavBar() {
       </div>
 
       {open && (
-        <div className="lg:hidden border-t border-white/10 bg-[#0A0E1F]">
+        <div className="lg:hidden border-t border-white/10 bg-[#0F1A2C]">
           <div className="px-4 py-4 space-y-1">
             {links.map((l) => (
               <a
@@ -103,9 +103,9 @@ export function NavBar() {
             <a
               href="/#contact"
               onClick={() => setOpen(false)}
-              className="block w-full text-center px-5 py-3.5 rounded-full text-sm font-semibold text-[#0A0E1F] bg-gradient-to-r from-[var(--gold-bright)] to-[var(--gold)] mt-3"
+              className="block w-full text-center px-5 py-3.5 rounded-sm text-sm font-semibold text-[#0F1A2C] bg-[var(--gold)] mt-3"
             >
-              Get Free Estimate
+              Get my price
             </a>
           </div>
         </div>

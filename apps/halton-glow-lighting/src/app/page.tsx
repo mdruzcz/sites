@@ -10,13 +10,12 @@ import { ColorShowcase } from "@/components/ColorShowcase";
 import { Process } from "@/components/Process";
 import { Gallery } from "@/components/Gallery";
 import { UseCases } from "@/components/UseCases";
-import { Testimonials } from "@/components/Testimonials";
+import { Reviews } from "@/components/Reviews";
 import { ServiceAreas } from "@/components/ServiceAreas";
 import { FAQ } from "@/components/FAQ";
 import { Contact } from "@/components/Contact";
 import { CtaBand } from "@/components/CtaBand";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 
 export const revalidate = 3600;
 
@@ -136,13 +135,12 @@ export default function Home() {
         <Process />
         <Gallery />
         <UseCases />
-        <Testimonials />
+        <Reviews />
         <ServiceAreas />
         <FAQ />
         <Contact />
         <CtaBand />
         <Footer />
-        <CallNowFab />
       </main>
     </>
   );

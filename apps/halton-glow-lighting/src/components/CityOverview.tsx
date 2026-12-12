@@ -1,4 +1,5 @@
 import type { City } from "@/lib/site";
+import { site } from "@/lib/site";
 import { MapPinIcon } from "./icons";
 
 export function CityOverview({ city }: { city: City }) {
@@ -18,7 +19,7 @@ export function CityOverview({ city }: { city: City }) {
           >
             Local Expertise
           </p>
-          <h2 className="font-display text-3xl lg:text-5xl font-extrabold text-white mb-5 leading-tight">
+          <h2 className="font-display text-3xl lg:text-5xl font-semibold text-white mb-5 leading-tight">
             Permanent LED Lighting{" "}
             <span className="text-gradient-gold">Built for {city.name}</span>
           </h2>
@@ -28,14 +29,14 @@ export function CityOverview({ city }: { city: City }) {
         </div>
 
         <div
-          className="p-8 rounded-2xl border"
+          className="p-8 rounded-md border"
           style={{
             backgroundColor: "rgba(255,255,255,0.025)",
-            borderColor: "rgba(245,194,107,0.15)",
+            borderColor: "rgba(217,192,141,0.15)",
           }}
         >
           <h3
-            className="font-display text-xl font-bold mb-5 flex items-center gap-2"
+            className="font-display text-xl font-semibold mb-5 flex items-center gap-2"
             style={{ color: "var(--gold-bright)" }}
           >
             <MapPinIcon /> {city.name} Neighbourhoods We Serve
@@ -44,10 +45,10 @@ export function CityOverview({ city }: { city: City }) {
             {city.neighbourhoods.map((n) => (
               <span
                 key={n}
-                className="px-3.5 py-1.5 rounded-full text-sm"
+                className="px-3.5 py-1.5 rounded-sm text-sm"
                 style={{
-                  backgroundColor: "rgba(245,194,107,0.08)",
-                  border: "1px solid rgba(245,194,107,0.2)",
+                  backgroundColor: "rgba(217,192,141,0.08)",
+                  border: "1px solid rgba(217,192,141,0.2)",
                   color: "white",
                 }}
               >
@@ -59,11 +60,11 @@ export function CityOverview({ city }: { city: City }) {
             Not seeing your neighbourhood? We serve all of {city.name} and the
             wider Halton Region — call{" "}
             <a
-              href="tel:+15192666796"
+              href={site.phoneHref}
               className="underline hover:text-white transition"
               style={{ color: "var(--gold-bright)" }}
             >
-              (519) 266-6796
+              {site.phone}
             </a>{" "}
             to confirm.
           </p>

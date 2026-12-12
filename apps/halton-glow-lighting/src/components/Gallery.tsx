@@ -49,7 +49,7 @@ export function Gallery() {
           >
             Real Installs · Real Homes
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-4 leading-tight">
             Lighting That{" "}
             <span className="text-gradient-gold">Lasts.</span>
             <br />
@@ -65,7 +65,7 @@ export function Gallery() {
           {shots.map((s) => (
             <div
               key={s.src}
-              className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl group"
+              className="relative aspect-[4/3] rounded-md overflow-hidden shadow-2xl group"
             >
               <Image
                 src={s.src}
@@ -74,14 +74,14 @@ export function Gallery() {
                 sizes="(min-width: 1024px) 50vw, 100vw"
                 className="object-cover transition-transform duration-700 group-hover:scale-105"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-[#050816]/85 via-transparent to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-[#0A1220]/85 via-transparent to-transparent" />
               <div className="absolute bottom-5 left-5 right-5">
                 <span
-                  className="inline-block px-3 py-1 rounded-full text-xs font-semibold mb-2"
+                  className="inline-block px-3 py-1 rounded-sm text-xs font-semibold mb-2"
                   style={{
-                    backgroundColor: "rgba(245,194,107,0.2)",
+                    backgroundColor: "rgba(217,192,141,0.2)",
                     color: "var(--gold-bright)",
-                    border: "1px solid rgba(245,194,107,0.3)",
+                    border: "1px solid rgba(217,192,141,0.3)",
                   }}
                 >
                   {s.location}
@@ -92,7 +92,7 @@ export function Gallery() {
           ))}
         </div>
 
-        <p className="text-center text-white/40 text-sm mt-10">
+        <p className="text-center text-white/65 text-sm mt-10">
           Want to see more work?{" "}
           <a
             href="/#contact"

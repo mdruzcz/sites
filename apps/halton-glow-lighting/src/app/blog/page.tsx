@@ -3,7 +3,6 @@ import Image from "next/image";
 import Link from "next/link";
 import { NavBar } from "@/components/NavBar";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
 import { CtaBand } from "@/components/CtaBand";
 import { posts } from "@/content/blog";
 import { site } from "@/lib/site";
@@ -25,7 +24,7 @@ export default function BlogIndex() {
         className="relative pt-32 pb-16 lg:pt-40 lg:pb-20"
         style={{
           background:
-            "radial-gradient(ellipse at top, rgba(31,40,73,0.6) 0%, rgba(5,8,22,1) 70%)",
+            "radial-gradient(ellipse at top, rgba(29,46,74,0.6) 0%, rgba(10,18,32,1) 70%)",
         }}
       >
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
@@ -35,7 +34,7 @@ export default function BlogIndex() {
           >
             Halton Glow Blog
           </p>
-          <h1 className="font-display text-4xl lg:text-6xl font-extrabold text-white mb-5 leading-tight">
+          <h1 className="font-display text-4xl lg:text-6xl font-semibold text-white mb-5 leading-tight">
             Permanent Outdoor Lighting,{" "}
             <span className="text-gradient-gold">Explained</span>
           </h1>
@@ -52,7 +51,7 @@ export default function BlogIndex() {
             <Link
               key={p.slug}
               href={`/blog/${p.slug}`}
-              className="group block rounded-2xl border overflow-hidden transition-all hover:translate-y-[-2px] hover:border-[var(--gold)]/40"
+              className="group block rounded-md border overflow-hidden transition-all hover:translate-y-[-2px] hover:border-[var(--gold)]/40"
               style={{
                 backgroundColor: "rgba(255,255,255,0.025)",
                 borderColor: "rgba(255,255,255,0.08)",
@@ -73,17 +72,17 @@ export default function BlogIndex() {
                 <div className="p-6 md:p-7">
                   <div className="flex items-center gap-3 text-xs mb-3 flex-wrap">
                     <span
-                      className="px-2.5 py-1 rounded-full font-semibold"
+                      className="px-2.5 py-1 rounded-sm font-semibold"
                       style={{
-                        backgroundColor: "rgba(245,194,107,0.12)",
+                        backgroundColor: "rgba(217,192,141,0.12)",
                         color: "var(--gold-bright)",
                       }}
                     >
                       {p.category}
                     </span>
-                    <span className="text-white/40">{p.readMinutes} min read</span>
-                    <span className="text-white/40">·</span>
-                    <time className="text-white/40">
+                    <span className="text-white/65">{p.readMinutes} min read</span>
+                    <span className="text-white/65">·</span>
+                    <time className="text-white/65">
                       {new Date(p.publishedAt).toLocaleDateString("en-CA", {
                         year: "numeric",
                         month: "long",
@@ -91,7 +90,7 @@ export default function BlogIndex() {
                       })}
                     </time>
                   </div>
-                  <h2 className="font-display text-2xl lg:text-3xl font-bold text-white mb-3 group-hover:text-[var(--gold-bright)] transition leading-snug">
+                  <h2 className="font-display text-2xl lg:text-3xl font-semibold text-white mb-3 group-hover:text-[var(--gold-bright)] transition leading-snug">
                     {p.title}
                   </h2>
                   <p className="text-white/65 leading-relaxed">{p.excerpt}</p>
@@ -107,7 +106,6 @@ export default function BlogIndex() {
 
       <CtaBand />
       <Footer />
-      <CallNowFab />
     </main>
   );
 }

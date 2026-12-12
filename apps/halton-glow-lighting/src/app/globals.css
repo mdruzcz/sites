@@ -1,16 +1,26 @@
 @import "tailwindcss";
 
+/*
+ * Halton Glow — architectural palette.
+ * Deep harbour navy + champagne / brass accents, ivory text.
+ * Variable names are kept from the original theme so every component picks
+ * up the refresh; values are new. Text pairings meet WCAG AA:
+ *   champagne #D9C08D on night #0F1A2C ≈ 9.9:1 · brass #B8955A on night ≈ 6.1:1
+ *   night text on champagne buttons ≈ 9.9:1
+ */
 :root {
-  --night:        #0A0E1F;
-  --night-deep:   #050816;
-  --midnight:     #131933;
-  --slate-mid:    #1F2849;
-  --gold:         #F5C26B;
-  --gold-bright:  #FFD884;
-  --amber:        #E8A33D;
-  --teal:         #4FC3D4;
-  --cream:        #FAF6EE;
-  --foreground:   #0A0E1F;
+  --night:        #0F1A2C;
+  --night-deep:   #0A1220;
+  --midnight:     #13213A;
+  --slate-mid:    #1D2E4A;
+  --gold:         #D9C08D; /* champagne */
+  --gold-bright:  #E8D6AE; /* light champagne */
+  --amber:        #B8955A; /* brass */
+  --teal:         #8FB3C7;
+  --cream:        #F5F0E6; /* ivory */
+  --stone:        #EDE6D8;
+  --foreground:   #0F1A2C;
+  --hairline:     rgba(217, 192, 141, 0.22);
 }
 
 @theme inline {
@@ -23,8 +33,9 @@
   --color-amber:        var(--amber);
   --color-teal:         var(--teal);
   --color-cream:        var(--cream);
+  --color-stone:        var(--stone);
   --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
-  --font-display: var(--font-poppins), var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-serif), "Iowan Old Style", Georgia, serif;
 }
 
 html { scroll-behavior: smooth; }
@@ -36,21 +47,115 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
+/* Leave room for the mobile action bar so it never covers the footer. */
+@media (max-width: 1023.98px) {
+  body { padding-bottom: calc(4.25rem + env(safe-area-inset-bottom)); }
+}
+
 h1, h2, h3, h4 {
-  font-family: var(--font-poppins, var(--font-inter, Arial, Helvetica, sans-serif));
-  letter-spacing: -0.01em;
+  font-family: var(--font-serif, Georgia, serif);
+  letter-spacing: -0.005em;
 }
 
-/* Glowing accents matching the LED lighting brand */
+/* Small-caps style eyebrow used above section headings */
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--gold);
+}
+.eyebrow::before {
+  content: "";
+  width: 2rem;
+  height: 1px;
+  background: currentColor;
+  opacity: 0.7;
+}
+
+/* Soft halo — understated, not neon */
 .gold-glow {
-  box-shadow: 0 0 30px rgba(245, 194, 107, 0.45), 0 0 60px rgba(232, 163, 61, 0.25);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.35), 0 0 0 1px rgba(217, 192, 141, 0.18);
 }
 
+/* Accent words in headings: champagne italic serif (was a loud gradient) */
 .text-gradient-gold {
-  background: linear-gradient(135deg, #FFD884 0%, #F5C26B 50%, #E8A33D 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
+  color: var(--gold);
+  font-style: italic;
+  font-weight: 500;
+}
+
+/* Primary + secondary buttons */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.875rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 2px;
+  background: var(--gold);
+  color: var(--night-deep);
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: background-color 0.2s ease;
+}
+.btn-primary:hover { background: var(--gold-bright); }
+.btn-primary:focus-visible,
+.btn-ghost:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 3px; }
+.btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.btn-ghost {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 2.875rem;
+  padding: 0.85rem 1.6rem;
+  border-radius: 2px;
+  border: 1px solid rgba(245, 240, 230, 0.35);
+  color: var(--cream);
+  font-weight: 500;
+  letter-spacing: 0.02em;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+.btn-ghost:hover { border-color: var(--gold); background: rgba(217, 192, 141, 0.08); }
+
+/* Range slider for the estimator */
+.hg-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 2.75rem;
+  background: transparent;
+  cursor: pointer;
+}
+.hg-range:focus-visible { outline: 2px solid var(--gold-bright); outline-offset: 2px; }
+.hg-range::-webkit-slider-runnable-track {
+  height: 3px;
+  background: linear-gradient(to right, var(--gold) var(--fill, 50%), rgba(245, 240, 230, 0.22) var(--fill, 50%));
+}
+.hg-range::-moz-range-track { height: 3px; background: rgba(245, 240, 230, 0.22); }
+.hg-range::-moz-range-progress { height: 3px; background: var(--gold); }
+.hg-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  width: 26px;
+  height: 26px;
+  margin-top: -11.5px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 2px solid var(--gold);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.4);
+}
+.hg-range::-moz-range-thumb {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: var(--cream);
+  border: 2px solid var(--gold);
 }
 
 @keyframes pulse-glow {
@@ -58,6 +163,12 @@ h1, h2, h3, h4 {
   50% { opacity: 1; }
 }
 .animate-pulse-glow { animation: pulse-glow 3s ease-in-out infinite; }
+
+@keyframes hg-rise {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-rise { animation: hg-rise 0.35s ease-out both; }
 
 @keyframes shimmer {
   0% { background-position: -200% 0; }
@@ -67,4 +178,9 @@ h1, h2, h3, h4 {
   background: linear-gradient(90deg, rgba(255,255,255,0.04) 25%, rgba(255,255,255,0.08) 50%, rgba(255,255,255,0.04) 75%);
   background-size: 200% 100%;
   animation: shimmer 1.6s infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-pulse-glow, .animate-rise, .shimmer { animation: none; }
 }

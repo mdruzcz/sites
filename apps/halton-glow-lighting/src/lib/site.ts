@@ -29,6 +29,30 @@ export const site = {
     instagram: "https://instagram.com/haltonglowlighting",
     facebook: "https://facebook.com/haltonglowlighting",
   },
+  // Google Ads tag (gtag.js). Conversion actions are configured in Google Ads, not here.
+  googleAdsId: "AW-925089341",
+} as const;
+
+/**
+ * Instant-estimate pricing — installed price, CAD, by roofline footage.
+ * STARTING POINT FOR MATT TO ADJUST: these are typical-investment ranges, not
+ * quotes. The estimator interpolates between tiers; above the last tier it
+ * extends the midpoint at `perFootAboveMax` and keeps the same ±% band.
+ */
+export const pricing = {
+  currency: "CAD",
+  minFeet: 25,
+  maxFeet: 600,
+  defaultFeet: 150,
+  tiers: [
+    { feet: 50, low: 1665, high: 1998 },
+    { feet: 75, low: 1785, high: 2142 },
+    { feet: 100, low: 2129, high: 2555 },
+    { feet: 150, low: 2841, high: 3409 },
+    { feet: 200, low: 3449, high: 4139 },
+    { feet: 250, low: 4157, high: 4988 },
+  ],
+  perFootAboveMax: 15.58,
 } as const;
 
 export type City = {

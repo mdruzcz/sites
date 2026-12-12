@@ -18,7 +18,7 @@ export function OtherCitiesNav({ currentSlug }: { currentSlug: string }) {
           >
             Also serving
           </p>
-          <h2 className="font-display text-2xl lg:text-3xl font-extrabold text-white">
+          <h2 className="font-display text-2xl lg:text-3xl font-semibold text-white">
             Permanent LED Lights Across Halton
           </h2>
         </div>
@@ -28,13 +28,13 @@ export function OtherCitiesNav({ currentSlug }: { currentSlug: string }) {
             <Link
               key={c.slug}
               href={`/permanent-lights/${c.slug}`}
-              className="group p-5 rounded-xl border transition-all hover:translate-y-[-2px]"
+              className="group p-5 rounded-md border transition-all hover:translate-y-[-2px]"
               style={{
                 backgroundColor: "rgba(255,255,255,0.03)",
                 borderColor: "rgba(255,255,255,0.08)",
               }}
             >
-              <h3 className="font-display text-lg font-bold text-white mb-1 group-hover:text-[var(--gold-bright)] transition">
+              <h3 className="font-display text-lg font-semibold text-white mb-1 group-hover:text-[var(--gold-bright)] transition">
                 {c.name}
               </h3>
               <p className="text-xs text-white/50">

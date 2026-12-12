@@ -9,24 +9,24 @@ import {
 
 const features = [
   {
+    icon: CheckIcon,
+    title: "Seamless Integration",
+    desc: "Our LED tracks are color-matched to your soffit and tucked under the trim, so by daylight you barely notice they're there.",
+  },
+  {
     icon: ShieldIcon,
     title: "Convenience & Safety",
     desc: "Never waste time or risk your safety climbing ladders to install lights again. Our permanent system is always ready when you are.",
   },
   {
     icon: PaletteIcon,
-    title: "Endless Customization",
-    desc: "Change colors to suit any occasion — pink for Valentine's Day, green for St. Patrick's, your team's colors on game day, or warm white for everyday curb appeal.",
+    title: "Colour, When You Want It",
+    desc: "Warm white for everyday elegance — and, when the occasion calls for it, any colour you like: holidays, game day or a family celebration.",
   },
   {
     icon: PhoneAppIcon,
     title: "Smart App Control",
     desc: "Run your entire lighting system from your phone — Wi-Fi connected, with millions of colors, scenes and automatic schedules at your fingertips.",
-  },
-  {
-    icon: CheckIcon,
-    title: "Seamless Integration",
-    desc: "Our LED tracks are color-matched to your soffit and tucked under the trim, so by daylight you barely notice they're there.",
   },
   {
     icon: SunIcon,
@@ -47,7 +47,7 @@ export function WhyChoose() {
         className="absolute inset-0"
         style={{
           background:
-            "radial-gradient(ellipse at top, rgba(31,40,73,0.6) 0%, rgba(5,8,22,1) 70%)",
+            "radial-gradient(ellipse at top, rgba(29,46,74,0.6) 0%, rgba(10,18,32,1) 70%)",
         }}
       />
 
@@ -59,14 +59,14 @@ export function WhyChoose() {
           >
             Why Choose Halton Glow
           </p>
-          <h2 className="font-display text-4xl lg:text-5xl font-extrabold text-white mb-4 leading-tight">
-            Premium Permanent Lighting
+          <h2 className="font-display text-4xl lg:text-5xl font-semibold text-white mb-4 leading-tight">
+            Quietly considered.
             <br />
-            <span className="text-gradient-gold">Done Right</span>
+            <span className="text-gradient-gold">Beautifully lit.</span>
           </h2>
           <p className="text-lg text-white/65">
-            Six reasons homeowners across Burlington and Oakville choose
-            Halton Glow for year-round outdoor lighting.
+            Why Burlington and Oakville homeowners trust Halton Glow with the
+            first impression their home makes after dark.
           </p>
         </div>
 
@@ -74,24 +74,24 @@ export function WhyChoose() {
           {features.map((f) => (
             <div
               key={f.title}
-              className="group p-7 rounded-2xl border transition-all duration-300 hover:translate-y-[-2px]"
+              className="group p-7 rounded-md border transition-all duration-300 hover:translate-y-[-2px]"
               style={{
                 backgroundColor: "rgba(255,255,255,0.025)",
                 borderColor: "rgba(255,255,255,0.08)",
               }}
             >
               <div
-                className="w-12 h-12 rounded-xl flex items-center justify-center mb-5 transition-all group-hover:scale-110"
+                className="w-12 h-12 rounded-md flex items-center justify-center mb-5 transition-all group-hover:scale-110"
                 style={{
                   background:
-                    "linear-gradient(135deg, rgba(245,194,107,0.18), rgba(232,163,61,0.08))",
-                  border: "1px solid rgba(245,194,107,0.25)",
+                    "linear-gradient(135deg, rgba(217,192,141,0.18), rgba(184,149,90,0.08))",
+                  border: "1px solid rgba(217,192,141,0.25)",
                   color: "var(--gold-bright)",
                 }}
               >
                 <f.icon />
               </div>
-              <h3 className="font-display text-xl font-bold text-white mb-2">
+              <h3 className="font-display text-xl font-semibold text-white mb-2">
                 {f.title}
               </h3>
               <p className="text-sm text-white/60 leading-relaxed">{f.desc}</p>
