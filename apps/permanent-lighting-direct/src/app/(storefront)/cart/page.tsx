@@ -82,7 +82,7 @@ export default async function CartPage() {
             <Row label="Estimated total" value={formatCad(cart.subtotal_cad)} bold />
           </div>
           <p className="mt-3 rounded-md bg-[var(--color-accent-soft)] p-2 text-xs text-[var(--color-accent)]">
-            Free shipping within 200 km of our Belmont, Ontario shop. $200 flat rate anywhere else in Canada.
+            Free shipping anywhere in Canada.
           </p>
           <CheckoutBar />
         </aside>

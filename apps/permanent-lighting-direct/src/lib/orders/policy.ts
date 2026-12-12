@@ -3,7 +3,8 @@
 // server charges).
 //
 // SAME FILE in apps/permanent-lighting-direct and apps/forever-lights — keep the
-// two copies identical.
+// two copies identical, apart from FLAT_RATE_CAD (PLD ships free everywhere in
+// Canada since Dec 11 2026, so it sets 0; Forever Lights still charges the flat rate).
 //
 // Shipping: free within FREE_RADIUS_KM of the Belmont shop (straight-line
 // distance from the centre of the destination's forward sortation area, the
@@ -26,7 +27,10 @@ export const SHOP = {
 } as const;
 
 export const FREE_RADIUS_KM = 200;
-export const FLAT_RATE_CAD = 200;
+/** Shipping outside the free radius. 0 = free everywhere in Canada (PLD, Matt Dec 11 2026; was 200). */
+export const FLAT_RATE_CAD = 0;
+/** True when every Canadian address ships free. */
+export const FREE_ACROSS_CANADA = FLAT_RATE_CAD === 0;
 
 export const PROVINCES = [
   ["AB", "Alberta"],
@@ -127,7 +131,7 @@ export interface ShippingQuote {
   free: boolean;
   amountCad: number;
   /** Stored on the order as shipping_service_code. */
-  code: "FREE_LOCAL" | "FLAT_CANADA";
+  code: "FREE_LOCAL" | "FREE_CANADA" | "FLAT_CANADA";
   label: string;
 }
 
@@ -149,6 +153,9 @@ export function quoteShipping(rawPostal: string): ShippingQuote | null {
       label: `Free local delivery (about ${km} km from our ${SHOP.town} shop)`
     };
   }
+  if (FREE_ACROSS_CANADA) {
+    return { postal, fsa, km: null, free: true, amountCad: 0, code: "FREE_CANADA", label: "Free shipping across Canada" };
+  }
   return {
     postal,
     fsa,
@@ -166,11 +173,14 @@ export function shippingLabelFor(code: string | null | undefined, postal?: strin
     const q = postal ? quoteShipping(postal) : null;
     return q?.km != null ? `Free local delivery (about ${q.km} km)` : "Free local delivery";
   }
+  if (code === "FREE_CANADA") return "Free shipping across Canada";
   if (code === "FLAT_CANADA") return "Flat-rate shipping across Canada";
   return "Shipping";
 }
 
-export const SHIPPING_POLICY_SHORT = `Free shipping within ${FREE_RADIUS_KM} km of our ${SHOP.town}, ON shop · $${FLAT_RATE_CAD} flat rate elsewhere in Canada`;
+export const SHIPPING_POLICY_SHORT = FREE_ACROSS_CANADA
+  ? "Free shipping anywhere in Canada"
+  : `Free shipping within ${FREE_RADIUS_KM} km of our ${SHOP.town}, ON shop · $${FLAT_RATE_CAD} flat rate elsewhere in Canada`;
 
 const round2 = (n: number) => Math.round(n * 100) / 100;
 
@@ -203,7 +213,7 @@ export function localKitUnitDiscount(
   shipping: ShippingQuote | null,
   now: Date = new Date()
 ): number {
-  if (!shipping?.free || !localKitPromoActive(now) || !isKitLine(line.productName, line.sku)) return 0;
+  if (shipping?.km == null || !localKitPromoActive(now) || !isKitLine(line.productName, line.sku)) return 0;
   return round2((line.unitPriceCad * LOCAL_KIT_PROMO.pct) / 100);
 }
 

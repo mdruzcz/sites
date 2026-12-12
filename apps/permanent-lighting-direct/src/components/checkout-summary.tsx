@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useState } from "react";
 import type { Cart } from "@/lib/cart";
 import type { OrderTotals } from "@/lib/orders/policy";
-import { FLAT_RATE_CAD, FREE_RADIUS_KM, LOCAL_KIT_PROMO, SHOP } from "@/lib/orders/policy";
+import { FLAT_RATE_CAD, FREE_ACROSS_CANADA, FREE_RADIUS_KM, LOCAL_KIT_PROMO, SHOP } from "@/lib/orders/policy";
 import { formatCad } from "@/lib/utils";
 
 export function CheckoutSummary({ cart, totals }: { cart: Cart; totals: OrderTotals | null }) {
@@ -17,6 +17,10 @@ export function CheckoutSummary({ cart, totals }: { cart: Cart; totals: OrderTot
         {totals?.shipping?.free ? (
           <p className="flex items-center gap-2 font-semibold text-[var(--color-success)]">
             <span>✓</span> Free shipping to {totals.shipping.postal}
+          </p>
+        ) : FREE_ACROSS_CANADA ? (
+          <p>
+            <span className="font-semibold text-[var(--color-brand)]">Free shipping</span> anywhere in Canada.
           </p>
         ) : (
           <p>

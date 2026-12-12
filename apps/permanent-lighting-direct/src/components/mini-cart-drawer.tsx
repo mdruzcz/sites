@@ -86,7 +86,7 @@ export function MiniCartDrawer() {
 
         {/* Shipping policy */}
         <div className="border-b border-[var(--color-border)] bg-[var(--color-brand-soft)] px-4 py-3 text-sm text-[var(--color-brand-dark)]">
-          <span className="font-semibold">Free shipping</span> within 200 km of our Belmont, ON shop · $200 flat rate elsewhere in Canada
+          <span className="font-semibold">Free shipping</span> anywhere in Canada
         </div>
 
         {/* Items */}

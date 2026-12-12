@@ -8,6 +8,7 @@ import { TrackColourConfirm, needsTrackColourCheck } from "@/components/track-co
 import { BILLER_PHONE } from "@/lib/store-brand";
 import {
   FLAT_RATE_CAD,
+  FREE_ACROSS_CANADA,
   FREE_RADIUS_KM,
   PROVINCES,
   SHOP,
@@ -144,7 +145,7 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
             )}
             {totals?.shipping?.free && (
               <p className="rounded-md bg-emerald-50 px-3 py-2 font-medium text-emerald-800">
-                ✓ Free shipping. You&rsquo;re about {totals.shipping.km} km from our {SHOP.town}, Ontario shop.
+                ✓ Free shipping{totals.shipping.km != null ? <>. You&rsquo;re about {totals.shipping.km} km from our {SHOP.town}, Ontario shop.</> : <> to {totals.shipping.postal}.</>}
                 {totals.discount > 0 && (
                   <> Plus {LOCAL_KIT_PROMO.pct}% off your kit: you save {formatCad(totals.discount, 2)}.</>
                 )}
@@ -158,7 +159,7 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
             )}
             {!postal && (
               <p className="text-xs text-slate-500">
-                Free shipping within {FREE_RADIUS_KM} km of our {SHOP.town}, Ontario shop. {formatCad(FLAT_RATE_CAD)} flat rate anywhere else in Canada.
+                {FREE_ACROSS_CANADA ? <>Free shipping anywhere in Canada.</> : <>Free shipping within {FREE_RADIUS_KM} km of our {SHOP.town}, Ontario shop. {formatCad(FLAT_RATE_CAD)} flat rate anywhere else in Canada.</>}
               </p>
             )}
           </div>
