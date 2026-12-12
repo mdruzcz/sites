@@ -1,3 +1,5 @@
+import { attributionLines } from "@/lib/leads";
+
 export const runtime = "edge";
 
 const HOSTNAME = "resonatelighting.com";
@@ -18,6 +20,7 @@ interface QuoteBody {
   estimate?: string;
   province?: string;
   token?: string;
+  attribution?: unknown;
 }
 
 const num = (v?: string) => {
@@ -72,7 +75,8 @@ export async function POST(req: Request) {
     city: clip(body.city, 120),
     venue_type: clip(body.venue, 120),
     package: clip(body.package, 120),
-    message: clip(body.message, 5000),
+    // Ad click ids / UTM tags captured on landing, as "key: value" lines QuickQuote parses.
+    message: [clip(body.message, 5000), ...attributionLines(body.attribution)].filter(Boolean).join("\n") || null,
   };
   // Budget-planner columns (see supabase/resonatelighting_quote_requests.sql).
   const plannerRow = { ...row, budget, estimate_total: estimateTotal, props: layout, province };

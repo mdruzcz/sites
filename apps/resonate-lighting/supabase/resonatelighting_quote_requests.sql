@@ -26,6 +26,14 @@ alter table public.resonatelighting_quote_requests add column if not exists esti
 alter table public.resonatelighting_quote_requests add column if not exists props text;
 alter table public.resonatelighting_quote_requests add column if not exists province text;
 
+-- Lead source (2026-12): "plan-my-show" (home page quick form) or "show-checklist" (popup
+-- email signup). /api/lead sends it and falls back to the base columns until this exists.
+alter table public.resonatelighting_quote_requests add column if not exists source text;
+-- The quick form asks for "email or phone" and the popup asks for email only, so the
+-- missing ones arrive as ''. Optional: allow nulls instead.
+-- alter table public.resonatelighting_quote_requests alter column phone drop not null;
+-- alter table public.resonatelighting_quote_requests alter column name drop not null;
+
 create index if not exists resonatelighting_quote_requests_created_at_idx
   on public.resonatelighting_quote_requests (created_at desc);
 

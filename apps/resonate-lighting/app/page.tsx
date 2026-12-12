@@ -12,6 +12,8 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { CtaBand } from "@/components/CtaBand";
 import { JsonLd } from "@/components/JsonLd";
 import { Check } from "@/components/Icons";
+import { ShowPlanForm } from "@/components/ShowPlanForm";
+import { Reviews } from "@/components/Reviews";
 import { faqSchema } from "@/lib/jsonld";
 
 export const revalidate = 3600;
@@ -53,9 +55,13 @@ export default function HomePage() {
                 Mega trees, rooflines, wrapped trees and arches for commercial spaces, BIAs and municipalities. A Raspberry Pi 5 Light Show engine hears the music through a microphone and moves every pixel with it, and your staff run it all from a phone.
               </p>
               <div className="flex flex-col sm:flex-row gap-3 mb-6">
-                <Link href="/contact#quote" className="btn btn-primary">Request a Quote</Link>
+                <Link href="#plan-my-show" className="btn btn-primary">Plan my show</Link>
                 <Link href="#budget-planner" className="btn btn-ghost">Plan a budget</Link>
               </div>
+              <p className="text-sm text-muted-strong mb-4">
+                Three quick answers, a reply within {site.responseTime}. Rather talk it through?{" "}
+                <a href={site.phoneHref} className="text-resonant font-semibold hover:underline whitespace-nowrap">{site.phone}</a>
+              </p>
               <p className="text-sm text-muted mb-6">
                 Kits from <strong className="text-white">{formatCad(starter.price)}</strong> CAD, {pricing.taxNote}. Installation anywhere in Canada.
               </p>
@@ -73,8 +79,42 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* Plan my show: short lead form */}
+      <section id="plan-my-show" className="relative scroll-mt-24 py-16 sm:py-24 bg-ink-800 border-y border-soft overflow-hidden">
+        <div className="absolute inset-0 pointer-events-none" aria-hidden="true">
+          <div className="absolute -top-24 -left-24 w-80 h-80 rounded-full bg-resonant blur-3xl opacity-[0.12]" />
+          <div className="absolute -bottom-24 right-0 w-96 h-96 rounded-full bg-cool blur-3xl opacity-[0.10]" />
+        </div>
+        <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+            <div className="lg:col-span-5">
+              <p className="eyebrow">Plan my show</p>
+              <h2 className="h-display text-3xl sm:text-4xl text-white mb-4">
+                Point us at the spot. We&rsquo;ll spec the <span className="gradient-text">show</span>.
+              </h2>
+              <p className="text-muted-strong text-lg leading-relaxed mb-6">
+                Three answers is enough to start: your name, how to reach you, and what you want moving with the music. Add size, music and timing if you have them. We reply within {site.responseTime} with a recommendation and an itemised quote in Canadian dollars.
+              </p>
+              <ul className="space-y-3 text-sm text-muted-strong mb-6">
+                <li className="flex items-start gap-2"><Check /> 16 pixel outputs, each good for up to 800 pixels at 40 frames a second</li>
+                <li className="flex items-start gap-2"><Check /> USB microphone calibrated to your sound system on site</li>
+                <li className="flex items-start gap-2"><Check /> Run it from a phone on the kit&rsquo;s own Lightshow Wi-Fi, no internet needed</li>
+                <li className="flex items-start gap-2"><Check /> Lifetime access to the software that runs it</li>
+              </ul>
+              <p className="text-sm text-muted">
+                Bigger project or a full spec sheet to send?{" "}
+                <Link href="/contact#quote" className="text-cool font-semibold hover:underline">Use the full quote form</Link>.
+              </p>
+            </div>
+            <div className="lg:col-span-7">
+              <ShowPlanForm />
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* How it works */}
-      <section className="py-16 sm:py-24 bg-ink-800 border-y border-soft">
+      <section className="py-16 sm:py-24 bg-ink">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="How it works"
@@ -89,7 +129,7 @@ export default function HomePage() {
       </section>
 
       {/* Kits */}
-      <section className="py-16 sm:py-24 bg-ink">
+      <section className="py-16 sm:py-24 bg-ink border-t border-soft">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeader
             eyebrow="Kits"
@@ -107,6 +147,9 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      {/* Real reviews only; renders nothing until src/content/reviews.json has entries */}
+      <Reviews />
 
       {/* Budget planner */}
       <section className="py-16 sm:py-24 bg-ink-800 border-y border-soft">

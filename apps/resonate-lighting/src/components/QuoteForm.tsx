@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Turnstile } from "@marsidev/react-turnstile";
 import { site } from "@/lib/site";
 import { pricing } from "@/lib/pricing";
+import { getAttribution, rememberLead, trackLead } from "@/lib/analytics";
 
 const PACKAGES = [...pricing.packages.map((p) => p.fullName), "Care / seasonal service", "Installation only", "Not sure yet"];
 const VENUES = [
@@ -57,7 +58,7 @@ export function QuoteForm({ defaultPackage, prefill, variant = "card" }: Props) 
       const res = await fetch("/api/quote", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(data),
+        body: JSON.stringify({ ...data, attribution: getAttribution() }),
       });
       if (res.ok) {
         setStatus("sent");
@@ -66,6 +67,8 @@ export function QuoteForm({ defaultPackage, prefill, variant = "card" }: Props) 
           const w = window as unknown as { dataLayer?: unknown[] };
           w.dataLayer?.push({ event: "quote_submitted", package: data.package, budget: data.budget || undefined });
         }
+        trackLead("quote", { email: data.email, phone: data.phone });
+        rememberLead();
         requestAnimationFrame(() => document.getElementById("quote-success")?.scrollIntoView({ behavior: "smooth", block: "center" }));
       } else {
         const body = (await res.json().catch(() => ({}))) as { error?: string };

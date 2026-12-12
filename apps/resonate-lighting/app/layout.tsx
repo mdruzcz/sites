@@ -3,7 +3,9 @@ import { Sora, Inter } from "next/font/google";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Footer } from "@/components/Footer";
-import { CallNowFab } from "@/components/CallNowFab";
+import { MobileActionBar } from "@/components/MobileActionBar";
+import { LeadPopup } from "@/components/LeadPopup";
+import { Analytics } from "@/components/Analytics";
 import { JsonLd } from "@/components/JsonLd";
 import { site } from "@/lib/site";
 import { organizationSchema, websiteSchema } from "@/lib/jsonld";
@@ -72,11 +74,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <JsonLd data={organizationSchema()} />
         <JsonLd data={websiteSchema()} />
       </head>
-      <body className="min-h-screen flex flex-col bg-ink text-white">
+      <body className="min-h-screen flex flex-col bg-ink text-white pb-[calc(4.5rem+env(safe-area-inset-bottom))] lg:pb-0">
         <Header />
         <main className="flex-1">{children}</main>
         <Footer />
-        <CallNowFab />
+        <MobileActionBar />
+        <LeadPopup />
+        <Analytics />
       </body>
     </html>
   );
