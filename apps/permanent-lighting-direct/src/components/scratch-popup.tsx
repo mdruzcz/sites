@@ -13,8 +13,8 @@ import { ScratchCard, type ScratchPhase } from "@/components/scratch-card";
  * the corner; after the reveal the tab shows the discount that is locked in.
  * The prize itself is rolled and stored server-side (see scratch-card.tsx).
  */
-const PHOTO = "/images/photos/home-warm-white-christmas.webp";
-const PHOTO_ALT = "A home lit with warm white permanent lights at Christmas";
+const PHOTO = "/images/photos/xmas-couple-gift.webp"; // Unsplash, Michael DeMoya (Unsplash License)
+const PHOTO_ALT = "A couple opening Christmas presents beside a lit tree";
 const CLOSED_KEY = "pld_scratch_popup_closed";
 const SKIP_PATHS = /^\/(checkout|cart|track-order)(\/|$)/;
 const OPEN_AFTER_MS = 6000;
@@ -126,8 +126,8 @@ export function ScratchPopup() {
             onClick={(e) => e.stopPropagation()}
             className="relative max-h-[calc(100dvh-1.5rem)] w-full max-w-md overflow-y-auto rounded-2xl bg-white shadow-2xl motion-safe:animate-[reveal-in_300ms_ease-out]"
           >
-            <div className="relative h-44 sm:h-52">
-              <Image src={PHOTO} alt={PHOTO_ALT} fill sizes="(min-width: 640px) 448px, 100vw" className="object-cover" priority />
+            <div className="relative h-48 sm:h-56">
+              <Image src={PHOTO} alt={PHOTO_ALT} fill sizes="(min-width: 640px) 448px, 100vw" className="object-cover object-[center_28%]" priority />
               <div className="absolute inset-0 bg-gradient-to-b from-black/10 via-black/20 to-red-950/85" />
               <div aria-hidden className="pointer-events-none absolute inset-0 overflow-hidden">
                 {FLAKES.map((f, i) => (
