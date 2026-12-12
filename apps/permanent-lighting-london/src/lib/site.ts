@@ -17,7 +17,7 @@ export const site: Site = {
     "London, Ontario's Forever Lights Certified Contractor and installer. Permanent LED roofline lighting, app controlled, most homes done in a day. Free quote.",
   // Shared with foreverlights.ca until this site has its own line.
   phone: "519-914-3404",
-  email: null,
+  email: "sales@permanentlightinglondon.ca",
   address: { locality: "London", region: "ON", country: "CA" },
   geo: { lat: 42.9849, lng: -81.2453 },
   hours: "Monday to Friday, 8 am to 5 pm",

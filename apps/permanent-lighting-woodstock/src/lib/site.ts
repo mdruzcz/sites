@@ -17,7 +17,7 @@ export const site: Site = {
     "Woodstock's Forever Lights Certified Contractor and installer. Permanent LED lighting for homes, farms and shops across Oxford County. Free on-site quote.",
   // Shared with foreverlights.ca until this site has its own line.
   phone: "519-914-3404",
-  email: null,
+  email: "sales@permanentlightingwoodstock.ca",
   address: { locality: "Woodstock", region: "ON", country: "CA" },
   geo: { lat: 43.1315, lng: -80.7472 },
   hours: "Monday to Friday, 8 am to 5 pm",
