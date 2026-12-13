@@ -46,6 +46,8 @@ const HOSTNAME_TO_TABLE = {
   "courtkits.ca": "courtkits_quote_requests",
   "lightpolemotifs.ca": "lpm_quote_requests",
   "municipalholidaydecor.ca": "mhd_quote_requests",
+  "permanentlightinglondon.ca": "pll_quote_requests",
+  "permanentlightingwoodstock.ca": "plw_quote_requests",
   "lobbydecorating.ca": "chd_quote_requests",
   "restoremydeck.ca": "rmd_quote_requests",
   "spotlessdeckstaining.ca": "spotless_quote_requests",

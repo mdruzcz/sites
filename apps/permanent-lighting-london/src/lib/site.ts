@@ -149,7 +149,7 @@ export const site: Site = {
     radiusBtn: "999px",
   },
   gtmId: process.env.NEXT_PUBLIC_GTM_ID || null,
-  umamiWebsiteId: null,
+  umamiWebsiteId: "02324393-3556-4edc-aed4-a19da631a311",
 };
 
 export const phoneHref = site.phone ? `tel:+1${site.phone.replace(/\D/g, "")}` : null;
