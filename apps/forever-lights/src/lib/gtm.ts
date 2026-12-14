@@ -15,6 +15,8 @@ const CONVERSIONS: Record<string, { label: string; value: number }> = {
 const PURCHASE_LABEL = '3fyJCJiamagdEL38jrkD';
 const KIT_MARGIN = 0.35;
 
+const OPENAI_LEAD_EVENTS = new Set(['quote_form_submit', 'kit_request_submit']);
+
 type UserData = { email?: string; phone?: string };
 
 type Gtag = (...args: unknown[]) => void;
@@ -32,6 +34,11 @@ export function pushConversion(event: string, value?: string, user?: UserData) {
   if (Array.isArray(w.dataLayer)) w.dataLayer.push({ event, value });
   // Umami (already loaded site-wide) gets the same named event for the dashboard.
   try { w.umami?.track?.(event, value ? { value } : undefined); } catch { /* analytics blocked */ }
+
+  // OpenAI Ads "Lead" conversion (foreverlights.ca pixel): install quotes and kit requests.
+  if (OPENAI_LEAD_EVENTS.has(event)) {
+    try { (window as unknown as { oaiq?: Gtag }).oaiq?.('measure', 'lead_created', { type: 'customer_action' }); } catch { /* pixel blocked */ }
+  }
 
   const conv = CONVERSIONS[event];
   if (!conv || typeof w.gtag !== 'function') return;

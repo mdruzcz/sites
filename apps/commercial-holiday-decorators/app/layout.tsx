@@ -45,6 +45,10 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <Script id="google-ads-tag" strategy="afterInteractive">
           {`window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}window.gtag=gtag;gtag('js',new Date());gtag('config','${GOOGLE_ADS_ID}',{allow_enhanced_conversions:true});`}
         </Script>
+        {/* OpenAI Ads (ChatGPT ads) pixel, from Ads Manager. lead_created fires from trackConversion("quote"). */}
+        <Script id="openai-ads-pixel" strategy="afterInteractive">
+          {`!function(w,d,s,u){if(w.oaiq)return;var q=function(){q.q.push(arguments)};q.q=[];w.oaiq=q;var j=d.createElement(s);j.async=1;j.src=u;var f=d.getElementsByTagName(s)[0];f.parentNode.insertBefore(j,f);}(window,document,"script","https://bzrcdn.openai.com/sdk/oaiq.min.js");oaiq("init",{pixelId:"RgTLebVBLg6qzfjb7eGdeo",debug:true});`}
+        </Script>
       </body>
     </html>
   );

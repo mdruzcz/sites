@@ -2,6 +2,7 @@ declare global {
   interface Window {
     dataLayer: Record<string, unknown>[];
     gtag?: (...args: unknown[]) => void;
+    oaiq?: (...args: unknown[]) => void;
   }
 }
 
@@ -23,7 +24,12 @@ function toE164(phone: string): string | undefined {
 }
 
 export function trackConversion(kind: keyof typeof CONVERSIONS, user?: { email?: unknown; phone?: unknown }) {
-  if (typeof window === "undefined" || typeof window.gtag !== "function") return;
+  if (typeof window === "undefined") return;
+  // OpenAI Ads "Lead" conversion (commercialholidaydecorators.ca pixel).
+  if (kind === "quote") {
+    try { window.oaiq?.("measure", "lead_created", { type: "customer_action" }); } catch { /* pixel blocked */ }
+  }
+  if (typeof window.gtag !== "function") return;
   // Enhanced conversions for leads: gtag hashes these before sending.
   const email = typeof user?.email === "string" ? user.email.trim().toLowerCase() : "";
   const phone = typeof user?.phone === "string" ? toE164(user.phone) : undefined;
