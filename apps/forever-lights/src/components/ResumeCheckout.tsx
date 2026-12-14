@@ -64,7 +64,7 @@ export function ResumeCheckout({
         </div>
       )}
 
-      <TrackColourConfirm lines={lines} checked={colourOk} onChange={setColourOk} phone={phone} />
+      <TrackColourConfirm lines={lines} checked={colourOk} onChange={(ok) => { setColourOk(ok); if (ok) setError(null); }} phone={phone} />
 
       <button type="button" onClick={() => post('pay')} disabled={pending} className="btn btn-primary btn-lg w-full disabled:opacity-60">
         <Icon.lock size={18} /> {pending ? 'Processing…' : `Continue to secure payment · ${totalLabel}`}

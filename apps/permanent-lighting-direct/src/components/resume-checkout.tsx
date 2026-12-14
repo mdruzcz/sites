@@ -76,7 +76,7 @@ export function ResumeCheckout({
         </div>
       )}
 
-      <TrackColourConfirm lines={lines} checked={colourOk} onChange={setColourOk} changeHref={null} phone={phone} />
+      <TrackColourConfirm lines={lines} checked={colourOk} onChange={(ok) => { setColourOk(ok); if (ok) setError(null); }} changeHref={null} phone={phone} />
 
       <button
         type="button"

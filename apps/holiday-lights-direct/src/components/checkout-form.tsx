@@ -206,7 +206,7 @@ export function CheckoutForm({ cart, cardOption = false }: { cart: Cart; cardOpt
       <TrackColourConfirm
         lines={colourLines}
         checked={colourOk}
-        onChange={setColourOk}
+        onChange={(ok) => { setColourOk(ok); if (ok) setError(null); }}
         heading="4 · Confirm your track colour"
         phone={BILLER_PHONE}
       />

@@ -175,7 +175,7 @@ export function CheckoutForm({ cart }: { cart: Cart }) {
         </section>
 
         {/* Track colour */}
-        <TrackColourConfirm lines={colourLines} checked={colourOk} onChange={setColourOk} heading="3. Confirm your track colour" phone={BILLER_PHONE} />
+        <TrackColourConfirm lines={colourLines} checked={colourOk} onChange={(ok) => { setColourOk(ok); if (ok) setError(null); }} heading="3. Confirm your track colour" phone={BILLER_PHONE} />
 
         {/* Payment */}
         <section className={panel}>

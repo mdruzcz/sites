@@ -212,7 +212,7 @@ export function CartView({ kits, addons, colours, stockNote }: { kits: CatalogKi
           </label>
         </section>
 
-        <TrackColourConfirm lines={colourLines} checked={colourOk} onChange={setColourOk} changeLabel="Change it in your cart above" phone={site.phone} />
+        <TrackColourConfirm lines={colourLines} checked={colourOk} onChange={(ok) => { setColourOk(ok); if (ok) setError(null); }} changeLabel="Change it in your cart above" phone={site.phone} />
       </div>
 
       {/* Summary */}
