@@ -15,7 +15,8 @@ const UMAMI_WEBSITE_ID_CONST: string = "";
 export const UMAMI_WEBSITE_ID: string = UMAMI_WEBSITE_ID_CONST || (process.env.NEXT_PUBLIC_UMAMI_WEBSITE_ID ?? "").trim();
 
 export const GOOGLE_ADS_ID = "AW-925089341";
-export const ADS_LEAD_CONVERSION_LABEL: string = "";
+// Shared "Website lead (all sites)" conversion action (Master Decker Inc. account).
+export const ADS_LEAD_CONVERSION_LABEL: string = "GDG-CJzG56wdEL38jrkD";
 
 type Gtag = (...args: unknown[]) => void;
 type Umami = { track: (event: string, data?: Record<string, string | number | boolean>) => void };
@@ -65,7 +66,7 @@ export function trackLead(kind: LeadKind, user?: { email?: string; phone?: strin
       }
       gtag("event", "generate_lead", { lead_source: kind, form_name: kind });
       if (ADS_LEAD_CONVERSION_LABEL && kind !== "show-checklist") {
-        gtag("event", "conversion", { send_to: `${GOOGLE_ADS_ID}/${ADS_LEAD_CONVERSION_LABEL}` });
+        gtag("event", "conversion", { send_to: `${GOOGLE_ADS_ID}/${ADS_LEAD_CONVERSION_LABEL}`, value: 300, currency: "CAD" });
       }
     }
     window.dataLayer?.push({ event: "generate_lead", lead_source: kind });

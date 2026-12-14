@@ -22,6 +22,8 @@ export function trackLead(source: LeadSource, data: Record<string, string | numb
   const params = { lead_source: source, currency: "CAD", ...data };
   try {
     window.gtag?.("event", "generate_lead", params);
+    // Counted in Google Ads as the shared "Website lead (all sites)" conversion.
+    window.gtag?.("event", "conversion", { send_to: "AW-925089341/GDG-CJzG56wdEL38jrkD", value: 300, currency: "CAD" });
   } catch {
     /* never block the UI on analytics */
   }
