@@ -1,0 +1,7 @@
+# Never upload local test data, secrets or build output
+.data
+.env.local
+.env*.local
+.next
+node_modules
+tsconfig.tsbuildinfo
