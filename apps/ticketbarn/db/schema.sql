@@ -320,3 +320,19 @@ begin
     execute format('alter table %I enable row level security', t);
   end loop;
 end $$;
+
+-- ---------------------------------------------------------------- version 5: hidden events, set-password links
+-- A hidden event works by direct link (tickets, door, box office) but never appears in listings, the
+-- home page, organizer pages or the sitemap. Used for the demo organizer on the live site.
+alter table ticketbarn_events add column if not exists hidden boolean not null default false;
+
+-- One-time links that let someone choose the password for an organizer or buyer account.
+create table if not exists ticketbarn_password_links (
+  token text primary key,
+  kind text not null check (kind in ('organizer', 'buyer')),
+  account_id uuid not null,
+  expires_at timestamptz not null,
+  used_at timestamptz,
+  created_at timestamptz not null default now()
+);
+alter table ticketbarn_password_links enable row level security;

@@ -21,7 +21,7 @@ const SOLD_IN_SESSION = `coalesce((
 
 export interface EventCard extends EventRow { organizer_name: string; organizer_slug: string; next_at: Date | null; last_at: Date | null; session_count: number; from_cents: number | null }
 
-export async function listEvents(where = "e.status = 'published'", params: unknown[] = []): Promise<EventCard[]> {
+export async function listEvents(where = "e.status = 'published' and not e.hidden", params: unknown[] = []): Promise<EventCard[]> {
   return q<EventCard>(
     `select e.*, og.name as organizer_name, og.slug as organizer_slug,
        (select min(s.starts_at) from ticketbarn_sessions s where s.event_id = e.id and s.status = 'open' and s.starts_at > now()) as next_at,

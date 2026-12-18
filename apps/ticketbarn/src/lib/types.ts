@@ -16,7 +16,7 @@ export interface EventRow {
   venue_name: string; address: string; city: string; province: string; cover_image: string | null; theme: string;
   status: "draft" | "published" | "archived"; fee_mode: "pass" | "absorb"; tax_bp: number;
   refund_policy: string; important_info: string; faqs: Faq[]; timezone: string; scan_token: string; created_at: Date;
-  cover_blur: string | null; questions: Question[]; waiver_text: string;
+  cover_blur: string | null; questions: Question[]; waiver_text: string; hidden: boolean;
 }
 export interface SessionRow {
   id: string; event_id: string; starts_at: Date; ends_at: Date | null; capacity: number; label: string; status: "open" | "cancelled";

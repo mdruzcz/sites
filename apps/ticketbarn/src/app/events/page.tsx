@@ -24,7 +24,7 @@ export default async function EventsPage({ searchParams }: { searchParams: Promi
   const when = WHEN[sp.when || ""] ? sp.when! : "";
 
   // Build the filter with numbered parameters only; nothing typed by a visitor goes into the SQL text.
-  const where = ["e.status = 'published'"];
+  const where = ["e.status = 'published'", "not e.hidden"];
   const params: unknown[] = [];
   const add = (value: unknown) => {
     params.push(value);
@@ -43,7 +43,7 @@ export default async function EventsPage({ searchParams }: { searchParams: Promi
 
   const [all, facets] = await Promise.all([
     listEvents(where.join(" and "), params),
-    q<{ city: string; category: string }>("select distinct city, category from ticketbarn_events where status = 'published'"),
+    q<{ city: string; category: string }>("select distinct city, category from ticketbarn_events where status = 'published' and not hidden"),
   ]);
   const upcoming = all.filter((e) => e.next_at);
   const cities = [...new Set(facets.map((f) => f.city).filter(Boolean))].sort();

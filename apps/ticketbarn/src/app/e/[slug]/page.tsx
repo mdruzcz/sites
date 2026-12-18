@@ -22,7 +22,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = `${event.tagline || event.title} Tickets for ${event.venue_name}${event.city ? `, ${event.city}` : ""} on Ticketbarn. Clear prices, instant mobile tickets.`.slice(0, 160);
   return {
     title, description, alternates: { canonical: `/e/${event.slug}` },
-    robots: event.status === "published" ? undefined : { index: false },
+    robots: event.status === "published" && !event.hidden ? undefined : { index: false, follow: false },
     openGraph: { title, description, url: `/e/${event.slug}`, type: "website", images: event.cover_image ? [event.cover_image] : undefined },
     // Tracking links (?ref=) all point search engines at the one clean address.
     twitter: { card: "summary_large_image", title, description },

@@ -17,7 +17,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function OrganizerPage({ params }: Props) {
   const org = await getOrganizerBySlug((await params).slug);
   if (!org) notFound();
-  const events = await listEvents("e.status = 'published' and e.organizer_id = $1", [org.id]);
+  const events = await listEvents("e.status = 'published' and not e.hidden and e.organizer_id = $1", [org.id]);
   const upcoming = events.filter((e) => e.next_at);
   const past = events.filter((e) => !e.next_at);
   const jsonLd = { "@context": "https://schema.org", "@type": "Organization", name: org.name, description: org.bio || undefined, url: org.website || undefined, email: org.contact_email || undefined, telephone: org.contact_phone || undefined };
