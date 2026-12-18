@@ -5,7 +5,7 @@ import { getOrder } from "@/lib/store";
 import { CheckoutForm } from "@/components/checkout-form";
 import { money } from "@/lib/fees";
 import { fmtDate, fmtTime } from "@/lib/util";
-import { paymentMode } from "@/lib/site";
+import { PAYMENTS_OFF_MESSAGE, paymentMode } from "@/lib/site";
 
 export const dynamic = "force-dynamic";
 export const metadata: Metadata = { title: "Checkout", description: "Complete your ticket order securely on Ticketbarn.", robots: { index: false } };
@@ -31,6 +31,12 @@ export default async function CheckoutPage({ params, searchParams }: { params: P
               <h2 className="text-2xl font-bold">This basket is closed</h2>
               <p className="mt-2 text-ink-soft">Nothing was charged.</p>
               <Link href={back} className="btn mt-5">Choose tickets again</Link>
+            </div>
+          ) : order.total_cents > 0 && paymentMode() === "off" ? (
+            <div className="card p-6 text-center">
+              <h2 className="text-2xl font-bold">Card payments open soon</h2>
+              <p className="mt-2 text-ink-soft">{PAYMENTS_OFF_MESSAGE} Nothing was charged.</p>
+              <Link href={back} className="btn mt-5">Back to the event</Link>
             </div>
           ) : (
             <CheckoutForm

@@ -4,7 +4,7 @@ import { completeOrder, getOrder, setBuyer } from "@/lib/store";
 import { sendOrderConfirmation } from "@/lib/email";
 import { createStripeCheckout } from "@/lib/payments";
 import { canSellPaid } from "@/lib/connect";
-import { paymentMode } from "@/lib/site";
+import { PAYMENTS_OFF_MESSAGE, paymentMode } from "@/lib/site";
 import { isEmail, randomCode } from "@/lib/util";
 
 export async function POST(req: Request, { params }: { params: Promise<{ ref: string }> }) {
@@ -33,6 +33,10 @@ export async function POST(req: Request, { params }: { params: Promise<{ ref: st
     if (v) answers[qn.id] = v;
   }
   if (view.event.waiver_text && !body.waiver) return NextResponse.json({ error: "Please tick the box to accept the terms for this event." }, { status: 400 });
+  // Live server without Stripe yet: never complete a paid order with the simulated card form.
+  if (view.order.total_cents > 0 && paymentMode() === "off") {
+    return NextResponse.json({ error: PAYMENTS_OFF_MESSAGE }, { status: 409 });
+  }
   // Card money goes straight to the organizer's Stripe account, so it has to be connected first.
   if (view.order.total_cents > 0 && !canSellPaid(view.organizer)) {
     return NextResponse.json({ error: "This organizer has not finished setting up card payments yet, so paid tickets cannot be bought online right now. Please contact the organizer." }, { status: 409 });
@@ -47,7 +51,8 @@ export async function POST(req: Request, { params }: { params: Promise<{ ref: st
     await q("update ticketbarn_orders set expires_at = now() + interval '35 minutes' where id = $1", [view.order.id]);
     const fresh = (await getOrder(ref, token))!;
     return NextResponse.json({ redirect: await createStripeCheckout(fresh) });
-  } else provider = "test";
+  } else if (paymentMode() === "test") provider = "test";
+  else return NextResponse.json({ error: PAYMENTS_OFF_MESSAGE }, { status: 409 });
 
   const result = await completeOrder(view.order.id, provider, `${provider}_${randomCode(10)}`);
   if (!result) return NextResponse.json({ error: "This order can no longer be completed." }, { status: 409 });

@@ -13,7 +13,15 @@ export function siteUrl(): string {
 /** Leave the site header and footer off these routes (embedded widget, door scanner, staff screens). */
 export const BARE_PREFIXES = ["/embed", "/scan", "/staff"];
 
-/** "test" = simulated card form for local testing. "stripe" once STRIPE_SECRET_KEY is set. */
-export function paymentMode(): "test" | "stripe" {
-  return process.env.STRIPE_SECRET_KEY ? "stripe" : "test";
+/**
+ * "stripe" once STRIPE_SECRET_KEY is set.
+ * "test" = simulated card form: only on this computer or a demo server (TICKETBARN_DEMO=1).
+ * "off" = a live server with no Stripe key yet: free tickets work, paid ones cannot be bought.
+ */
+export function paymentMode(): "test" | "stripe" | "off" {
+  if (process.env.STRIPE_SECRET_KEY) return "stripe";
+  if (process.env.TICKETBARN_DEMO === "1" || !process.env.VERCEL) return "test";
+  return "off";
 }
+
+export const PAYMENTS_OFF_MESSAGE = "Online card payments on Ticketbarn open soon, so paid tickets cannot be bought here yet. Free tickets work now.";

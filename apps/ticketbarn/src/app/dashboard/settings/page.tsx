@@ -69,6 +69,10 @@ export default async function SettingsPage({ searchParams }: { searchParams: Pro
               </ActionForm>
             </div>
           </>
+        ) : paymentMode() === "off" ? (
+          <p className="mt-4 rounded-xl bg-warn/10 p-3 text-sm text-ink-soft">
+            Card payments on Ticketbarn open soon. When they do, you connect your Stripe account here and paid tickets go on sale. Free events can go on sale now.
+          </p>
         ) : state === "none" ? (
           <>
             <Steps />

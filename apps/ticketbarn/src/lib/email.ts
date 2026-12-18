@@ -10,12 +10,15 @@ import type { OrderView } from "./store";
  * RESEND_API_KEY is set; without a key (local testing) it is only saved and logged.
  */
 /** Seeded and sample addresses: never handed to Resend (bounces hurt the sending domain), only saved. */
-const DEMO_ADDRESS = /@(example\.(com|org|net)|ticketbarn\.ca)$/i;
+const DEMO_ADDRESS = /@example\.(com|org|net)$/i;
+/** The seeded test logins use @ticketbarn.ca; on a live server those are real forwarded inboxes. */
+const SEEDED_ADDRESS = /@ticketbarn\.ca$/i;
+const seededServer = () => process.env.TICKETBARN_DEMO === "1" || !process.env.VERCEL;
 
 export async function sendEmail(to: string, subject: string, html: string): Promise<boolean> {
   let sent = false;
   const key = process.env.RESEND_API_KEY;
-  if (key && DEMO_ADDRESS.test(to)) {
+  if (key && (DEMO_ADDRESS.test(to) || (seededServer() && SEEDED_ADDRESS.test(to)))) {
     console.log(`[email] (not sent, demo address) to=${to} subject="${subject}"`);
   } else if (key) {
     try {

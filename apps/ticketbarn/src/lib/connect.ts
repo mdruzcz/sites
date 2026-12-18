@@ -49,7 +49,7 @@ export async function syncFromAccount(account: Stripe.Account): Promise<void> {
 
 /** Ask Stripe for the account's current state and store it. */
 export async function syncAccount(org: Organizer): Promise<void> {
-  if (!org.stripe_account_id) return;
+  if (!org.stripe_account_id || paymentMode() === "off") return;
   if (paymentMode() === "test") {
     if (org.stripe_account_id.startsWith("acct_test_")) await saveFlags(org.id, true, true, true);
     return;
@@ -63,6 +63,7 @@ export async function syncAccount(org: Organizer): Promise<void> {
  */
 export async function onboardingUrl(org: Organizer): Promise<string> {
   const base = siteUrl();
+  if (paymentMode() === "off") throw new Error("Stripe is not connected on this server yet");
   if (paymentMode() === "test") {
     if (!org.stripe_account_id) await q("update ticketbarn_organizers set stripe_account_id = $2 where id = $1", [org.id, "acct_test_" + randomCode(12)]);
     return `${base}/api/stripe/connect/return`;
@@ -101,7 +102,7 @@ export async function onboardingUrl(org: Organizer): Promise<string> {
 
 /** One-time sign-in link to the organizer's Stripe Express dashboard (payouts, bank details, tax forms). */
 export async function dashboardUrl(org: Organizer): Promise<string | null> {
-  if (!org.stripe_account_id || !org.stripe_details_submitted) return null;
+  if (!org.stripe_account_id || !org.stripe_details_submitted || paymentMode() === "off") return null;
   if (paymentMode() === "test") return `${siteUrl()}/dashboard/settings?stripe=test-dashboard#get-paid`;
   const link = await stripe().accounts.createLoginLink(org.stripe_account_id);
   return link.url;
